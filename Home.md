@@ -19,4 +19,6 @@ soldering the 2x20 sockets. when using model b+, make sure you leave enough head
 ![](https://farm8.staticflickr.com/7523/15175662293_5ad213f15d_h.jpg)
 
 
+view from the back (NB: you don't want to use a usb wifi dongle, or any usb device, in normal operation)
+
 ![](https://farm6.staticflickr.com/5611/15795100355_6e40ff0417_h.jpg)
