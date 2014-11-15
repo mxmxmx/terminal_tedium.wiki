@@ -13,10 +13,10 @@
 
 
 
-the 2x20 sockets. when using model b+, make sure you leave enough head room for the dual usb/ethernet sockets.
+soldering the 2x20 sockets. when using model b+, make sure you leave enough head room for the dual usb/ethernet sockets.
 
 
-![](https://farm8.staticflickr.com/7523/15175662293_e605ff25d2_h.jpg)
+![](https://farm8.staticflickr.com/7523/15175662293_5ad213f15d_h.jpg)
 
 
 ![](https://farm6.staticflickr.com/5611/15795100355_6e40ff0417_h.jpg)
