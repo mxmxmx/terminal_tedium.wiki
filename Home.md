@@ -1,10 +1,10 @@
 ### terminal tedium
 
 
-[hardware basics](https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics)
+(1) [hardware basics](https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics)
 
-[build it](https://github.com/mxmxmx/terminal_tedium/wiki/build-it)
+(2) [build it](https://github.com/mxmxmx/terminal_tedium/wiki/build-it)
 
-[setting up linux / testing](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux)
+(3) [setting up linux / testing](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux)
 
-[software / pd ](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
+(4) [software / pd ](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
