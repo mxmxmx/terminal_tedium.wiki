@@ -15,4 +15,4 @@ Essentially, the board features a TI **pcm5102a stereo codec** (i2s), and a **12
 
 **output stage:** a simple RC filter (as per PCM5102a datasheet), followed by a standard non-inverting op amp configuration and a 1k output resistor. I’ve tried with both TL072s and fancier op amps, i’d say the difference is mainly psychological (though YMMV). 
 
-Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (1 + R_fb/R_gr)) should get you into 10VPP territory. The outputs are DC coupled. (conveniently, it puts out a ground-centred signal).
+Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (1 + R_fb/R_gr)) should get you into 10VPP territory. The outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
