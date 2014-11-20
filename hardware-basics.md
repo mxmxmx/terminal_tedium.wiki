@@ -15,4 +15,16 @@ Essentially, the board features a TI **pcm5102a stereo codec** (i2s), and a **12
 
 **output stage:** a simple RC filter (as per PCM5102a datasheet), followed by a standard non-inverting op amp configuration and a 1k output resistor. I’ve tried with both TL072s and fancier op amps, i’d say the difference is mainly psychological (though YMMV). 
 
-Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (1 + R_fb/R_gr)) should get you into 10VPP territory. The outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
+Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (1 + R_fb/R_gr)) should get you into 10VPP territory. i've used more. The outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
+
+
+**CV inputs 1-6**, with offset: basic inverting op-amp configuration, followed by series resistor + diode clamps (bat54s). Specifically, incoming CVs are mixed with the pots (referenced to 3v) and a fixed negative voltage (-5V) == low parts count but the results need to be inverted in the software. (the external resp. C programme is taking care of that). **if you're not a fan of sot-23**, you'll probably get away without the bat54s -- the MCP3208 has internal clamping diodes.
+
+
+**CV inputs 7-8:** same thing, but without the pot. (the negative offset is such that the inputs are bipolar).
+
+
+**digital inputs 1-4:** wired as transistor switches: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb says diode to ground (unlabelled) – ignore. (and see below))
+
+
+**digital outputs 1-2:**  standard non-inverting op amp configuration (**note the LM358 – you can’t use a TL072 here**). Following the resistor values as indicated on the pcb will yield 3x gain, or 10v pulses. 
