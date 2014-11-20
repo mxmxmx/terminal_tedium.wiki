@@ -20,7 +20,7 @@ Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (
 
 **CV inputs 1-6**, with offset: basic inverting op-amp configuration, followed by series resistor + diode clamps (bat54s). Specifically, incoming CVs are mixed with the pots (referenced to 3v) and a fixed negative voltage (-5V) == low parts count but the results need to be inverted in the software. (the external resp. C programme is taking care of that). **if you're not a fan of sot-23**, you'll probably get away without the bat54s -- the MCP3208 has internal clamping diodes. the ADC is a SPI device, and it's wired to the SPI port (chip select = CE1). 
 
-in an ideal world, one probably would have used a mcu for sampling the CVs. apart from the added complexity (not that much, admittedly), the pay-off (in terms of bandwidth probably) likely would have been nil though, as getting the data into pd (or comparable non-custom software) is limited by a number of factors. as it stands, regarding puredata the limit for both the SPI external and C programme is (mainly) the control rate (max: 1ms)   
+in an ideal world, one probably would have used a mcu for sampling the CVs. apart from the added complexity (not that much, admittedly), the pay-off (in terms of bandwidth) likely would have been nil though, as getting the data into pd (or comparable non-custom software) is limited by a number of factors. as it stands, regarding puredata the limit for both the SPI external and C programme is (mainly) the control rate (max: 1ms)   
 
 
 **CV inputs 7-8:** same thing, but without the pot/manual offset. (the fixed negative offset is such that the inputs are bipolar).
