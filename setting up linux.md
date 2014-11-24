@@ -19,11 +19,11 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 `sudo apt-get update`  
 `sudo apt-get upgrade`
 
-### wiringPi:
+# wiringPi:
 
 you can follow the instructions here: http://wiringpi.com/download-and-install/
 
-### python:
+# python:
 
 `sudo apt-get install python-setuptools python-pip python-dev`  
 `sudo pip install spidev`
