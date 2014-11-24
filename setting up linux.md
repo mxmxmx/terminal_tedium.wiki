@@ -20,3 +20,20 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 `#blacklist spi-bcm2708`  
 `blacklist i2c-bcm2708`
 
+- next up, `sudo nano /etc/modules`. this should look like so:
+
+
+`# /etc/modules: kernel modules to load at boot time.`
+`#`
+`# This file contains the names of kernel modules that should be loaded`
+`# at boot time, one per line. Lines beginning with "#" are ignored.`
+`# Parameters can be specified after the module name.`
+
+`#snd-bcm2835`
+`snd_soc_bcm2708_i2s`
+`bcm2708_dmaengine`
+`snd_soc_pcm5102a`
+`snd_soc_hifiberry_dac`
+
+
+
