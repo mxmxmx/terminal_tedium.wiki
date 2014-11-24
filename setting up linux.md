@@ -25,7 +25,7 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 `#snd-bcm2835` 
 `snd_soc_bcm2708_i2s` 
 `bcm2708_dmaengine` 
-`snd_soc_pcm5102a` 
+`snd_soc_pcm5102a`  
 `snd_soc_hifiberry_dac`
 
 
