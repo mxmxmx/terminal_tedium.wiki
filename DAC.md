@@ -21,4 +21,5 @@
   `Subdevices: 0/1`  
   `Subdevice #0: subdevice #0`
 
-- let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto your rpi/odroid (with scp, say). plug a patchable(s) into the L and/or R outputs. run `aplay /path_to_file/file.wav`. you should see this: `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo` --- and more importantly, you should also hear some sounds.
+- let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto your rpi/odroid (with scp, say). plug a patchable(s) into the L and/or R outputs. run `aplay /path_to_file/file.wav`. you should see this:   
+`Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo` --- and more importantly, you should also hear some sounds.
