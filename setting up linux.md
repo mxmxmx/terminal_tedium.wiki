@@ -35,4 +35,4 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
   `Subdevices: 0/1`  
   `Subdevice #0: subdevice #0`
 
-
+- let's test the DAC is working. move a wav file onto your rpi/odroid (with scp, say). plug a patchable(s) into the L and/or R outputs. run `aplay /path_to_file/file.wav`. you should see this: `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo` --- and more importantly, hear some sounds.
