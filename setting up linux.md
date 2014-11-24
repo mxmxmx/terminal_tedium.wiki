@@ -18,13 +18,17 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
  `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
 
 `#blacklist spi-bcm2708 
+
 blacklist i2c-bcm2708`
 
 - next up, `sudo nano /etc/modules`. this should look like so:
 
 `snd_soc_bcm2708_i2s 
+
 bcm2708_dmaengine 
+
 snd_soc_pcm5102a 
+
 snd_soc_hifiberry_dac`
 
 
