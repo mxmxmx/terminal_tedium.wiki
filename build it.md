@@ -1,16 +1,14 @@
-*** proper documentation to follow ASAP ***
+# building it up
 
-building it up should be easy even so – you can follow the values indicated on the pcb. no special precautions required except:
+you can follow the values indicated on the pcb. no special precautions required except (see picture below):
 
 - **don’t solder the one 49k9 resistor** in the vicinity of the top-right TL072 (as shown on the next page) - 
 
 - **substitute diodes with 33k resistors** (near the bottom right side of the board)
 
-
-
 ![](https://farm9.staticflickr.com/8651/15747723346_27b3edb612_c.jpg)
 
-here's where the DAC, ADC, and (if you like) fancy op amp goes:
+here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining ones are TL072 and LM358 respectively. 'FERR' is for FERRITE. replace these with 10R resistors, if you don't have any. 0.1 = 100n. i'd solder the electrolytic caps onto the bottom side, as pictured here:
 
 ![](https://farm8.staticflickr.com/7575/15610014797_db8c993e70_h.jpg)
 
