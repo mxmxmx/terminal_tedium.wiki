@@ -14,4 +14,5 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 
 - now we need to configure some things: run `sudo raspi-config`. in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. reboot.
 
-- next, we'll set up the PCM5102a. in the terminal, run `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. 
+- next, we'll set up the PCM5102a. in the terminal, run:
+ `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. 
