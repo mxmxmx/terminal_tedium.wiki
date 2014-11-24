@@ -1,6 +1,6 @@
 ### linux
 
-these steps are identical for a+, b+ and odroid w. you'll need a internet connection.
+these steps are identical for a+, b+ and odroid w. you'll need an internet connection.
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/
 
