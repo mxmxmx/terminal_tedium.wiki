@@ -12,7 +12,7 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first)
 
-- now we need to configure some things: run `sudo raspi-config`. in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. reboot.
+- now we need to configure some things: run `sudo raspi-config`. in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool.
 
 - next, we'll set up the PCM5102a. in the terminal, run:
  `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
@@ -20,12 +20,18 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 `#blacklist spi-bcm2708`  
 `blacklist i2c-bcm2708`
 
-- next up, `sudo nano /etc/modules`. this should look like so:
+- save and exit the editor. next up, `sudo nano /etc/modules`. this should look like so:
 
 `snd_soc_bcm2708_i2s`   
 `bcm2708_dmaengine`   
 `snd_soc_pcm5102a`  
 `snd_soc_hifiberry_dac`
 
+- save and reboot. now let's check whether the device is enabled: running `aplay -l` you should see: 
+
+_**** List of PLAYBACK Hardware Devices ****  _
+_card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pcm5102a-hifi-0 []  _
+  _Subdevices: 0/1  _
+  _Subdevice #0: subdevice #0_
 
 
