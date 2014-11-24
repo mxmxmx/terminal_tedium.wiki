@@ -1,4 +1,4 @@
-# testing the DAC / setting up the PCM5102a
+###testing the DAC / setting up the PCM5102a
 
 - first, in the terminal, run:
  `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
