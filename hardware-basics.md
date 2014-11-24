@@ -24,7 +24,7 @@ Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (
 
 the 1k series resistor can/could be much lower, but it'll do here. if you're not a fan of sot-23, _you'd probably get away without the bat54s_ -- the MCP3208 has internal clamping diodes, so it will be ok. that said, the bat54s also serve the purpose of isolating the various channels from one another (when exceeding the range, ie when < 0V or > 3V3), so, in fact, **you want them to be there**. the ADC is a SPI device, and it's wired to the SPI port (chip select = CE1). 
 
-in an ideal world, one probably would have used a mcu for sampling the CVs. apart from the added complexity (not that much, admittedly), the pay-off (in terms of bandwidth) likely would have been nil though, as getting the data into pd (or comparable non-custom software) is limited by a number of factors. as it stands, regarding puredata the limit for both the SPI external and C programme is (mainly) the control rate (max: 1ms)   
+in an ideal world, one probably would have used a mcu for sampling the CVs. apart from the added complexity (not that much, admittedly), the pay-off (in terms of bandwidth) likely would have been nil though, as getting the data into pd (or comparable non-custom software) is limited by a number of factors. as it stands, regarding puredata the limit for both the SPI external and C programme is (mainly) the pd 'control rate' (1ms max)   
 
 
 **CV inputs 7-8:** same thing, but without the pot/manual offset. (the fixed negative offset is such that the inputs are bipolar).
