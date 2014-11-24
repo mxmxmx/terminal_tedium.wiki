@@ -13,3 +13,17 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first)
 
 - now we need to configure some things: run `sudo raspi-config`. in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool.
+
+- finally, install **wiringPi** and some python stuff, we'll need that later. first, update everything, if you haven't already done so:
+
+`sudo apt-get update`  
+`sudo apt-get upgrade`
+
+### wiringPi:
+
+you can follow the instructions here: http://wiringpi.com/download-and-install/
+
+### python:
+
+`sudo apt-get install python-setuptools python-pip python-dev`  
+`sudo pip install spidev`
