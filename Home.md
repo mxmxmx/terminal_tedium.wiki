@@ -13,4 +13,6 @@
 
 (5) [testing the ADC](https://github.com/mxmxmx/terminal_tedium/wiki/ADC)
 
-(6) [putting it all together](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
+(6) [testing the digital I/O](https://github.com/mxmxmx/terminal_tedium/wiki/digital)
+
+(7) [putting it all together](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
