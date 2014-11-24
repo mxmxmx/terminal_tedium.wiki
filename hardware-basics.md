@@ -1,7 +1,7 @@
 # terminal tedium
 
 
-### /* a simple eurorack breakout board for the raspberry pi (A+, B+, odroid w). it’s meant to be used headless (hence the name (a.o.)) */
+*/* a simple eurorack breakout board for the raspberry pi (A+, B+, odroid w). it’s meant to be used headless (hence the name (a.o.)) */*
 
 ![](https://farm6.staticflickr.com/5602/15151692744_667437ae88_z.jpg)
 
