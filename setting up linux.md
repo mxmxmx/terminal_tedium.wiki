@@ -10,4 +10,6 @@ these steps are identical for a+, b+ and odroid w. you'll need a internet connec
 
 - **access the device**. i'd recommend ssh + using a wlan dongle. when using a model b+, you can alternatively use the ethernet port. still alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954
 
-- once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`
+- once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot.
+
+- now we need to configure some things: run `sudo raspi-config` 
