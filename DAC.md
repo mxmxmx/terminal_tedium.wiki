@@ -1,0 +1,24 @@
+testing the DAC / setting up the PCM5102a
+
+- first, in the terminal, run:
+ `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
+
+`#blacklist spi-bcm2708`  
+`blacklist i2c-bcm2708`
+
+- save and exit the editor. next up, `sudo nano /etc/modules`. this should look like so:
+
+`snd_soc_bcm2708_i2s`   
+`bcm2708_dmaengine`   
+`snd_soc_pcm5102a`  
+`snd_soc_hifiberry_dac`
+
+- save and reboot. now let's check whether the device is enabled: running `aplay -l` you should see: 
+
+`**** List of PLAYBACK Hardware Devices ****` 
+
+`card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pcm5102a-hifi-0 []`  
+  `Subdevices: 0/1`  
+  `Subdevice #0: subdevice #0`
+
+- let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto your rpi/odroid (with scp, say). plug a patchable(s) into the L and/or R outputs. run `aplay /path_to_file/file.wav`. you should see this: `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo` --- and more importantly, you should also hear some sounds.
