@@ -17,6 +17,6 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 - next, we'll set up the PCM5102a. in the terminal, run:
  `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
 
-`#blacklist spi-bcm2708`
+`#blacklist spi-bcm2708`  
 `blacklist i2c-bcm2708`
 
