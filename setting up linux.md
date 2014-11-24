@@ -4,9 +4,9 @@ these steps are identical for a+, b+ and odroid w. you'll need a internet connec
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/
 
-- prepare the SD card -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
+- prepare the micro SD card (class 10) -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
-- plug the raspberry into the terminal tedium, power it up - the power LED should be on now and the activity LED should begin to indicate some, well, activity.
+- insert the micro SD card, plug the raspberry into the terminal tedium, power it up - the power LED should be on now and the activity LED should begin to indicate some, well, activity.
 
 - **access the device**. i'd recommend ssh + using a wlan dongle. when using a model b+, you can alternatively use the ethernet port. still alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954
 
