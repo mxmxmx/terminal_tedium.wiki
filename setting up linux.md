@@ -29,9 +29,10 @@ these steps are identical for a+, b+ and odroid w. you'll need an internet conne
 
 - save and reboot. now let's check whether the device is enabled: running `aplay -l` you should see: 
 
-_**** List of PLAYBACK Hardware Devices ****  _
-_card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pcm5102a-hifi-0 []  _
-  _Subdevices: 0/1  _
-  _Subdevice #0: subdevice #0_
+`**** List of PLAYBACK Hardware Devices ****` 
+
+`card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pcm5102a-hifi-0 []`  
+  `Subdevices: 0/1`  
+  `Subdevice #0: subdevice #0`
 
 
