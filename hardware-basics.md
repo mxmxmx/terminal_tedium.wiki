@@ -37,4 +37,4 @@ in an ideal world, one probably would have used a mcu for sampling the CVs. apar
 **digital outputs 1-2:**  standard non-inverting op amp configuration (**note the LM358 – you can’t use a TL072 here**). Following the resistor values as indicated on the pcb will yield 3x gain, or 10v pulses.
 
 
-**power:** using a 7805 will do; more efficient (and more $) would be using the RECOM equivalent. the 0.5A version is sufficient (ie R-785.0-0.5). the DAC itself is powered from the ADP150 'ultralow noise' linear regulator (as is the ADC). there's a jumper ('5V') right next to the 2x20 header, you normally want to connect this. (disconnect it, if, for some reason, you want to power the raspberry from usb or external DC supply).
+**power:** using a 7805 will do; more efficient (and more $) would be using the RECOM equivalent. the 0.5A version is sufficient (ie R-785.0-0.5). the DAC itself is powered from the ADP150 'ultralow noise' linear regulator (as is the ADC). *there's a jumper ('5V') right next to the 2x20 header -- you normally want to connect this.* (disconnect it, if, for some reason, you want to power the raspberry from usb or external DC supply).
