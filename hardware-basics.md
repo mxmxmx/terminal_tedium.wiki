@@ -22,7 +22,7 @@ Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (
 
 ![](https://farm8.staticflickr.com/7530/15864361851_b1bf07735b_b.jpg)
 
-the 1k series resistor can/could be much lower, but it'll do here. if you're not a fan of sot-23, _you'd probably get away without the bat54s_ -- the MCP3208 has internal clamping diodes, so it will be ok. that said, the bat54s also serve the purpose of isolating the various channels from one another (when exceeding the range, ie when < 0V or > 3V3), so, in fact, **you want them to be there**. the ADC is a SPI device, and it's wired to the SPI port (chip select = CE1). 
+the 1k series resistor can/could be much lower, but it'll do here. if you're not a fan of sot-23, _you'd probably get away without the bat54s_ -- the MCP3208 has internal clamping diodes, so it will be ok. that said, the bat54s also serve the purpose of isolating the various channels from one another (when exceeding the range, ie when < 0V or > 3V3). so, in fact, **you want them to be there**. the ADC is a SPI device, and it's wired to the SPI port (chip select = CE1). 
 
 in an ideal world, one probably would have used a mcu for sampling the CVs. apart from the added complexity (not that much, admittedly), the pay-off (in terms of bandwidth) likely would have been nil though, as getting the data into pd (or comparable non-custom software) is limited by a number of factors. as it stands, regarding puredata the limit for both the SPI external and C programme is (mainly) the pd 'control rate' (1ms max)   
 
@@ -37,4 +37,4 @@ in an ideal world, one probably would have used a mcu for sampling the CVs. apar
 **digital outputs 1-2:**  standard non-inverting op amp configuration (**note the LM358 – you can’t use a TL072 here**). Following the resistor values as indicated on the pcb will yield 3x gain, or 10v pulses.
 
 
-**power:** using a 7805 will do; more efficient (and more $) would be using the RECOM equivalent. the 0.5A version is sufficient (ie R-785.0-0.5). the DAC itself is powered from the ADP150 'ultralow noise' linear regulator (as is the ADC). 
+**power:** using a 7805 will do; more efficient (and more $) would be using the RECOM equivalent. the 0.5A version is sufficient (ie R-785.0-0.5). the DAC itself is powered from the ADP150 'ultralow noise' linear regulator (as is the ADC). there's a jumper ('5V') right next to the 2x20 header, you normally want to connect this. (disconnect it, if, for some reason, you want to power the raspberry from usb or external DC supply).
