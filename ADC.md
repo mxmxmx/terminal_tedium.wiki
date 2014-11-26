@@ -1,4 +1,4 @@
-### next, let's see the ADC is doing ok.
+### ADC doing ok?
 
 - get the ADC-to-FUDI 'converter' thingie here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/adc2FUDI.c, and move it onto your rpi/odroid (scp). it doesn't matter where it goes, choose/make a folder you like.
 
