@@ -1,1 +1,17 @@
+### next, let's see the ADC is doing ok.
+
+- get the ADC-to-FUDI 'converter' thingie here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/adc2FUDI.c, and move it onto your rpi/odroid (scp). it doesn't matter where it goes, choose/make a folder you like.
+
+- cd into that folder and compile it: in the terminal, run  
+`gcc adc2FUDI.c -lwiringPi -std=c99 -Wall -o adc2FUDI`
+
+- the next steps assume both your rpi and notebook/computer are on the same network (wifi) or connected with an ethernet cable, on your **(proper) computer**, open up puredata and create a simple **[netreceive]** patch like the one below (example is using port 54321). the 8 ADC channels are prefixed with # 0-7, so we tap them with **[route 0 1 2 3 4 5 6 7]**
+
 ![](https://farm9.staticflickr.com/8589/15681789287_b6ce4fb3bc_b.jpg)
+
+- now run the little program above. on your rpi/odroid, in the respective directory, run `sudo ./adc2FUDI [IP-address] 54321 10 &`, where the IP-address is that _of your notebook_, '10' a variable relating to the ADC update rate.
+
+-  terminal tedium / the ADC should now transmit to your computer. turning the knobs, you should see values from 0-4095 coming in (mapping is: top/bottom from left to right == 1-2/3-4/5-6). outputs 6 and 7 should be steady at around 2048. those are the two CV inputs without manual offset. patch a lfo or the like into the CV jacks, to check they're ok, too.
+
+- if turning the knobs fully CCW doesn't get you down to zero, that'll be due to variations in the resistors. if you're annoyed by this, you could either: change the line `#define RESOLUTION 4095` in the C program (the - inverted - ADC reading is subtracted from it. make sure you take care of cases when the difference is < 0); or change the resistors. (to be on the save side, using 47k rather then 49k9 would be an option). generally speaking though, it doesn't matter much.
+
