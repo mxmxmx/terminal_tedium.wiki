@@ -1,6 +1,6 @@
 ### ADC doing ok?
 
-- get the ADC-to-FUDI 'converter' thingie here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/adc2FUDI.c, and move it onto your rpi/odroid (scp). it doesn't matter where it goes, choose/make a folder you like.
+- get the ADC-to-FUDI 'converter' thingie here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/adc2FUDI.c, and move it onto your rpi/odroid (scp). it doesn't matter where it goes, choose/make a folder you like. ('FUDI' is the serial protocol used by pd: http://en.wikipedia.org/wiki/FUDI)
 
 - cd into that folder and compile it: in the terminal, run  
 `gcc adc2FUDI.c -lwiringPi -std=c99 -Wall -o adc2FUDI`
