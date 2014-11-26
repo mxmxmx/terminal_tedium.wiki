@@ -11,7 +11,7 @@
 
 - now run the little program above. on your rpi/odroid, in the respective directory, run `sudo ./adc2FUDI [IP-address] 54321 10 &`, where [IP-address] the IP-address of your _notebook_ (most likely something like 192.168.0.xx), '10' a variable relating to the ADC update rate.
 
--  terminal tedium / the ADC should now transmit to your computer. turning the knobs, you should see values from 0-4095 coming in (mapping is: top/bottom from left to right == 1-2/3-4/5-6). outputs 6 and 7 should be steady at around 2048. those are the two CV inputs without manual offset. patch a lfo or the like into the CV jacks, to check they're ok, too. 
+-  terminal tedium / the ADC should now transmit to your computer. turning the knobs, you should see values from 0-4095 coming in (mapping is: top/bottom from left to right == 1-2/3-4/5-6). outputs 6 and 7 should be steady at around 2048. those are the two CV inputs without manual offset. patch a lfo or the like into the CV jacks, to check they behave ok, too. 
 
 - the values you see should be steady, ie not flipping around a great deal. if not, check your soldering or whether you didn't forget to solder something (caps, jacks, pots?). ditto if you don't get meaningful results.
 
