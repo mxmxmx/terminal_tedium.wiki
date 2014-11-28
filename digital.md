@@ -1,7 +1,8 @@
 **compile the "tt_gpio.c" external (digital outputs).**
 
 - get it here: https://github.com/mxmxmx/terminal_tedium/tree/master/software
-move it onto the rpi/odroid (odroid needs two tiny little changes. see the c. file). compile it:
+
+- also get the pd patch named "D_outtest.pd". move them onto the rpi/odroid (odroid needs two tiny little changes. see the c. file/below). compile tt_gpio:
 
 `gcc -c tt_gpio.c -o tt_gpio.o -lwiringPi`
 
@@ -10,3 +11,7 @@ move it onto the rpi/odroid (odroid needs two tiny little changes. see the c. fi
 - and move to your externals folder, e.g.
 
 `sudo mv tt_gpio.pd_linux /usr/lib/pd/extra/`
+
+- next, in the directory where you put the pd file, run `sudo puredata -noadc -nogui D_outtest.pd` -- you should see the leds flashing
+
+
