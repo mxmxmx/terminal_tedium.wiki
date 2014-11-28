@@ -2,7 +2,7 @@
 
 - get it here: https://github.com/mxmxmx/terminal_tedium/tree/master/software
 
-- also get the pd patch named "D_outtest.pd". move them onto the rpi/odroid (odroid needs two tiny little changes. see the c. file or below). compile tt_gpio:
+- also get the pd patch named "D_outtest.pd". move them onto the rpi/odroid (odroid needs two tiny little changes. see the c. file or below). compile `tt_gpio`:
 
 `gcc -c tt_gpio.c -o tt_gpio.o -lwiringPi`
 
