@@ -16,4 +16,8 @@
 
 `sudo puredata -noadc -nogui D_outtest.pd`  ... you should see the leds flashing
 
+- when using odroid w, different GPIO pins are used so you need to change these two lines in tt_gpio.c (before compiling) to read:
 
+`const uint8_t CLK1 = 34;`
+`const uint8_t CLK2 = 35;`
+ 
