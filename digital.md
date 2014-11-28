@@ -1,3 +1,6 @@
+#outputs:
+
+
 **compile the "tt_gpio.c" external (digital outputs).**
 
 - get it here: https://github.com/mxmxmx/terminal_tedium/tree/master/software
