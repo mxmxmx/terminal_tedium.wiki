@@ -20,7 +20,7 @@
 
 - last. optimisations etc. there's lots of room for improvement/experimentation. you might consider using a different distribution, there's realtime kernels or using jack (not ALSA). some simple/basics things can be found in this script: https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start  (in particular, note the line 
 `echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`). 
-you can simply add it to rc.local, too, **before** the pd script. ie:
+you can simply add it to rc.local, too, **before** the pd script (and after chmod). ie:
 
 `sudo /home/pi/PD/rt_start`
 
