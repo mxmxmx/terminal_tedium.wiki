@@ -28,7 +28,12 @@
 
 `sudo puredata -noadc -nogui D_outtest.pd`  ... you should see the leds flashing
 
+![](https://farm8.staticflickr.com/7559/15875779046_15fe4ae651_c.jpg)
+
+- the external is called `[tt_gpio]`, it has three inlets and two arguments `[tt_gpio 0 0]`, the initial states: 0 = low, 1 = high. sending any message > 1 will pull the output high, sending 0 will pull it low. the leftmost inlet has no function. (NB: in the pic, the external wasn't created because that was on osx)
+
 ###notes:
+
 - when using odroid w, different GPIO pins are used so you need to change these two lines in tt_gpio.c (before compiling) to read:
 
 `const uint8_t CLK1 = 34;`
