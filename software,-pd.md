@@ -16,4 +16,12 @@
 
 - finally, we need some kind of start-up script(s), in which we launch pd, adc2FUDI and which takes care of a few other things as well. an example can be found here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd . it simply calls a patch called pv.pd located in the folder /home/pi/PD/ . adjust the name of the patch to whatever you're using, and/or if using pd-extended. more complex things (like changing patches) is possible of course, but requires some more complex little programs running in the background.
 
-- put that script in a folder of your choice, say 'PD' (that what the example is using: /home/pi/PD/). make it executable - `sudo chmod 755`. entering `/home/pi/PD/pdpd` in the terminal should launch pd. next, we need to edit rc.local so that the script will run automatically at start-up. you can do so with `sudo nano /etc/rc.local`. simply add the line `/home/pi/PD/pdpd`.
+- put that script in a folder of your choice, say 'PD' (that what the example is using: /home/pi/PD/). make it executable - `sudo chmod 755`. entering `/home/pi/PD/pdpd` in the terminal should launch pd. next, we need to edit rc.local so that the script will run automatically at start-up. you can do so with `sudo nano /etc/rc.local`. simply add the line `/home/pi/PD/pdpd`. reboot. your terminal tedium should be booting up now with both pd/your patch and the ADC running.
+
+- last. optimisations etc. there's lots of room for improvement/experimentation. you might consider using a different distribution, there's realtime kernels or using jack (not ALSA). some simple/basics things can be found in this script: https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start  (in particular, note the line 
+`echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`). 
+you can simply add it to rc.local, too, **before** the pd script. ie:
+
+`sudo /home/pi/PD/rt_start`
+
+`/home/pi/PD/pdpd`
