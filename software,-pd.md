@@ -6,17 +6,14 @@
 ![](https://farm9.staticflickr.com/8566/15903032982_343b83d3c8_b.jpg)
 
 
-the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] on the bottom right, which then just sends messages to the [tt_gpio] object, turning it on and off every other second. (that's one way of doing it. [pipe 200] determines the pulsewidth: 200 ms in this case). you have to call it with **sudo** because of the GPIO/SPI access:
+- the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] on the bottom right, which then just sends messages to the [tt_gpio] object, turning it on and off every other second. (that's one way of doing it. [pipe 200] determines the pulsewidth: 200 ms in this case). you have to call it with **sudo** because of the GPIO/SPI access:
 
 `sudo puredata -nogui -noadc x.pd` or, in case you're using pd-extended,
 
 `sudo pd-extended -nogui -noadc x.pd`
 
-the `-nogui` and `-noadc` flags do what they say: we need no graphical user interface and have no audio input.
+- the `-nogui` and `-noadc` flags do what they say: we need no graphical user interface and have no audio input.
 
-- finally, we need some kind of start-up script(s), in which we launch pd, adc2FUDI and which takes care of a few other things as well. an example can be found here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd
+- finally, we need some kind of start-up script(s), in which we launch pd, adc2FUDI and which takes care of a few other things as well. an example can be found here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd . it simply calls a patch called pv.pd located in the folder /home/pi/PD/ . adjust the name of the patch to whatever you're using, and/or if using pd-extended. more complex things (like changing patches) is possible of course, but requires some more complex little programs running in the background.
 
-- put that in a folder of your choice, say 'PD' (the example is using /home/pi/PD)
-
-
-
+- put that script in a folder of your choice, say 'PD' (that what the example is using: /home/pi/PD/). make it executable - `sudo chmod 755`. entering `/home/pi/PD/pdpd` in the terminal should launch pd. next, we need to edit rc.local so that the script will run automatically at start-up. you can do so with `sudo nano /etc/rc.local`. simply add the line `/home/pi/PD/pdpd`.
