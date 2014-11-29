@@ -11,5 +11,5 @@ the [loadbang] object on the top left puts out a bang when the patch is loaded a
 
 `sudo pd-extended -nogui -noadc x.pd`
 
-the `-nogui` and `-noadc` flags do what they say: we need no graphical user interface and have no [ADC~] (ie audio input).
+the `-nogui` and `-noadc` flags do what they say: we need no graphical user interface and have no [adc~] (ie audio input).
 
