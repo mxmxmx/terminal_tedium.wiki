@@ -5,6 +5,6 @@
 ![](https://farm9.staticflickr.com/8566/15903032982_b4e7c00ebd_c.jpg)
 
 
-the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object], which then just sends messages to the [tt_gpio] object, turning it on and off. (that's one way of doing it. [pipe 20] determines the pulsewidth: 20 ms in this case).
+the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] on the bottom righ, which then just sends messages to the [tt_gpio] object, turning it on and off every other second. (that's one way of doing it. [pipe 20] determines the pulsewidth: 20 ms in this case).
 
 
