@@ -30,7 +30,7 @@
 
 ![](https://farm8.staticflickr.com/7559/15875779046_15fe4ae651_c.jpg)
 
-- the external is called `[tt_gpio]`, it has three inlets and two arguments `[tt_gpio 0 0]`, the initial states: 0 = low, 1 = high. sending any message > 1 will pull the output high, sending 0 will pull it low. the leftmost inlet has no function. (NB: in the pic, the external wasn't created because that was on osx)
+- the external is called `[tt_gpio]`, it has three inlets and two arguments `[tt_gpio 0 0]`, the initial states (0 = low, 1 = high). sending any message > 1 will pull the output high, sending 0 will pull it low. the leftmost inlet has no function. (NB: in the pic, the external wasn't created because that was on osx)
 
 ###notes:
 
