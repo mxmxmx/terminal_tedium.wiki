@@ -1,6 +1,6 @@
 ### almost there / final steps
 
-- on the pd side, we just need to put together the elements, and make things start up on start-up. in terms of i/o we need **[netreceive]** and **[route]** for the inputs, **[tt_gpio]** and **[dac~]** for the outputs. a (the most) basic patch, not really doing anything much at all, would look like so:
+- on the pd end of things, we just need to put together the elements from before, and make things start up on start-up. in terms of i/o we need **[netreceive]** and **[route]** for the inputs, **[tt_gpio]** and **[dac~]** for the outputs. a (the most) basic patch, not really doing anything much at all, would look like so:
 
 ![](https://farm9.staticflickr.com/8566/15903032982_343b83d3c8_b.jpg)
 
