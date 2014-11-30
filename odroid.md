@@ -1,1 +1,10 @@
-w
+### using odroid w
+
+- there's no big difference in usage per se, but you need a/the adapter as the i2s signals are located elsewhere on the odroid w. the adapter just maps the odroid pin out to the 2x20 header used by the raspberry. the digital outputs differ, too: GPIO34 and 35 are used, not GPIO16 and 17. you need to modify the [external](https://github.com/mxmxmx/terminal_tedium/blob/master/software/tt_gpio.c) to make it work with the odroid w.
+
+- attaching the adapter. the side labelled "this side towards tt" goes toward the main pcb. there's two pin headers on the odroid; they're the same but mirrored. when attaching the odroid to the adapter, the side with the sd card slot should face up (ie face you), the pins go onto the other side. here's an image: 
+
+![](https://farm4.staticflickr.com/3855/15119109207_ec6ae9fa76_b.jpg)
+ 
+
+
