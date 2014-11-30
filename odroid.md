@@ -6,8 +6,9 @@
 
 `const uint8_t CLK2 = 35;`
 
-- attaching the adapter. the side labelled "this side towards tt" goes toward the main pcb. there's two pin headers on the odroid; they're the same but mirrored. when attaching the odroid to the adapter, the side with the sd card slot should face up (ie face you), the pins go onto the other side. here's an image: 
+- attaching the adapter. the side labelled "this side towards tt" goes toward the main pcb. there's two pin headers on the odroid; they're the same but mirrored. when attaching the odroid to the adapter, the side with the sd card slot should face up (ie face you), the pins go onto the other side. here's an image:
 
 ![](https://farm4.staticflickr.com/3855/15119109207_ec6ae9fa76_b.jpg)
- 
+
+
 
