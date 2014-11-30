@@ -16,3 +16,5 @@
 (6) [testing the digital I/O](https://github.com/mxmxmx/terminal_tedium/wiki/digital)
 
 (7) [putting it all together](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
+
+(*) [using odroid w](https://github.com/mxmxmx/terminal_tedium/wiki/odroid)
