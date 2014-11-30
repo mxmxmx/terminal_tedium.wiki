@@ -17,4 +17,4 @@
 
 (7) [putting it all together](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
 
-(*) [using odroid w](https://github.com/mxmxmx/terminal_tedium/wiki/odroid)
+(0) [using odroid w](https://github.com/mxmxmx/terminal_tedium/wiki/odroid)
