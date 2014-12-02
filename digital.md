@@ -5,6 +5,7 @@
 ![](https://farm8.staticflickr.com/7492/15715532969_4f2eccb4e4_c.jpg)
 
 - back on your raspberry, run `sudo ./adc2FUDI [IP-address] 54321 10 &` (make sure no instance of adc2FUDI is still running). patching a clock into the trigger inputs should result in corresponding 'bangs'; ditto when pushing the buttons. the mapping is (from left to right: 8: clock 1 (top left), 9: clock 2 (top right), 10: clock 3 (bottom left), 11: clock 4 (bottom right), 12: top button, 13: middle button, 14: bottom button)
+- note that the tactile switches need the pullups on the GPIO. that's **pullup.py** is doing. (see the pdpd example script: `sudo python /home/pi/pullup.py` is called before adc2FUDI)
 
 
 #outputs:
