@@ -4,7 +4,7 @@ you can follow the values indicated on the pcb. no special precautions required 
 
 - **don’t solder the one 49k9 resistor** in the vicinity of the top-most TL072 (as shown in the pic) - 
 
-- **substitute diodes with 33k resistors** (near the bottom right side of the board)
+- **substitute the four 'mini-melf' diodes with 33k resistors** (near the bottom right side of the board)
 
 ![](https://farm9.staticflickr.com/8651/15747723346_27b3edb612_c.jpg)
 
