@@ -6,7 +6,7 @@
 `#blacklist spi-bcm2708`  
 `blacklist i2c-bcm2708`
 
-- save and exit the editor. next up, `sudo nano /etc/modules`. this should look like so:
+- save and exit the editor. next up, edit /etc/modules: `sudo nano /etc/modules`. subsequently, this should look like so:
 
 `snd_soc_bcm2708_i2s`   
 `bcm2708_dmaengine`   
