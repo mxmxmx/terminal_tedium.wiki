@@ -8,7 +8,7 @@ you can follow the values indicated on the pcb. no special precautions required 
 
 ![](https://farm9.staticflickr.com/8651/15747723346_27b3edb612_c.jpg)
 
-here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining ones are TL072 and LM358 respectively. 'FERR' is for FERRITE. replace these with 10R resistors, if you don't have any. 0.1 = 100n. i'd solder the electrolytic caps onto the bottom side, as pictured here:
+here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining ones are TL072 and LM358 respectively. 'FERR' is for FERRITE. replace these with 10R resistors, if you don't have any. 0.1 = 100n. you can/should solder the electrolytic caps onto the bottom side, as pictured here:
 
 ![](https://farm8.staticflickr.com/7575/15610014797_db8c993e70_h.jpg)
 
