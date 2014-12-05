@@ -19,6 +19,6 @@ here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining 
 ![](https://farm8.staticflickr.com/7523/15175662293_5ad213f15d_h.jpg)
 
 
-view from the back, with model b+ mounted (NB: you don't want to use a usb wifi dongle, or, indeed, any usb device, in normal operation. it'll incur unpretty fluctuations in current draw)
+view from the back, with model b+ mounted (NB: you don't want to use a usb wifi dongle, or, indeed, any usb device, in normal operation. it'll incur unpretty fluctuations in current draw):
 
 ![](https://farm6.staticflickr.com/5611/15795100355_6e40ff0417_h.jpg)
