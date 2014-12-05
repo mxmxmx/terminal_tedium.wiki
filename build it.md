@@ -13,7 +13,7 @@ here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining 
 ![](https://farm8.staticflickr.com/7575/15610014797_db8c993e70_h.jpg)
 
 
-soldering the 2x20 sockets. note the holes are fairly small, as there's traces routed in between them. most suitable sockets should fit easily though (the one in the BOM does). when using model b+, make sure you leave enough head room for the dual usb/ethernet sockets.
+**soldering the 2x20 sockets**. note the holes are fairly small, as there's traces routed in between them. most suitable sockets should fit easily though (the one in the BOM does). when using model b+, make sure you leave enough head room for the dual usb/ethernet sockets.
 
 
 ![](https://farm8.staticflickr.com/7523/15175662293_5ad213f15d_h.jpg)
