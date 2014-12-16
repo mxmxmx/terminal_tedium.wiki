@@ -6,7 +6,12 @@ you can follow the values indicated on the pcb. no special precautions required 
 
 - **substitute the four 'mini-melf' diodes with 33k resistors** (near the bottom right side of the board)
 
+rev A:
 ![](https://farm9.staticflickr.com/8651/15747723346_27b3edb612_c.jpg)
+
+rev B:
+
+![](https://farm8.staticflickr.com/7566/15847812020_4e183e322d_b.jpg)
 
 here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining ones are TL072 and LM358 respectively. 'FERR' is for FERRITE. replace these with 10R resistors, if you don't have any. 0.1 = 100n. **you can/should solder the electrolytic caps onto the bottom side**, as pictured here:
 
