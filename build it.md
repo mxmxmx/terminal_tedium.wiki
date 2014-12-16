@@ -2,7 +2,7 @@
 
 you can follow the values indicated on the pcb. no special precautions required except (see pictures below):
 
-- **don’t solder the one 49k9 resistor** in the vicinity of the top-most TL072 (as shown in the pic) - **NB: no longer an issue with more recent versions of the pcb.** (you can identify the version by spotting a/the resistor labelled "10k*" in the vicinity of the ADC, right next to the BAT54s diodes. if it's there, don't worry about 49k9 resistor):
+- **don’t solder the one 49k9 resistor** in the vicinity of the top-most TL072 (as shown in the pic) - **NB: no longer an issue with more recent versions of the pcb.** (you can identify the version by spotting a/the resistor labelled "10k*" in the vicinity of the ADC, right next to the BAT54s diodes. if it's there, don't worry about 49k9 resistor + ignore the resistor labelled "500R**"):
 
 - **substitute the four 'mini-melf' diodes with 33k resistors** (near the bottom right side of the board. both versions)
 
