@@ -22,7 +22,7 @@
 
 `ld --export-dynamic -shared -o tt_gpio.pd_linux tt_gpio.o -lc -lm -lwiringPi`
 
-- and move to your externals folder, e.g.
+- and move it to your externals folder, e.g.
 
 `sudo mv tt_gpio.pd_linux /usr/lib/pd/extra/`
 
