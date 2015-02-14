@@ -1,6 +1,6 @@
 ### ADC doing ok?
 
-- get the ADC-to-FUDI 'converter' thingie here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/adc2FUDI.c, and move it onto your rpi/odroid (scp or use wget). it doesn't matter where it goes, choose/make a folder you like. ('FUDI' is the serial protocol used by pd: http://en.wikipedia.org/wiki/FUDI)
+- get the ADC-to-FUDI 'converter' thingie here (*): https://github.com/mxmxmx/terminal_tedium/blob/master/software/adc2FUDI.c, and move it onto your rpi/odroid (scp or use wget). it doesn't matter where it goes, choose/make a folder you like. ('FUDI' is the serial protocol used by pd: http://en.wikipedia.org/wiki/FUDI).
 
 - cd into that folder and compile it: in the terminal, run  
 `gcc adc2FUDI.c -lwiringPi -std=c99 -Wall -o adc2FUDI`
@@ -17,3 +17,4 @@
 
 - if turning the knobs fully CCW doesn't get you down to zero, that'll be due to variations in the resistors. if you're annoyed by this, you could either: change the line `#define RESOLUTION 4095` in the C program (the - inverted - ADC reading is subtracted from it. make sure you take care of cases when the difference is < 0); or change the resistors. (to be on the save side, using 47k rather then 49k9 would be an option). generally speaking though, it doesn't matter much.
 
+- (*) alternatively, you might want to try a/the [spi external](https://github.com/mxmxmx/rpio/tree/master/spi%20external)
