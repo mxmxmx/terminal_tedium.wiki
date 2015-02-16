@@ -1,5 +1,10 @@
 ###testing the DAC / setting up the PCM5102a
 
+update: the procedure below is obsolete / changed as of jan 2015 (linux 3.18.x). you now have to edit /boot/config.txt and /etc/asound.conf (detailed instructions to follow).
+
+
+**old instructions**
+
 - first, in the terminal, run:
  `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
 
