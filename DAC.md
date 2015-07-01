@@ -6,7 +6,7 @@ update: the procedure below is obsolete / changed as of jan 2015 (linux 3.18.x).
 
 `sudo nano /boot/config.txt`
 
-and add:
+and simply add:
 
 `dtoverlay=hifiberry-dac`
 
@@ -17,10 +17,15 @@ and add:
 and add: 
 
 `pcm.!default  {`
+
  `type hw card 0`
+
 `}`
+
 `ctl.!default {`
+
  `type hw card 0`
+
 `}`
 
 
