@@ -18,15 +18,11 @@ and add:
 
 ```
 pcm.!default  {
-
   type hw card 0
-
 }
 
 ctl.!default {
-
   type hw card 0
-
 }
 ```
 
