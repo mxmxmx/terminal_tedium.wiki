@@ -30,8 +30,21 @@ ctl.!default {
 
 reboot.
 
+4) 
 
-**old instructions (pre 3.18.x)**
+ running `aplay -l` you should now see: 
+
+```
+**** List of PLAYBACK Hardware Devices ****
+
+card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pcm5102a-hifi-0 [] 
+  Subdevices: 0/1
+  Subdevice #0: subdevice #0
+```
+
+
+
+***old instructions (pre 3.18.x)***
 
 - first, in the terminal, run:
  `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
