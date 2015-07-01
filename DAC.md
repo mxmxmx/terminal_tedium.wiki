@@ -28,6 +28,9 @@ and add:
 
 `}`
 
+3) 
+
+reboot.
 
 
 **old instructions (pre 3.18.x)**
