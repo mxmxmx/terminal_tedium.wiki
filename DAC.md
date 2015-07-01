@@ -1,6 +1,6 @@
 ###testing the DAC / setting up the PCM5102a
 
-update: the procedure below is obsolete / changed as of jan 2015 (linux 3.18.x). you now have to edit /boot/config.txt and /etc/asound.conf ; specifically, do:
+update: the procedure changed as of jan 2015 (linux 3.18.x). you now have to edit /boot/config.txt and /etc/asound.conf ; specifically, do:
 
 1) 
 
