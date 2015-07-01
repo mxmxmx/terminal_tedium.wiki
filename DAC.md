@@ -16,9 +16,9 @@ and simply add:
 
 and add: 
 
-`pcm.!default  {`
+`pcm.!default  {
 
- `type hw card 0`
+ type hw card 0
 
 `}`
 
