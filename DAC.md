@@ -16,9 +16,9 @@ and simply add:
 
 and add: 
 
-`pcm.!default  {
+`pcm.!default  {`
 
- type hw card 0
+ `type hw card 0`
 
 `}`
 
@@ -30,7 +30,7 @@ and add:
 
 
 
-**old instructions**
+**old instructions (pre 3.18.x)**
 
 - first, in the terminal, run:
  `sudo nano /etc/modprobe.d/raspi-blacklist.conf`. edit it to look like this: 
