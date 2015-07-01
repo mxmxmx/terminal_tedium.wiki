@@ -27,7 +27,8 @@ ctl.!default {
 
   type hw card 0
 
-}```
+}
+```
 
 3) 
 
