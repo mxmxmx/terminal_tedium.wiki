@@ -14,7 +14,7 @@
 
 **compile the "tt_gpio.c" external (digital outputs).**
 
-- get it here: https://github.com/mxmxmx/terminal_tedium/tree/master/software
+- get it here: https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals
 
 - also get the pd patch named "D_outtest.pd". move them onto the rpi/odroid (odroid needs two tiny little changes. see the c. file or below). compile `tt_gpio`(from within the directory you put it):
 
