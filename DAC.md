@@ -46,6 +46,7 @@ card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pc
 
 let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto your rpi/odroid (with scp, say). plug a patchcable(s) into the L and/or R outputs. run `aplay /path_to_file/file.wav`. you should see this:   
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo`. 
+
 **more importantly, you should also hear some sound, nice and clean, from both the L and R outputs**
 
 
