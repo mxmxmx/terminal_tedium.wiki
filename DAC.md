@@ -1,6 +1,28 @@
 ###testing the DAC / setting up the PCM5102a
 
-update: the procedure below is obsolete / changed as of jan 2015 (linux 3.18.x). you now have to edit /boot/config.txt and /etc/asound.conf (detailed instructions to follow).
+update: the procedure below is obsolete / changed as of jan 2015 (linux 3.18.x). you now have to edit /boot/config.txt and /etc/asound.conf ; specifically, do:
+
+1) 
+
+`sudo nano /boot/config.txt`
+
+and add:
+
+`dtoverlay=hifiberry-dac`
+
+2) 
+
+`sudo nano /etc/asound.conf`
+
+and add: 
+
+`pcm.!default  {`
+ `type hw card 0`
+`}`
+`ctl.!default {`
+ `type hw card 0`
+`}`
+
 
 
 **old instructions**
