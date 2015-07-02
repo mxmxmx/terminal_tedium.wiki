@@ -32,7 +32,7 @@
 
 ![](https://farm1.staticflickr.com/421/19355300335_65af7168c5.jpg)
 
-- alternatively, use adc2FUDI.c -- see the note (^) at the bottom of the page
+- alternatively, use adc2FUDI.c -- see the note (†) at the bottom of the page
 
 =============================================================================================
 
@@ -46,7 +46,7 @@
 
 ======================================================================================================
 
-( ^ ) alternatively, the inputs can be handled by adc2FUDI.c; just uncomment everything relating to the GPIO, and recompile; in this case, usage is analogous to the ADC / as follows: 
+(†) alternatively, the inputs can be handled by adc2FUDI.c; just uncomment everything relating to the GPIO, and recompile; in this case, usage is analogous to the ADC / as follows: 
 
 ![](https://farm8.staticflickr.com/7492/15715532969_4f2eccb4e4_c.jpg)
 
