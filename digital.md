@@ -30,7 +30,7 @@
 
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width to 50ms might look like this:
 
-![](https://farm1.staticflickr.com/421/19355300335_ae31fc6666_b.jpg)
+![](https://farm1.staticflickr.com/421/19355300335_ae31fc6666_z.jpg)
 
 - alternatively, use adc2FUDI.c -- see the note (^) at the bottom of the page
 
