@@ -1,6 +1,7 @@
 #inputs:
 
-- note that the tactile switches need the **internal pullups** on the GPIO to work. that's what **pullup.py** is doing. (see the [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) example script: there, `sudo python /home/pi/pullup.py` is called before pd to do just that.)
+- note that the tactile switches need the **internal pullups** on the GPIO to work. that's what **pullup.py** is doing. (see the [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) example script: 
+there, `sudo python /home/pi/pullup.py` is called before pd to do just that.)
 
 -  for gate inputs and the switches, use the [input external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) called [tedium_input <GPIO#>]: **compile the "tedium_input.c" external (digital inputs) or use the pre-compiled external**; then move `tedium_input.pd_linux` to your externals folder, e.g.:
 
