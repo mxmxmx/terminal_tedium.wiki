@@ -14,7 +14,7 @@
 
 `sudo mv tedium_input.pd_linux /usr/lib/pd/extra/` 
 
-- next, run the test-patch called D_intest.pd (from the software folder):
+- next, run the test-patch called [D_intest.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software)
 
 `sudo puredata -noadc -nogui -rt D_intest.pd`  
 
