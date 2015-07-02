@@ -17,4 +17,6 @@
 
 - if turning the knobs fully CCW doesn't get you down to zero, that'll be due to variations in the resistors. if you're annoyed by this, you could either: change the line `#define RESOLUTION 4095` in the C program (the - inverted - ADC reading is subtracted from it. make sure you take care of cases when the difference is < 0); or change the resistors. (to be on the save side, using 47k rather then 49k9 would be an option). generally speaking though, it doesn't matter much.
 
-- (*) alternatively, you might want to try a/the [spi external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [terminal_tedium_adc]; there's also a set of corresponding dummy-externals for osx, to make development of patches easier.
+- (*) alternatively, you might want to try a/the [spi external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [terminal_tedium_adc]; there's also a set of corresponding dummy-externals for osx, to make development of patches easier:
+
+![](https://farm1.staticflickr.com/343/19162445109_b2a5d0333b_z.jpg)
