@@ -12,19 +12,12 @@
 #outputs:
 
 
-**compile the "tt_gpio.c" external (digital outputs).**
+**compile the "tedium_output.c" external (digital outputs) or use the pre-compiled external**
 
 - get it here: https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals
 
-- also get the pd patch named "D_outtest.pd". move them onto the rpi/odroid (odroid needs two tiny little changes. see the c. file or below). compile `tt_gpio`(from within the directory you put it):
-
-`gcc -c tt_gpio.c -o tt_gpio.o -lwiringPi`
-
-`ld --export-dynamic -shared -o tt_gpio.pd_linux tt_gpio.o -lc -lm -lwiringPi`
-
-- and move it to your externals folder, e.g.
-
-`sudo mv tt_gpio.pd_linux /usr/lib/pd/extra/`
+- also get the pd patch named "D_outtest.pd". move them onto the rpi/odroid (odroid needs two tiny little changes. see the c. file or below). move `tedium_output.pd_linux` to your externals folder, e.g.:
+`sudo mv tedium_output.pd_linux /usr/lib/pd/extra/`
 
 - next, in the directory where you put the pd file, run 
 
@@ -32,11 +25,11 @@
 
 ![](https://farm8.staticflickr.com/7559/15875779046_15fe4ae651_c.jpg)
 
-- the external is called `[tt_gpio]`, it has three inlets and two arguments `[tt_gpio 0 0]`, the initial states (0 = low, 1 = high). sending any message > 1 will pull the output high, sending 0 will pull it low. the leftmost inlet has no function. (NB: in the pic, the external wasn't created because that was on osx)
+- the external is called `[tedium_output]`, it has three inlets and two arguments `[tedium_output 0 0]`, the initial states (0 = low, 1 = high). sending any message > 1 will pull the output high, sending 0 will pull it low. the leftmost inlet has no function.
 
 ###notes:
 
-- when using odroid w, different GPIO pins are used so you need to change these two lines in tt_gpio.c (before compiling) to read:
+- when using odroid w, different GPIO pins are used so you need to change these two lines in tedium_output.c (before compiling) to read:
 
 `const uint8_t CLK1 = 34;`
 `const uint8_t CLK2 = 35;`
