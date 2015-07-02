@@ -8,7 +8,7 @@
 
 - back on your raspberry, run pullup.py first; then do `sudo ./adc2FUDI [IP-address] 54321 10 &` (make sure no instance of adc2FUDI is still running). patching a clock into the trigger inputs should result in corresponding 'bangs'; ditto when pushing the buttons. (if using wifi, they're might be some latency. so don't worry). the mapping is (from left to right: 8: clock 1 (top left), 9: clock 2 (top right), 10: clock 3 (bottom left), 11: clock 4 (bottom right), 12: top button, 13: middle button, 14: bottom button)
 
-- alternatively, you can use the [input external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) called [tedium_input <GPIO#>]:  
+- alternatively, you can use the [input external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) called [tedium_input <GPIO#>], for example:  
 
 ![](https://farm4.staticflickr.com/3831/19322343896_7200d25d3a_z.jpg)
 
