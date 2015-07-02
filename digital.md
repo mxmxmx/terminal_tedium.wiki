@@ -12,6 +12,8 @@
 
 ![](https://farm4.staticflickr.com/3831/19322343896_7200d25d3a_z.jpg)
 
+- GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO 23, 24, and 25 are the tact switches.
+
 - alternatively, use adc2FUDI.c -- see the note (^) at the bottom of the page
 
 =============================================================================================
