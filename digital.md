@@ -1,4 +1,4 @@
-#inputs:
+#inputs/outputs:
 
 - note that the tactile switches need the **internal pullups** on the GPIO to work. that's what **pullup.py** is doing. see the [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) example script: 
 
