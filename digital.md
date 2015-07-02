@@ -1,8 +1,8 @@
 #inputs/outputs:
 
-- note that the tactile switches ***need*** the **internal pullups** on the GPIO to work. if using odroid w, also see the note (††) at the bottom of the page.
+- note that the tactile switches ***need*** the **internal pullups** on the GPIO to work. (if using odroid w, also see the note (††) at the bottom of the page.)
 
-- that's what **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing; ie it should be called during start-up! 
+- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that; ie it or something like it should be called during start-up! 
 
 - **so before testing the digital i/o, run pullup.py** : 
 
