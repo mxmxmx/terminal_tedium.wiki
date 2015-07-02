@@ -3,7 +3,7 @@
 
 - on the pd end of things, we just need to put together the elements from before, and make things start up on start-up, notably don't forget pullup.py. 
 
-- in terms of i/o we need either **[netreceive]** and **[route]** or **[terminal_tedium_adc]** for the ADC, **[tedium_input]** for the gates and switches; and **[tedium_output]** and **[dac~]** for the outputs. a (the most) basic patch (in this case using the adc external rather than [netreceive]) would look like so --  not really doing anything much at all:
+- in terms of i/o we need either **[netreceive]** and **[route]** or **[terminal_tedium_adc]** for the ADC; **[tedium_input]** for the gates and switches; and **[tedium_output]** and **[dac~]** for the outputs. a (the most) basic patch (in this case using the adc external rather than [netreceive]) would look like so --  not really doing anything much at all:
 
 ![](https://farm1.staticflickr.com/466/19342625032_5c3e97facd_b.jpg)
 
