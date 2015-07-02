@@ -6,7 +6,7 @@
 ![](https://farm1.staticflickr.com/466/19342625032_5c3e97facd_b.jpg)
 
 
-- the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] on the bottom right, which then just sends messages to the [tt_gpio] object, turning it on and off every other second. (that's one way of doing it. [pipe 200] determines the pulsewidth: 200 ms in this case). you have to call it with **sudo** because of the GPIO/SPI access:
+- the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] for the ADC; you have to call it with **sudo** because of the GPIO/SPI access:
 
 `sudo puredata -nogui -noadc x.pd` or, in case you're using pd-extended,
 
