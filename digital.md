@@ -4,7 +4,7 @@
 
 `sudo python /home/pi/pullup.py` is called before pd to do just that.
 
--  for gate inputs and the switches, best to use the [input external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) called [tedium_input <GPIO#>]: **compile the "tedium_input.c" external (digital inputs) or use the pre-compiled external**; then move `tedium_input.pd_linux` to your externals folder, e.g.:
+-  for gate inputs and the switches, best to use the [input external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) called [tedium_input <GPIO#>]. you can either compile "tedium_input.c" or use the pre-compiled external; either way, move `tedium_input.pd_linux` to your externals folder, e.g.:
 
 `sudo mv tedium_output.pd_linux /usr/lib/pd/extra/` 
 
