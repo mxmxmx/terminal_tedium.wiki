@@ -18,7 +18,7 @@
 
 `sudo puredata -noadc -nogui -rt D_intest.pd`  
 
-- essentially, that's just doing "clock-through", so any clock signal applied to gate inputs 1-4 should result in a gate output / the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. if this doesn't work: forgot to run pullup.py? if it still doesn't work, check your soldering around the NPN transistors.
+- essentially, that's just doing "clock-through", so any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. if this doesn't work: forgot to run pullup.py? if it still doesn't work, check your soldering around the NPN transistors.
 
 =========================================================================
 
