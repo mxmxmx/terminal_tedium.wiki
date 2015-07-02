@@ -3,7 +3,7 @@
 - get the ADC-to-FUDI 'converter' thingie here (*): https://github.com/mxmxmx/terminal_tedium/blob/master/software/adc2FUDI.c, and move it onto your rpi/odroid (scp or use wget). it doesn't matter where it goes, choose/make a folder you like. ('FUDI' is the serial protocol used by pd: http://en.wikipedia.org/wiki/FUDI).
 
 - cd into that folder and compile it: in the terminal, run  
-`gcc adc2FUDI.c -lwiringPi -std=c99 -Wall -o adc2FUDI`
+`gcc adc2FUDI.c -lwiringPi -std=c99 -Wall -O3 -o adc2FUDI`
 
 - the next steps assume both your rpi and notebook/computer are on the same network (wifi) or connected with an ethernet cable: on your **(proper) computer**, open up puredata and create a simple **[netreceive]** patch like the one below (example is using port 54321). the 8 ADC channels are prefixed with # 0-7 (that's what _adc2FUDI.c_ is doing), so we tap them with **[route 0 1 2 3 4 5 6 7]**
 
