@@ -26,7 +26,7 @@
 
 ![](https://farm4.staticflickr.com/3831/19322343896_7200d25d3a_z.jpg)
 
-- GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO 23, 24, and 25 are the tact switches.
+- this just toggles the gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO 23, 24, and 25 are the tact switches. [tedium_output 0 0] takes care of both outputs, the two zeros are the initial state (viz. off).
 
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width to 50ms might look like this (ie the part below [metro]):
 
