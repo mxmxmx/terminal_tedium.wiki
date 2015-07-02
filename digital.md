@@ -23,7 +23,7 @@
 
 `sudo puredata -noadc -nogui D_outtest.pd`  ... you should see the leds flashing
 
-![](https://farm8.staticflickr.com/7559/15875779046_15fe4ae651_c.jpg)
+![](https://farm1.staticflickr.com/392/19348326275_c511d7fc11_c.jpg)
 
 - the external is called `[tedium_output]`, it has three inlets and two arguments `[tedium_output 0 0]`, the initial states (0 = low, 1 = high). sending any message > 1 will pull the output high, sending 0 will pull it low. the leftmost inlet has no function.
 
