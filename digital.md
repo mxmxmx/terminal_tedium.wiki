@@ -32,7 +32,7 @@
 
 ![](https://farm1.staticflickr.com/421/19355300335_3c9847b643.jpg)
 
-- alternatively, use adc2FUDI.c -- see the note (†) at the bottom of the page
+- alternatively, use adc2FUDI.c for the inputs -- see the note (†) at the bottom of the page
 
 ###notes:
 
