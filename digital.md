@@ -26,21 +26,13 @@
 
 ![](https://farm4.staticflickr.com/3831/19322343896_7200d25d3a_z.jpg)
 
-- this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 0 0] sets/resets both outputs, GPIO 16 (middle inlet) and 26 (right inlet); the two arguments determine the initial state (0 in this case, viz. "off").
+- this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 0 0] sets/resets both outputs, GPIO 16 (middle inlet) and 26 (right inlet); the two arguments determine the initial state (0 in this case, viz. "off"). the leftmost inlet has no function.
 
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 100ms might look somewhat like this:
 
 ![](https://farm1.staticflickr.com/421/19355300335_3c9847b643.jpg)
 
 - alternatively, use adc2FUDI.c -- see the note (†) at the bottom of the page
-
-=============================================================================================
-
-- similarly for the outputs: 
-
-![](https://farm1.staticflickr.com/392/19348326275_c511d7fc11_c.jpg)
-
-- the external is called `[tedium_output]`, it has three inlets and two arguments `[tedium_output 0 0]`, the initial states (0 = low, 1 = high). sending any message > 1 will pull the output high, sending 0 will pull it low. the leftmost inlet has no function.
 
 ###notes:
 
