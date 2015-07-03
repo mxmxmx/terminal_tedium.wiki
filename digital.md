@@ -4,7 +4,7 @@
 
 - **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that; ie it or something like it should be called during start-up! 
 
-- **so before testing the digital i/o, run pullup.py** : 
+- **so before testing the digital i/o, run pullup.py**, eg : 
 
 `sudo python /home/pi/pullup.py`
 
@@ -26,7 +26,7 @@
 
 ![](https://farm4.staticflickr.com/3831/19322343896_7200d25d3a_z.jpg)
 
-- this just toggles the gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO 23, 24, and 25 are the tact switches. [tedium_output 0 0] takes care of both outputs, the two zeros are the initial state (viz. off).
+- this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 0 0] sets/resets both outputs, GPIO 16 (middle inlet) and 26 (right inlet); the two arguments determine the initial state (0 in this case, viz. "off").
 
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 100ms might look somewhat like this:
 
