@@ -28,7 +28,7 @@
 
 - this just toggles the gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO 23, 24, and 25 are the tact switches. [tedium_output 0 0] takes care of both outputs, the two zeros are the initial state (viz. off).
 
-- in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the top gate output (= middle inlet) to 100ms might look somewhat like this:
+- in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 100ms might look somewhat like this:
 
 ![](https://farm1.staticflickr.com/421/19355300335_3c9847b643.jpg)
 
