@@ -6,7 +6,7 @@ you can follow the values indicated on the pcb. no special precautions required 
 
 - **ignore/don't solder the resistor labelled "500R**"**, right below to the raspberry GPIO header. that's for testing purposes only / it connects to the raspberry 3v3 supply.
 
-- the BOM specs 8 x 100R, you can/should use them in place of the 1k resistors as indicated below (for simplicity's sake, it's ok, too, to just go with 1k):
+- the BOM specs 8 x 100R, you can use them in place of the 1k resistors as indicated below (or, for simplicity's sake, just go with 1k):
 
 ![](https://farm1.staticflickr.com/516/20290460330_8298e11289_o.png)
 
