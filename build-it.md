@@ -9,10 +9,10 @@ in addition:
 
 - **better to use 33k resistors where the four 'mini-melf' pads are** (the larger pads near the bottom right side of the board); the diodes would be fine, too. but 33k is what the BOM says.
 
-![](https://farm1.staticflickr.com/516/20290460330_8298e11289_o.png)
+![](https://farm1.staticflickr.com/516/20290460330_9eb96be5ce_o.png)
 
 
-- light blue: 33k, yellow: 100n (not labelled on pcb)
+- yellow: 33k, blue: 100n (not labelled on pcb)
 
 
 -----------------------------------------------
