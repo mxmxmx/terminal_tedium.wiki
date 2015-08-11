@@ -18,12 +18,11 @@ in addition:
 -----------------------------------------------
 
 - when soldering the SOIC parts, watch out for the LM358. 'FERR' is for FERRITE. replace these with 10R resistors, if you don't have any. 0.1 = 100n, 0.33 = 300n. 
-
 - the DAC, ADC, and (if you like) fancy op amp goes here -- the remaining ones are TL072 and LM358 respectively: 
 
 ![](https://farm8.staticflickr.com/7575/15610014797_db8c993e70_h.jpg)
 
-**you can/should solder the electrolytic caps onto the bottom side**, as pictured above.
+- **you can/should solder the electrolytic caps onto the bottom side**, as pictured above.
 
 - **soldering the 2x20 sockets**. note the holes are fairly small, as there's traces routed in between them. most suitable sockets should fit easily though (the one in the BOM does). when using model b+, make sure you leave enough head room for the dual usb/ethernet sockets.
 
