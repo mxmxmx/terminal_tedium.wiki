@@ -7,7 +7,7 @@ you can follow the values indicated on the pcb. no special precautions required
 
 in addition:
 
-- **use 33k resistors where the four 'mini-melf' pads are** (the larger pads near the bottom right side of the board); the diodes would be fine, too. but 33k is what the BOM says.
+- **better to use 33k resistors where the four 'mini-melf' pads are** (the larger pads near the bottom right side of the board); the diodes would be fine, too. but 33k is what the BOM says.
 
 - the BOM specs 8 x 100R, you can use them in place of the 1k resistors as indicated below (or, for simplicity's sake, just go with 1k):
 
