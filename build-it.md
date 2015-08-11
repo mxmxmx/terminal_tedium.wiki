@@ -12,7 +12,7 @@ in addition:
 ![](https://farm1.staticflickr.com/516/20290460330_9eb96be5ce_o.png)
 
 
-- yellow: 33k, blue: 100n (not labelled on pcb). also note the two pin header / jumper labelled `5v_pwr` -- it's connecting the raspi to 5V. so, typically, you want to connect it; don't connect it, if you want to supply the raspberry externally via usb.
+- yellow: 33k, blue: 100n (not labelled on pcb). also note the two pin header / jumper labelled `5v_pwr`. this connects the raspi to 5V. so, typically, you want to connect it; don't connect it, if you want to supply the raspberry externally via usb.
 
 
 -----------------------------------------------
