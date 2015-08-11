@@ -17,10 +17,12 @@ in addition:
 
 -----------------------------------------------
 
+- watch out for the LM358. 'FERR' is for FERRITE. replace these with 10R resistors, if you don't have any. 0.1 = 100n, 0.33 = 300n. 
+
 ![](https://farm8.staticflickr.com/7566/15847812020_4e183e322d_b.jpg)
 
 
-here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining ones are TL072 and LM358 respectively. 'FERR' is for FERRITE. replace these with 10R resistors, if you don't have any. 0.1 = 100n, 0.33 = 300n. **you can/should solder the electrolytic caps onto the bottom side**, as pictured here:
+here's where the DAC, ADC, and (if you like) fancy op amp goes -- the remaining ones are TL072 and LM358 respectively. **you can/should solder the electrolytic caps onto the bottom side**, as pictured here:
 
 ![](https://farm8.staticflickr.com/7575/15610014797_db8c993e70_h.jpg)
 
