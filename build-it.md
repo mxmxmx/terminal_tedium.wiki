@@ -30,6 +30,12 @@ in addition:
 ![](https://farm8.staticflickr.com/7523/15175662293_5ad213f15d_h.jpg)
 
 
+- if planning to use (only) the model A+, the socket obviously can be less tall:
+
+
+![](https://farm1.staticflickr.com/515/20473723042_06039b02d6_h.jpg)
+
+
 - view from the back, with model b+ mounted (NB: you don't want to use a usb wifi dongle, or, indeed, any usb device, in normal operation. it'll incur unpretty fluctuations in current draw):
 
 ![](https://farm6.staticflickr.com/5611/15795100355_6e40ff0417_h.jpg)
