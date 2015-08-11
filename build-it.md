@@ -1,12 +1,12 @@
 # building it up
 
-you can follow the values indicated on the pcb. no special precautions required except (see picture below):
+you can follow the values indicated on the pcb. no special precautions required *except*:
 
-- ### **ignore/don't solder the resistor labelled "500R**"**, right below to the raspberry GPIO header. that's for testing purposes only / it connects to the raspberry 3v3 supply.
+- **ignore/don't solder the resistor labelled "500R**"**, right below to the raspberry GPIO header. that's for testing purposes only / it connects to the raspberry 3v3 supply. (see picture below)
 
 in addition:
 
-- **substitute the four 'mini-melf' diodes with 33k resistors** (the larger pads near the bottom right side of the board); diodes would be fine, too. but 33k is what the BOM says.
+- **use 33k resistors where the four 'mini-melf' pads are** (the larger pads near the bottom right side of the board); the diodes would be fine, too. but 33k is what the BOM says.
 
 - the BOM specs 8 x 100R, you can use them in place of the 1k resistors as indicated below (or, for simplicity's sake, just go with 1k):
 
