@@ -1,6 +1,6 @@
-# building it up
+# building it 
 
-you can follow the values indicated on the pcb. no special precautions required *except*:
+### you can follow the values indicated on the pcb. no special precautions required **except**:
 
 - **ignore/don't solder the resistor labelled "500R**"**, right below to the raspberry GPIO header. that's for testing purposes only / it connects to the raspberry 3v3 supply. (see picture below)
 
