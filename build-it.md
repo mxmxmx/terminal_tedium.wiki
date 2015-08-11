@@ -18,11 +18,11 @@ you can follow the values indicated on the pcb. no special precautions required 
 
 - if you have a first batch pcb (unlikely at this point), **don’t solder the one 49k9 resistor** in the vicinity of the top-most TL072 (as shown in the pic) - **NB: this is no longer an issue with more recent versions of the pcb.** (you can identify the version by spotting a/the resistor labelled **"10k*"** in the vicinity of the ADC, right next to the BAT54s diodes. if it's there, don't worry about 49k9 resistor)
 
-rev A:
+old boards:
 ![](https://farm9.staticflickr.com/8651/15747723346_27b3edb612_c.jpg)
 
 
-rev B:
+newer boards:
 ![](https://farm8.staticflickr.com/7566/15847812020_4e183e322d_b.jpg)
 
 
