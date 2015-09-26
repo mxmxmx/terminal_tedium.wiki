@@ -20,7 +20,7 @@ Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (
 
 **CV inputs 1-6**, with offset: basic inverting op-amp configuration, followed by series resistor + diode clamps (bat54s). Specifically, incoming CVs are mixed with the pots (referenced to 3v) and a fixed negative voltage (-5V) == low parts count but the results need to be inverted in the software. (the external resp. C programme is taking care of that). 
 
-![](https://farm8.staticflickr.com/7530/15864361851_b1bf07735b_b.jpg)
+![](https://c1.staticflickr.com/1/723/21725397315_e60dae06de_c.jpg)
 
 the 1k series resistor can/could be much lower, but it'll do here. if you're not a fan of sot-23, _you'd probably get away without the bat54s_ -- the MCP3208 has internal clamping diodes, so it will be ok. that said, the bat54s also serve the purpose of isolating the various channels from one another (when exceeding the range, ie when < 0V or > 3V3). so, in fact, **you want them to be there**. the ADC is a SPI device, and it's wired to the SPI port (chip select = CE1). 
 
@@ -37,4 +37,4 @@ in an ideal world, one probably would have used a mcu for sampling the CVs. apar
 **digital outputs 1-2:**  standard non-inverting op amp configuration (**note the LM358 – you can’t use a TL072 here**). Following the resistor values as indicated on the pcb will yield 3x gain, or 10v pulses.
 
 
-**power:** using a 7805 will do; more efficient (and more $) would be using the RECOM equivalent. the 0.5A version is sufficient (ie R-785.0-0.5) - except for pi 2 (it looks like). the DAC itself is powered from the ADP150 'ultralow noise' linear regulator (as is the ADC). *there's a jumper ('5V') right next to the 2x20 header -- you normally want to connect this.* (disconnect it, if, for some reason, you want to power the raspberry from usb or external DC supply).
+**power:** regarding power, there's basically two options: supply the whole thing from your eurorack psu or supply the raspberry with 5V externally via the micro usb power inlet. the former will be ok when using say a model A+ (we're talking < 150ma in my experience), the latter will typically be preferred for pi 2, and/or if you intend to use, say, a usb dongle in regular use (which can be convenient). to choose between the two options, *there's a jumper ('5V') right next to the 2x20 header -- you want to connect this in order to supply everything, including the raspberry pi, from the psu.* disconnect it, if you want to power the raspberry from usb or external 5v DC supply). using a 7805 will do to power a model A+ or B+; more efficient (and more $) would be using the RECOM equivalent. the 0.5A version is sufficient (ie R-785.0-0.5). **pi 2** is more demanding, to be on the safe side, better to use R-785.0-1.0 (viz, the 1.0A verion). the DAC itself is powered from the ADP150 'ultralow noise' linear regulator (as is the ADC). 
