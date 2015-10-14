@@ -30,4 +30,4 @@ you can follow the instructions here: http://wiringpi.com/download-and-install/
 
 ### puredata:
 
-if you plan to use pd, i'd recommend miller puckette's [vanilla releases for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile pd-extended for yourself, which can be a pain, admittedly.
+if you intend to use pd, i'd recommend miller puckette's [vanilla release for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile pd-extended yourself, which can be a pain, admittedly.
