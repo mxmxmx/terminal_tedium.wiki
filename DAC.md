@@ -36,9 +36,16 @@ ctl.!default {
 
 3) 
 
-if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" or do:
-`amixer -c 1 cset name='Output Mixer HiFi Playback Switch' 1`
+if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" manually. 
+
+or do:
+`amixer -c 0 cset name='Output Mixer HiFi Playback Switch' 1` 
+
  (also double-check the master-volume and ADC settings).
+
+store the settings: 
+
+`alsactl store`
 
 4) 
 
