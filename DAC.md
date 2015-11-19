@@ -10,6 +10,10 @@ and simply add:
 
 `dtoverlay=hifiberry-dac`
 
+respectively
+
+`rpi-proto-overlay.dtb`
+
 2) 
 
 `sudo nano /etc/asound.conf`
