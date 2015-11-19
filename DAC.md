@@ -1,4 +1,4 @@
-###testing the DAC / setting up the PCM5102a
+###testing the DAC / setting up the PCM5102a (or wm8731)
 
 update: the procedure changed as of jan 2015 (linux 3.18.x). you now have to edit /boot/config.txt and /etc/asound.conf ; specifically, do:
 
