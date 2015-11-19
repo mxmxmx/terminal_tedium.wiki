@@ -8,11 +8,15 @@ update: the procedure changed as of jan 2015 (linux 3.18.x). you now have to edi
 
 and simply add:
 
-`dtoverlay=hifiberry-dac`
+`dtoverlay=hifiberry-dac` (= pcm5102a)
 
 respectively
 
-`rpi-proto-overlay.dtb`
+`dtoverlay=rpi-proto` (= wm8731)
+
+in addition, jack requires mmap support:
+
+`dtoverlay=i2s-mmap`
 
 2) 
 
@@ -32,11 +36,13 @@ ctl.!default {
 
 3) 
 
-reboot.
+if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" or do:
+`amixer -c 1 cset name='Output Mixer HiFi Playback Switch' 1`
+ (also double-check the master-volume and ADC settings).
 
 4) 
 
- running `aplay -l` you should now see: 
+ reboot. running `aplay -l` you should now see: 
 
 ```
 **** List of PLAYBACK Hardware Devices ****
@@ -45,6 +51,9 @@ card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pc
   Subdevices: 0/1
   Subdevice #0: subdevice #0
 ```
+
+or corresponding message for wm8731. 
+
 
 5) 
 
