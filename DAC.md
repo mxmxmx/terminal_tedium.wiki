@@ -62,10 +62,14 @@ let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto you
 run `aplay /path_to_file/file.wav`. you should see this:   
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo`. 
 
+respectively 
+
+`Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo`. 
+
 **more importantly, you should also hear some sound, nice and clean, from both the L and R outputs**
 
 
-6) it looks as if mmap is supported with the i2s driver now, which is required for jack. [see here](https://github.com/raspberrypi/linux/commit/7d8babed7b82e7e0288b21e4e7230cf6afe60c8d). i haven't tested this yet, but you can try by enabling it via the device tree. specifically:
+6) it looks as if mmap is supported with the i2s driver now (see above), which is required for jack. [see here](https://github.com/raspberrypi/linux/commit/7d8babed7b82e7e0288b21e4e7230cf6afe60c8d). i haven't tested this yet, but you can try by enabling it via the device tree. specifically:
 
 `sudo nano /boot/config.txt`
 
