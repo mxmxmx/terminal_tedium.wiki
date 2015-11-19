@@ -14,7 +14,7 @@ respectively
 
 `dtoverlay=rpi-proto` (= wm8731)
 
-in addition, jack requires mmap support:
+in addition -- if planning to use jack -- enable mmap:
 
 `dtoverlay=i2s-mmap`
 
