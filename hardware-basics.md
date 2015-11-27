@@ -15,6 +15,14 @@ In total, there’s two audio outputs (L/R - 10VPP), 6 resp. 8 CV inputs (+/- 5V
 
 **here’s the basics, anyway.**
 
+## wm8731 version 
+
+![](https://c1.staticflickr.com/1/717/22723432603_c64fe1daee_c.jpg)
+
+
+## pcm5102a version
+
+
 **output stage:** a simple RC filter (as per PCM5102a datasheet), followed by a standard non-inverting op amp configuration and a 1k output resistor. I’ve tried with both TL072s and fancier op amps, i’d say the difference is mainly psychological (though YMMV). 
 
 Either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x  gain (V_out = V_in * (1 + R_fb/R_gr)) should get you into 10VPP territory (the values indicated on the pcb should be plenty). The outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
