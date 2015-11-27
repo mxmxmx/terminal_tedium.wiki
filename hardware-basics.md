@@ -15,9 +15,7 @@ In total, there’s two audio outputs (L/R - 10VPP), 6 resp. 8 CV inputs (+/- 5V
 
 **here’s the basics, anyway.**
 
-## wm8731 version 
-
-![](https://c1.staticflickr.com/1/717/22723432603_c64fe1daee_c.jpg)
+## [wm8731 version](https://github.com/mxmxmx/terminal_tedium/wiki/wm8731)
 
 
 ## pcm5102a version
