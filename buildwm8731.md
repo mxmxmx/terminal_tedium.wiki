@@ -2,6 +2,10 @@
 
 you can follow the values indicated on the pcb. no special precautions required.
 
-(tbc...) 
+## except: early adopters should use the 22uF tantalum cap in place of this electrolytic cap, esp. **if** planning to use pi 2; it'll be fine with the model zero:
 
-![](https://c1.staticflickr.com/1/716/22705433544_b49226f32b_b.jpg)
+
+![](https://c2.staticflickr.com/6/5826/22453827270_68c5730f83_b.jpg)
+
+
+(tbc...) 
