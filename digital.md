@@ -2,7 +2,7 @@
 
 ## note: the tactile switches + gate inputs ***need*** the **internal pullups** on the GPIO to work.
 
-- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie pulling the pull up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look different for the pcm5102a vs wm8731 version.
+- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look different for the pcm5102a vs wm8731 version.
 
 - for the pcm5102a version, pullup.py will look like this:
 
@@ -47,11 +47,16 @@ GPIO.setup(27, GPIO.IN, pull_up_down = GPIO.PUD_UP)
 
 `sudo python /home/pi/pullup.py`
 
--  for the gate inputs, switches, and outputs, best to use the [input and output externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. (that'll only work with pd, obviously). you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
+======================================================================================================
+
+
+-  next, get the [externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. (that'll only work with pd, obviously). you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
 
 `sudo mv tedium_output.pd_linux /usr/lib/pd/extra/` 
 
 `sudo mv tedium_input.pd_linux /usr/lib/pd/extra/` 
+
+======================================================================================================
 
 - next, run the test-patch called [D_io_test_XXX.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). eg.
 
@@ -62,7 +67,9 @@ resp.
 `sudo puredata -nogui -rt D_io_test_wm8731.pd` or
 
 
-- note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. this is the test patch in question (pcm5102a):
+- note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. 
+
+- this is the test patch in question (pcm5102a):
 
 
 ![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
