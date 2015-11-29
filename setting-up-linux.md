@@ -1,16 +1,16 @@
 ### linux
 
-these steps are identical for a+, b+ and odroid w. you'll need an internet connection.
+these steps are identical for a+, b+, zero, pi 2, and odroid w. you'll need an internet connection.
 
-- we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/
+- we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/ (alternatively, archlinux sounds like a good option but i haven't tried myself, so can't provide any guidance).
 
 - prepare the micro SD card (class 10) -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
 - once you flashed the image, insert the micro SD card, plug the raspberry into the terminal tedium, power it up - the power LED should be on now and the activity LED should begin to indicate some, well, activity.
 
-- **access the device**. i'd recommend ssh + using a wlan dongle. when using a model b+, you can alternatively use the ethernet port. still alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without terminal tedium, evidently)
+- **access the device**. i'd recommend ssh + using a wlan dongle (for the model zero, you'll need a micro-usb adapter). when using a model b+ or pi 2, you can alternatively use the ethernet port. still alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without terminal tedium, evidently)
 
-- once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first)
+- once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first); and see https://github.com/Hexxeh/rpi-update
 
 - now we need to configure some things: run `sudo raspi-config`. in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. alternatively, edit /boot/config.txt : `sudo nano /boot/config.txt`
 
