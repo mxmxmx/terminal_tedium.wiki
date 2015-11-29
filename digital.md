@@ -2,13 +2,52 @@
 
 ## note: the tactile switches + gate inputs ***need*** the **internal pullups** on the GPIO to work.
 
-- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that; ie pulling the pull up resistors up. during normal operation, it (or something like it) should be called during start-up. 
+- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie pulling the pull up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look different for the pcm5102a vs wm8731 version.
+
+- for the pcm5102a version, pullup.py will look like this:
+
+```
+#!/usr/bin/env python
+
+# pull up GPIO23-25 (tact switches)
+
+import RPi.GPIO as GPIO
+
+GPIO.setmode(GPIO.BCM)
+
+GPIO.setup(23, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(24, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(25, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+```
+
+-  the wm8731 version will look like this:
+
+```
+#!/usr/bin/env python
+
+# pull up GPIO23-25 (tact switches)
+
+import RPi.GPIO as GPIO
+
+GPIO.setmode(GPIO.BCM)
+
+GPIO.setup(23, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(24, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(25, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+
+# and pull up GPIO 4, 14, 17, and 27 (gate inputs)
+
+GPIO.setup( 4, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(14, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(17, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(27, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+```
 
 - **so: before testing the digital i/o, run pullup.py**, eg: 
 
 `sudo python /home/pi/pullup.py`
 
--  for the gate inputs, switches, and outputs, best to use the [input and output externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
+-  for the gate inputs, switches, and outputs, best to use the [input and output externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. (that'll only work with pd, obviously). you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
 
 `sudo mv tedium_output.pd_linux /usr/lib/pd/extra/` 
 
