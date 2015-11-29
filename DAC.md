@@ -59,8 +59,14 @@ card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pc
   Subdevice #0: subdevice #0
 ```
 
-or corresponding message for wm8731. 
+or corresponding message for wm8731:
 
+```
+**** List of PLAYBACK Hardware Devices ****
+card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
 
 5) 
 
