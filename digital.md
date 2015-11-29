@@ -22,15 +22,15 @@
 
 =========================================================================
 
-- usage is as follows / for example: 
+- usage is as follows / for example (pcm5102a version): 
 
-![](https://farm4.staticflickr.com/3831/19322343896_7200d25d3a_z.jpg)
+![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
 
-- this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 0 0] sets/resets both outputs, GPIO 16 (middle inlet) and 26 (right inlet); the two arguments determine the initial state (0 in this case, viz. "off"). the leftmost inlet has no function.
+- this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 16] and [tedium_output 26] are the corresponding output externals. note the pin numbers differ somewhat for the wm8731 version.
 
-- in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 100ms might look somewhat like this:
+- in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 50ms might look somewhat like this:
 
-![](https://farm1.staticflickr.com/421/19355300335_3c9847b643.jpg)
+![](https://c1.staticflickr.com/1/421/19355300335_8204875c21_o.png)
 
 - alternatively, use adc2FUDI.c for the inputs -- see the note (†) at the bottom of the page
 
@@ -43,10 +43,3 @@
 ![](https://farm8.staticflickr.com/7492/15715532969_4f2eccb4e4_c.jpg)
 
 - back on your raspberry, run pullup.py first; then do `sudo ./adc2FUDI [IP-address] 54321 10 &` (make sure no instance of adc2FUDI is still running). patching a clock into the trigger inputs should result in corresponding 'bangs'; ditto when pushing the buttons. (if using wifi, they're might be some latency. so don't worry). the mapping is (from left to right: 8: clock 1 (top left), 9: clock 2 (top right), 10: clock 3 (bottom left), 11: clock 4 (bottom right), 12: top button, 13: middle button, 14: bottom button)
-
-(††) odroid w needs two tiny little changes; specifically, when using odroid w, different GPIO pins are used so you need to change these two lines in tedium_output.c (before compiling) to read:
-
-`const uint8_t CLK1 = 34;`
-`const uint8_t CLK2 = 35;`
- 
-- also see https://github.com/mxmxmx/terminal_tedium/wiki/odroid 
