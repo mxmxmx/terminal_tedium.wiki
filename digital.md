@@ -14,7 +14,7 @@
 
 `sudo mv tedium_input.pd_linux /usr/lib/pd/extra/` 
 
-- next, run the test-patch called [D_intest.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). (NB, adapt the GPIO # for the wm8731. the example given is for the pcm5102a version)
+- next, run the test-patch called [D_intest.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). (NB, the example given is for the pcm5102a version. you'll need to adapt the GPIO # for the wm8731.)
 
 `sudo puredata -noadc -nogui -rt D_intest.pd`  
 
