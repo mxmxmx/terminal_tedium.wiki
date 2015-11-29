@@ -62,17 +62,17 @@ resp.
 `sudo puredata -nogui -rt D_io_test_wm8731.pd` or
 
 
-- note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. essentially, that's just doing "clock-through", so any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
+- note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. 
+
+
+![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
+
+
+- this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 16] and [tedium_output 26] are the corresponding output externals. as noted, the pin numbers differ somewhat for the wm8731 version. the patch isn't doing anything interesting: any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
 
 - if this doesn't work: forgot to run pullup.py? if it still doesn't work, check your soldering around the NPN transistors.
 
 =========================================================================
-
-- usage is as follows / for example (pcm5102a version): 
-
-![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
-
-- this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 16] and [tedium_output 26] are the corresponding output externals. note the pin numbers differ somewhat for the wm8731 version. details [here](https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics).
 
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 50ms might look somewhat like this:
 
