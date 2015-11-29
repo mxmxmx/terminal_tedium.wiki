@@ -10,3 +10,4 @@ you can follow the values indicated on the pcb. no special precautions required.
 
 ### bottom side components:
 
+### top side components:
