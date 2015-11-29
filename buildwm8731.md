@@ -13,3 +13,7 @@ you can follow the values indicated on the pcb. no special precautions required.
 ![](https://c1.staticflickr.com/1/622/23308693501_fdbe19b7f1_h.jpg)
 
 ### top side components:
+
+- make sure you bend over the caps ... 
+
+![](https://c2.staticflickr.com/6/5781/23365317776_c01010dbbd_b.jpg)
