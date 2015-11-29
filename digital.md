@@ -1,6 +1,6 @@
 #inputs/outputs:
 
-## - note that the tactile switches ***need*** the **internal pullups** on the GPIO to work.
+## note: the tactile switches + gate inputs ***need*** the **internal pullups** on the GPIO to work.
 
 - **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that; ie pulling the pull up resistors up. during normal operation, it (or something like it) should be called during start-up! 
 
