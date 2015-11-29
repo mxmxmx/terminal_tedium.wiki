@@ -2,23 +2,30 @@
 
 ## note: the tactile switches + gate inputs ***need*** the **internal pullups** on the GPIO to work.
 
-- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that; ie pulling the pull up resistors up. during normal operation, it (or something like it) should be called during start-up! 
+- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that; ie pulling the pull up resistors up. during normal operation, it (or something like it) should be called during start-up. 
 
 - **so: before testing the digital i/o, run pullup.py**, eg: 
 
 `sudo python /home/pi/pullup.py`
 
--  for the gate inputs and switches, as well as the outputs, best to use the [input and output externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
+-  for the gate inputs, switches, and outputs, best to use the [input and output externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
 
 `sudo mv tedium_output.pd_linux /usr/lib/pd/extra/` 
 
 `sudo mv tedium_input.pd_linux /usr/lib/pd/extra/` 
 
-- next, run the test-patch called [D_intest.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). (NB, the example given is for the pcm5102a version. you'll need to adapt the GPIO # for the wm8731.)
+- next, run the test-patch called [D_io_test_XXX.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). eg.
 
-`sudo puredata -noadc -nogui -rt D_intest.pd`  
+`sudo puredata -noadc -nogui -rt D_io_test_pcm5102a.pd`  
 
-- essentially, that's just doing "clock-through", so any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. if this doesn't work: forgot to run pullup.py? if it still doesn't work, check your soldering around the NPN transistors.
+resp.
+
+`sudo puredata -nogui -rt D_io_test_wm8731.pd` or
+
+
+- note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. essentially, that's just doing "clock-through", so any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
+
+- if this doesn't work: forgot to run pullup.py? if it still doesn't work, check your soldering around the NPN transistors.
 
 =========================================================================
 
