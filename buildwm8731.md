@@ -15,5 +15,6 @@ you can follow the values indicated on the pcb. no special precautions required.
 ### top side components:
 
 - make sure you bend over the caps ... 
+- the `+` next to the one tact switch should matches the marking on the 5GTH93542
 
 ![](https://c2.staticflickr.com/6/5781/23365317776_c01010dbbd_b.jpg)
