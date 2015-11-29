@@ -8,4 +8,5 @@ you can follow the values indicated on the pcb. no special precautions required.
 ![](https://c2.staticflickr.com/6/5826/22453827270_68c5730f83_b.jpg)
 
 
-(tbc...) 
+### bottom side components:
+
