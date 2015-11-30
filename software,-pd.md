@@ -28,8 +28,11 @@ you can simply add it to rc.local, too, **before** the pd script (and after chmo
 
 `/home/pi/PD/pdpd`
 
-- in terms of latency, the best results i got is with something like:
+- in terms of audio latency, the best results (with pcm5102a) i got is with something like:
 
-`sudo puredata -noadc -nogui -rt -r 44100 -audiobuf 5 [yourpatch].pd`
+`sudo puredata -noadc -nogui -rt -r 44100 -audiobuf 5 [yourpatch].pd` ; though this is unlikely to run stable. you'll have to experiment with the size of the audio buffer.
 
-- *: note that jackd won't work with the DAC, as the driver lacks mmap support. it's possible though with some trickery: see here https://github.com/constantin3000/PiCollider
+- as the wm8731 codec runs at a fixed clock, use 48k:
+
+`sudo puredata -noadc -nogui -rt -r 48000 -audiobuf 5 [yourpatch].pd`
+
