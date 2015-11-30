@@ -10,11 +10,11 @@
 
 - the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] for the ADC; you have to call it with **sudo** because of the GPIO/SPI access. note that [dac~] isn't pictured.
 
-`sudo puredata -nogui -noadc x.pd` or, in case you're using pd-extended,
+`sudo puredata -nogui -noadc -rt x.pd` or, in case you're using pd-extended,
 
-`sudo pd-extended -nogui -noadc x.pd`
+`sudo pd-extended -nogui -noadc -rt x.pd`
 
-- the `-nogui` and `-noadc` flags do what they say: we need no graphical user interface and have no audio input.
+- the `-nogui` and `-noadc` flags do what they say: we need no graphical user interface and have no audio input. `-rt` is for "realtime", it'll start pd with rt priority privileges. for wm8731 you typically **want** the ADC of course, so just call `sudo pd-extended -nogui -rt x.pd` (and see below)
 
 - finally, we need some kind of start-up script(s), in which we launch pd, adc2FUDI and which takes care of a few other things as well. an example can be found here: https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd . it simply calls a patch called pv.pd located in the folder /home/pi/PD/ . adjust the name of the patch to whatever you're using, and/or if using pd-extended. more complex things (like changing patches) is possible of course, but requires some more complex little programs running in the background.
 
