@@ -49,7 +49,7 @@ numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
   : values=on
 ``` 
 
- (also double-check the master-volume and ADC settings).
+(also double-check the master-volume and ADC settings: run `amixer` and look out for `Master Playback Volume`, `Line Capture Switch`, and `Capture Volume`).
 
 store the settings: 
 
