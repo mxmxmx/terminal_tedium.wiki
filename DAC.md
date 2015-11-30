@@ -39,7 +39,13 @@ ctl.!default {
 if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" manually. 
 
 or do:
-`amixer -c 0 cset name='Output Mixer HiFi Playback Switch' 1` 
+`amixer cset numid=14 on` 
+
+which should result in:
+
+`numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=on` 
 
  (also double-check the master-volume and ADC settings).
 
@@ -80,6 +86,5 @@ respectively
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo`. 
 
 **more importantly, you should also hear some sound, nice and clean, from both the L and R outputs**
-
 
 
