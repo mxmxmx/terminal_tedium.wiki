@@ -1,4 +1,4 @@
-### ADC doing ok?
+### ADC (mcp3208) doing ok?
 
 - get the ADC-to-FUDI 'converter' thingie here: [adc2FUDI.c](https://raw.githubusercontent.com/mxmxmx/terminal_tedium/master/software/adc2FUDI.c), and move it onto your rpi/odroid (scp or use wget). it doesn't matter where it goes, choose/make a folder you like. ('FUDI' is the serial protocol used by pd: http://en.wikipedia.org/wiki/FUDI).
 
