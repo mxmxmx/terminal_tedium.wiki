@@ -43,9 +43,11 @@ or do:
 
 which should result in:
 
-`numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
+```
+numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
   ; type=BOOLEAN,access=rw------,values=1
-  : values=on` 
+  : values=on
+``` 
 
  (also double-check the master-volume and ADC settings).
 
