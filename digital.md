@@ -2,7 +2,7 @@
 
 ## note: the tactile switches + gate inputs ***need*** the **internal pullups** on the GPIO to work.
 
-- **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look different for the pcm5102a vs wm8731 version.
+- **pullup.py** respectively the example start-up script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look slightly different for the pcm5102a vs wm8731 version.
 
 - for the pcm5102a version, pullup.py will look like this:
 
@@ -49,6 +49,7 @@ GPIO.setup(27, GPIO.IN, pull_up_down = GPIO.PUD_UP)
 
 ======================================================================================================
 
+## gpio externals:
 
 -  next, get the [externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. (that'll only work with pd, obviously). you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
 
@@ -58,7 +59,7 @@ GPIO.setup(27, GPIO.IN, pull_up_down = GPIO.PUD_UP)
 
 ======================================================================================================
 
-- next, run the test-patch called [D_io_test_XXX.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). eg.
+- now, run the test-patch called [D_io_test_XXX.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). eg.
 
 `sudo puredata -noadc -nogui -rt D_io_test_pcm5102a.pd`  
 
@@ -71,11 +72,9 @@ resp.
 
 - this is the test patch in question (pcm5102a):
 
-
 ![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
 
-
-- ... it just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 16] and [tedium_output 26] are the corresponding output externals. as noted, the pin numbers differ somewhat for the wm8731 version. the patch isn't doing anything interesting: any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
+- ... this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 16] and [tedium_output 26] are the corresponding output externals. as noted, the pin numbers differ somewhat for the wm8731 version. the patch isn't doing anything interesting: any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
 
 - if this doesn't work: forgot to run pullup.py? if it still doesn't work, check your soldering around the NPN transistors.
 
