@@ -63,7 +63,7 @@ GPIO.setup(27, GPIO.IN, pull_up_down = GPIO.PUD_UP)
 
 resp.
 
-`sudo puredata -nogui -rt D_io_test_wm8731.pd` or
+`sudo puredata -nogui -rt D_io_test_wm8731.pd` 
 
 
 - note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. 
