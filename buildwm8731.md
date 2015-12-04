@@ -2,6 +2,8 @@
 
 you can follow the values indicated on the pcb. no special precautions required.
 
+[here](https://github.com/mxmxmx/terminal_tedium/blob/master/hardware:panel/silkscreen_bottom.pdf) is a pdf of the silkscreen.
+
 ## except: early adopters should use the 22uF tantalum cap in place of this electrolytic cap, esp. **if** planning to use pi 2; it'll be fine with the model zero:
 
 
