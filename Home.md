@@ -9,7 +9,7 @@
 
 (3) [setting up linux](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux)
 
-(4) [testing the DAC](https://github.com/mxmxmx/terminal_tedium/wiki/DAC)
+(4) [testing the codec](https://github.com/mxmxmx/terminal_tedium/wiki/DAC)
 
 (5) [testing the ADC](https://github.com/mxmxmx/terminal_tedium/wiki/ADC)
 
