@@ -1,4 +1,4 @@
-###testing the DAC / setting up the PCM5102a (or wm8731)
+###testing the codec / setting up the PCM5102a (or wm8731)
 
 update: the procedure changed as of jan 2015 (linux 3.18.x). you now have to edit /boot/config.txt and /etc/asound.conf ; specifically, do:
 
@@ -88,5 +88,11 @@ respectively
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo`. 
 
 **more importantly, you should also hear some sound, nice and clean, from both the L and R outputs**
+
+6) 
+
+not let's test the (audio) ADC is working. (wm8731 only, of course...) 
+
+tbc
 
 
