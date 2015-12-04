@@ -1,6 +1,6 @@
 ### linux
 
-these steps are identical for a+, b+, zero, and pi 2. you'll need an internet connection.
+# these steps are identical for a+, b+, zero, and pi 2. you'll need an internet connection.
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/ (alternatively, archlinux sounds like a good option but i haven't tried myself, so can't provide any guidance).
 
@@ -21,17 +21,19 @@ these steps are identical for a+, b+, zero, and pi 2. you'll need an internet co
 
 ### wiringPi:
 
-you can follow the instructions here: http://wiringpi.com/download-and-install/
+- you can follow the instructions here: http://wiringpi.com/download-and-install/
 
 ### python:
 
-`sudo apt-get install python-setuptools python-pip python-dev`  
-`sudo pip install spidev`
+- `sudo apt-get install python-setuptools python-pip python-dev`  
+- `sudo pip install spidev`
 
 ### puredata:
 
-if you intend to use pd, i'd recommend miller puckette's [vanilla release for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile pd-extended yourself, which can be a pain, admittedly.
+- if you intend to use pd, i'd recommend miller puckette's [vanilla release for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile pd-extended yourself, which can be a pain, admittedly.
 
 ### misc:
 
-there's various ways to optimize performance (probably not something you need to worry about at this stage). [this](http://wiki.linuxaudio.org/wiki/raspberrypi) is probably a good place to get started, though a lot of it doesn't pertain to our scenario / hardware set-up. take a look at "CPU frequency scaling", "disabling unneeded services" though. 
+- there's various ways to optimize performance (probably not something you need to worry about at this stage). [this](http://wiki.linuxaudio.org/wiki/raspberrypi) is probably a good place to get started, though a lot of it doesn't pertain to our scenario / hardware set-up. take a look at "CPU frequency scaling", "disabling unneeded services" though. 
+
+- if you want to experiment with RT kernels, archlinux, bare metal or whatever, you'll be on your own ...
