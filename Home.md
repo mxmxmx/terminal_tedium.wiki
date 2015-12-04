@@ -11,7 +11,7 @@
 
 (4) [testing the codec](https://github.com/mxmxmx/terminal_tedium/wiki/DAC)
 
-(5) [testing the ADC](https://github.com/mxmxmx/terminal_tedium/wiki/ADC)
+(5) [testing the ADC/CV](https://github.com/mxmxmx/terminal_tedium/wiki/ADC)
 
 (6) [testing the digital I/O](https://github.com/mxmxmx/terminal_tedium/wiki/digital)
 
