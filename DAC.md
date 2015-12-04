@@ -91,7 +91,7 @@ respectively
 
 6) 
 
-not let's test the (audio) ADC is working. (wm8731 only, of course...) 
+now, let's test the (audio) ADC is working (ie if using wm8731) 
 
 tbc
 
