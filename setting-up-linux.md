@@ -1,6 +1,6 @@
-### linux
+## linux
 
-# these steps are identical for a+, b+, zero, and pi 2. you'll need an internet connection.
+### these steps are identical for a+, b+, zero, and pi 2. you'll need an internet connection.
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/ (alternatively, archlinux sounds like a good option but i haven't tried myself, so can't provide any guidance).
 
@@ -16,8 +16,8 @@
 
 - finally, install **wiringPi** and some python stuff, we'll need that later. first, update everything, if you haven't already done so:
 
-`sudo apt-get update`  
-`sudo apt-get upgrade`
+- `sudo apt-get update`  
+- `sudo apt-get upgrade`
 
 ### wiringPi:
 
