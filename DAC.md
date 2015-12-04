@@ -87,11 +87,11 @@ respectively
 
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo`. 
 
-**more importantly, you should also hear some sound, nice and clean, from both the L and R outputs**
+** ... more importantly, you should also hear some sound, nice and clean, from both the L and R outputs**
 
 6) 
 
-now, let's test the (audio) ADC is working (ie if using wm8731) 
+now, let's test the (audio) ADC is working properly (ie if using wm8731) 
 
 tbc
 
