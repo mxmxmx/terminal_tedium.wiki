@@ -7,7 +7,7 @@
 
 - the gist of the patch simply looks somewhat like this:
 
-![](https://c1.staticflickr.com/1/343/19162445109_5cafb16cde_b.jpg)
+![](https://c1.staticflickr.com/1/343/19162445109_ae5d0d2e33_o.png)
 
 - once compiled, move the external to your external folder, say /home/pi/pd-0.46-7/extra
 
