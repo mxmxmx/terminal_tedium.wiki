@@ -9,7 +9,7 @@
 
 ![](https://c1.staticflickr.com/1/343/19162445109_ae5d0d2e33_o.png)
 
-- if you have the wm8731 version, you can leave it like it is; if using the pcm5102a version, we need to read 8 channels, not just 6; we tell the external by sending not just `[open(` but `[open adc(` (in fact, any string will work)
+- **if you have the wm8731 version, you can leave things like they are; if using the pcm5102a version, we need to read 8 channels, not just 6; we tell the external by sending not just `[open(` but `[open adc(`.**
 
 - once compiled, move the external to your external folder, say /home/pi/pd-0.46-7/extra
 
