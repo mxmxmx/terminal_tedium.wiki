@@ -5,7 +5,7 @@
 
 - compile / install the [spi external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [terminal_tedium_adc]. and move the test patch called [adc_test.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) onto your rpi 
 
-- the patch looks somewhat like this:
+- the gist of the patch looks somewhat like this:
 
 ![](https://c1.staticflickr.com/1/343/19162445109_5cafb16cde_b.jpg)
 
