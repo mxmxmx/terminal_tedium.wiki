@@ -94,12 +94,13 @@ respectively
 
 ###testing the ADC (wm8731 only)
 
-- make sure you've got the alsa settings right (see above, #3), and you have the patch called [passthru.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software)
+- make sure you've got the alsa settings right (see above, #3), and you have the patch called [passthru.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) ready.
 
-- start the patch: eg. `sudo /home/pi/pd-0.46-7/bin/pd -rt -r 48000 -nogui passthru.pd`. this basically just feeding the signal through pd: 
+- start the patch: eg. `sudo /home/pi/pd-0.46-7/bin/pd -rt -r 48000 -nogui passthru.pd`. this is basically just feeding the signal through pd (plus some high-pass and attenuation): 
 
 ![](https://c1.staticflickr.com/1/613/23069691463_e6af334dd6_o.png)
 
-- now, feed a signal into the left input, say a sine wave; as there's no onboard attenuation, best to use an attenuator such as A183-1. the signal should be present at both the left and right outputs (R_in is normalled to L_in); next, the right input (in which case the signal should be present at R_out only). it shouldn't clip and not look distorted.
+
+- now, feed a signal into the left input, say a sine wave; as there's no onboard attenuation, typically it'll make sense to use an attenuator such as A183-1. the signal should be present at both the left and right outputs (R_in is normalled to L_in); next, the right input (in which case the signal should be present at R_out only). it shouldn't clip and not look distorted.
 
 - alternatively, you can record the input signal with `arecord`. e.g. `arecord -f dat -vvv test.wav`; record it for a few seconds, then play the file with `aplay test.wav` (and listen to it / look at it with a scope / inspect the recording in your DAW). you can also record the output signal. for instance, say you have prepared a file called sinetest.wav. then run a cable from the left output back into the left input and do `arecord -f dat -vvv test.wav | aplay -Dplug:default sinetest.wav`. `aplay test.wav` will play the recording.
