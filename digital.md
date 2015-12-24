@@ -4,7 +4,7 @@
 
 - the pd external (`tedium_input`) is taking care of that, so you don't have to worry about it.
 
-- when **not** using the external, the pull-up resistors need to be activated by some other means; **pullup.py** respectively the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look slightly different for the pcm5102a vs wm8731 version.
+- when **not** using the external, the pull-up resistors need to be activated by some other means; take a look at the OSC client (for C) or **pullup.py** (for python); the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look slightly different for the pcm5102a vs wm8731 version.
 
 - for the pcm5102a version, pullup.py will look like this:
 
