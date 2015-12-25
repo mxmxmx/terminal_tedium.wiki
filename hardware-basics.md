@@ -1,7 +1,7 @@
 # terminal tedium
 
 
-**a simple eurorack breakout board for the raspberry pi (A+, B+, pi 2). it’s meant to be used _headless_ (hence the name (a.o.))**
+**a simple eurorack breakout board for the raspberry pi (zero, A+, B+, pi 2). it’s meant to be used _headless_ (hence the name (a.o.))**
 
 ![](https://c1.staticflickr.com/1/574/22746127472_95676d8e11_c.jpg)
 
