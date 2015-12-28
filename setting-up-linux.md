@@ -21,7 +21,7 @@
 - in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. 
 
 - alternatively, edit /boot/config.txt : `sudo nano /boot/config.txt`. things should look somewhat like so:
-`
+```
 # Additional overlays and parameters are documented /boot/overlays/README
 
 gpu_mem=16
@@ -29,7 +29,7 @@ dtoverlay=i2s-mmap
 dtoverlay=rpi-proto
 dtparam=i2c_arm=on
 dtparam=i2s=on
-`
+```
 
 
 ### wiringPi:
