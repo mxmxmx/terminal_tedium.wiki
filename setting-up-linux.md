@@ -20,7 +20,7 @@
 
 - in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. 
 
-- alternatively, edit /boot/config.txt : `sudo nano /boot/config.txt`. things should look somewhat like so:
+- alternatively, you can edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. things should look somewhat like so (scroll down to the end of config.txt):
 ```
 # Additional overlays and parameters are documented /boot/overlays/README
 
