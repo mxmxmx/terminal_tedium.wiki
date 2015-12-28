@@ -12,9 +12,25 @@
 
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first); and see https://github.com/Hexxeh/rpi-update
 
-- now we need to configure some things: run `sudo raspi-config`. in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. alternatively, edit /boot/config.txt : `sudo nano /boot/config.txt`
-
 - finally, install **wiringPi** and some python stuff, we'll need that later. 
+
+### configure
+
+- now we need to configure some things: run `sudo raspi-config`. 
+
+- in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. 
+
+- alternatively, edit /boot/config.txt : `sudo nano /boot/config.txt`. things should look somewhat like so:
+`
+# Additional overlays and parameters are documented /boot/overlays/README
+
+gpu_mem=16
+dtoverlay=i2s-mmap
+dtoverlay=rpi-proto
+dtparam=i2c_arm=on
+dtparam=i2s=on
+`
+
 
 ### wiringPi:
 
@@ -33,4 +49,4 @@
 
 - there's various ways to optimize performance (probably not something you need to worry about at this stage). [this](http://wiki.linuxaudio.org/wiki/raspberrypi) is probably a good place to get started, though a lot of it doesn't pertain to our scenario / hardware set-up. take a look at "CPU frequency scaling", "disabling unneeded services" though. 
 
-- if you want to experiment with RT kernels, other distros (say archlinux), bare metal or whatever, you'll be on your own ...
+- if you want to experiment with RT kernels, other distros (say archlinux, piCore), bare metal or whatever, you'll be on your own ...
