@@ -1,7 +1,7 @@
 ### ADC (mcp3208) doing ok?
 
 
-- the following steps assume that 1) pd is installed and 2) the SPI device enabled (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux)):
+- the following steps assume that 1) pd is installed and 2) the SPI device enabled (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux#configure)):
 
 - compile / install the [spi external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [terminal_tedium_adc]. and move the test patch called [adc_test.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) onto your rpi 
 
