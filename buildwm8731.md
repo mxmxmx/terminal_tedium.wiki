@@ -17,7 +17,7 @@ you can follow the values indicated on the pcb. no special precautions required.
 
 ![](https://c1.staticflickr.com/1/622/23308693501_fdbe19b7f1_h.jpg)
 
-- note: the 2x20 header you seen in the picture is suitable only for models A+ and zero; pi 2 will need a taller socket, obviously!
+- note: the 2x20 header you see in the above pictures is suitable only for models A+ and zero; pi 2 will need a taller socket, obviously!
 
 ### top side components:
 
