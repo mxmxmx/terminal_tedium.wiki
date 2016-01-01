@@ -54,8 +54,47 @@
   - untar the zip file: `tar -zxvf pd-0.46-7.armv6.tar.gz`, and remove it: `rm pd-0.46-7.armv6.tar.gz`
   - get the terminal tedium stuff: `git clone https://github.com/mxmxmx/terminal_tedium`
   - move the three externals to the `/home/tc/pd-0.46-7/extra/` folder: 
-    - e.g. `mv /home/tc/terminal_tedium/software/externals/tedium_input.pd_linux /home/tc/pd-0.46-7/extra/`
+    - for example: `mv /home/tc/terminal_tedium/software/externals/tedium_input.pd_linux /home/tc/pd-0.46-7/extra/`
+    - ditto for tedium_output.pd_linux and terminal_tedium_adc.pd_linux
+ 
+- back up everything: `filetool.sh -b` and reboot
 
+- once rebooted, give pd a testrun: e.g. `sudo /home/tc/pd-0.46-7/bin/pd -nogui -noadc -rt /home/tc/terminal_tedium/software/adc_test.pd (this shouldn't complain)
+
+### start up script
+
+- at this point, things should be ready to use. a start up script will start things at set-up; in the following example, we put one called start.sh into the home directory:
+  - `touch /home/tc/start.sh`
+  - `nano /home/tc/start.sh`
+  - the contents of the file might simply look like so:
+    ```
+    #!/bin/sh
+    sudo /home/tc/pd-0.46-7/bin/pd -nogui -noadc -rt -audiobuf XX /path/to/patchname.pd &
+    ```
+  - where patchname.pd is your patch, `XX` some number that works for you (= size of audiobuffer; the lower, the less latency)
+  - make it executable: `sudo chmod 755 /home/tc/start.sh` 
+  - and add it to bootlocal.sh (which runs after the boot): `sudo nano /opt/bootlocal.sh` (also change the CPU frequency governor to **performance** ):
+
+```
+#!/bin/sh
+
+# Start serial terminal
+/usr/sbin/startserialtty &
+
+# Set CPU frequency governor to ondemand (default is performance)
+echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+
+# Load modules
+/sbin/modprobe i2c-dev
+
+# Start openssh daemon
+/usr/local/etc/init.d/openssh start
+
+# ------ Put other system startup commands below this line
+
+/home/tc/start.sh
+```
+  
 
 
 
