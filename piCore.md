@@ -113,7 +113,7 @@ network={
         proto=RSN
         key_mgmt=WPA-PSK
         pairwise=CCMP
-        psk=[the number you've copied above]
+        psk=[the long number you've just copied]
 }
 ```
 
