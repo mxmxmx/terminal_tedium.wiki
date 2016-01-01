@@ -32,7 +32,7 @@
 
 - next, edit the device-tree overlay. in piCore, the file in question is `/mnt/mmcblk0p1/config.txt`:
   - mount the partition: `mount /mnt/mmcblk0p1`
-  - open the file: `sudo nano /mnt/mmcblk0p1/config.txt`
+  - open the file: `sudo nano /mnt/mmcblk0p1/config.txt` (you may have to `export TERM=xterm` first)
   - and add the following (uncomment the line with the DAC/codec you need):   
 
 
@@ -49,6 +49,12 @@
     ```
   - save the file.
 
+- next, get pd and the externals:
+  - get pd from the man himself: `wget http://msp.ucsd.edu/Software/pd-0.46-7.armv6.tar.gz` (= vanilla pd for ARMv6)
+  - untar the zip file: `tar -zxvf pd-0.46-7.armv6.tar.gz`, and remove it: `rm pd-0.46-7.armv6.tar.gz`
+  - get the terminal tedium stuff: `git clone https://github.com/mxmxmx/terminal_tedium`
+  - move the three externals to the `/home/tc/pd-0.46-7/extra/` folder: 
+    - e.g. `mv /home/tc/terminal_tedium/software/externals/tedium_input.pd_linux /home/tc/pd-0.46-7/extra/`
 
 
 
