@@ -32,8 +32,8 @@
 
 - next, edit the device-tree overlay. in piCore, the file in question is `/mnt/mmcblk0p1/config.txt`:
   - mount the partition: `mount /mnt/mmcblk0p1`
-  - open the file: `sudo nano /mnt/mmcblk0p1/config.txt`..
-  - add the following (at the end of the file), and uncomment the DAC/codec you need:   
+  - open the file: `sudo nano /mnt/mmcblk0p1/config.txt`
+  - and add the following (uncomment the line with the DAC/codec you need):   
 
 
     ``` 
@@ -42,7 +42,9 @@
      dtparam=spi=on
      dtparam=i2s=on
      device_tree_overlay=i2s-mmap
+     ### wm8731:
      #device_tree_overlay=rpi-proto
+     ### pcm5102a:
      #device_tree_overlay=hifiberry-dac
     ```
   - save the file.
