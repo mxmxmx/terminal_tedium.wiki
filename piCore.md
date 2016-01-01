@@ -26,9 +26,27 @@
 - first then, install some things we'll need (the `-wi` flag meaning the app will be available "onboot"):
   - `tce-load -wi alsa.tcz` (alsa)
   - `tce-load -wi alsa-config.tcz` (more things for alsa)
-  - also install (with `tce-load -wi`): `git.tcz`, `make.tcz`, `gcc.tcz`, `compile-essentials.tcz`, `binutils.tcz`, `wget.tcz`, `tar.tcz`, `acl.tcz`, `wiringpi.tcz`
+  - also install (using `tce-load -wi`): `git.tcz`, `make.tcz`, `gcc.tcz`, `compile-essentials.tcz`, `binutils.tcz`, `wget.tcz`, `tar.tcz`, `acl.tcz`, `wiringpi.tcz`, and `nano.tcz` (or whichever editor you prefer)
 
 - if you intend to use wifi, you'll also need `wireless_tools.tcz` and `wpa_supplicant.tcz`  
+
+- next, edit the device-tree overlay. in piCore, the file in question is `/mnt/mmcblk0p1/config.txt`:
+  - mount the partition: `mount /mnt/mmcblk0p1`
+  - open the file: `sudo nano /mnt/mmcblk0p1/config.txt`
+  - add the following (at the end of the file) -- and uncomment the DAC/codec you need: 
+    
+    ``` 
+     gpu_mem=16`
+     dtparam=i2c_arm=on
+     dtparam=spi=on
+     dtparam=i2s=on
+     device_tree_overlay=i2s-mmap
+     #device_tree_overlay=rpi-proto
+     #device_tree_overlay=hifiberry-dac
+    ```
+
+
+
 
 
 
