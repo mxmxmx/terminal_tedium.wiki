@@ -11,7 +11,7 @@ you can follow the values indicated on the pcb. no special precautions required.
 
 - later boards don't have this issue, so don't worry. the cap has been moved: 
 
-![](https://c2.staticflickr.com/2/1606/24081334786_79237b899c_c.jpg)
+![](https://c2.staticflickr.com/6/5804/23811760410_2a4836bc5a_c.jpg)
 
 ### bottom side components:
 
