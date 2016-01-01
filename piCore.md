@@ -135,4 +135,4 @@ sleep 2
 sudo /sbin/udhcpc -b -i wlan0 -x hostname:$(/bin/hostname) -p /var/run/udhcpc.wlan0.pid &
 ```
 
-- `filetool.sh -b`.
+- `filetool.sh -b`
