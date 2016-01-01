@@ -139,6 +139,6 @@ sudo /sbin/udhcpc -b -i wlan0 -x hostname:$(/bin/hostname) -p /var/run/udhcpc.wl
 
 `options 8192cu rtw_power_mgnt=0 rtw_enusbss=0`
 
-to /etc/modprobe.conf 
+to /etc/modprobe.conf (and add the file to /opt/.filetool.lst)
 
 - `filetool.sh -b`
