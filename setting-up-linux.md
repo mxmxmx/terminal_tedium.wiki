@@ -2,7 +2,7 @@
 
 ### these steps are identical for a+, b+, zero, and pi 2. you'll need an internet connection.
 
-- we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/ (alternatively, archlinux sounds like a good option but i haven't tried myself, so can't provide any guidance).
+- we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  (alternatively, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore))
 
 - prepare the micro SD card (class 10) -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
