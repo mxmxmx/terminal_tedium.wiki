@@ -59,7 +59,7 @@
  
 - back up everything: `filetool.sh -b` and reboot
 
-- once rebooted, give pd a testrun: e.g. `sudo /home/tc/pd-0.46-7/bin/pd -nogui -noadc -rt /home/tc/terminal_tedium/software/adc_test.pd (this shouldn't complain)
+- once rebooted, give pd a testrun: e.g. `sudo /home/tc/pd-0.46-7/bin/pd -nogui -noadc -rt /home/tc/terminal_tedium/software/adc_test.pd` (this shouldn't complain)
 
 ### start up script
 
