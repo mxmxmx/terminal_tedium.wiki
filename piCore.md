@@ -44,7 +44,7 @@
      #device_tree_overlay=rpi-proto
      #device_tree_overlay=hifiberry-dac
     ```
-
+  - save the file.
 
 
 
