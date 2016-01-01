@@ -109,7 +109,7 @@ echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 ctrl_interface=/var/run/wpa_supplicant
 
 network={
-        ssid="SSID"
+        ssid="[the name of your network]"
         proto=RSN
         key_mgmt=WPA-PSK
         pairwise=CCMP
