@@ -34,6 +34,7 @@
   - mount the partition: `mount /mnt/mmcblk0p1`
   - open the file: `sudo nano /mnt/mmcblk0p1/config.txt`
   - add the following (at the end of the file) -- and uncomment the DAC/codec you need:   
+
     ``` 
      gpu_mem=16`
      dtparam=i2c_arm=on
