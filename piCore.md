@@ -13,7 +13,7 @@
 
 - first thing you have to do is expand the partition: 
 
-                    - `sudo fdisk /dev/mmcblk0`
+                    - type: `sudo fdisk /dev/mmcblk0`
                     - then type `p`, that will list two partitions: `/dev/mmcblk0p1` and `/dev/mmcblk0p2`
                     - write down the start sector of `/dev/mmcblk0p2`
                     - now **delete** `/dev/mmcblk0p2`: type `d`, then `2` (= partition #2)
