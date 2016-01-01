@@ -33,7 +33,7 @@
 - next, edit the device-tree overlay. in piCore, the file in question is `/mnt/mmcblk0p1/config.txt`:
   - mount the partition: `mount /mnt/mmcblk0p1`
   - open the file: `sudo nano /mnt/mmcblk0p1/config.txt`
-  - add the following (at the end of the file) -- and uncomment the DAC/codec you need:   
+  - add the following (at the end of the file), and uncomment the DAC/codec you need:   
 
     ``` 
      gpu_mem=16`
