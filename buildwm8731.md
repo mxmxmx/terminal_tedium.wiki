@@ -9,6 +9,9 @@ you can follow the values indicated on the pcb. no special precautions required.
 
 ![](https://c2.staticflickr.com/6/5826/22453827270_68c5730f83_b.jpg)
 
+- later boards don't have this issue, so don't worry. the cap was moved: 
+
+![](https://c2.staticflickr.com/2/1606/24081334786_79237b899c_c.jpg)
 
 ### bottom side components:
 
