@@ -14,9 +14,10 @@
 - first thing you have to do is expand the partition: 
   - type: `sudo fdisk /dev/mmcblk0`
   - then type `p`, that will list two partitions: `/dev/mmcblk0p1` and `/dev/mmcblk0p2`
-  - write down the start sector of `/dev/mmcblk0p2`
+  - write down the start cylinder of `/dev/mmcblk0p2`
   - now **delete** `/dev/mmcblk0p2`: type `d`, then `2` (= partition #2)
-  - next, **recreate** `/dev/mmcblk0p2`: type type `n` (new), then `p` (primary), then `2` (= partition #2)
+  - next, **recreate** `/dev/mmcblk0p2`: type type `n` (new), then `p` (primary), then `2` (= partition #2), then the number you've written down (start cylinder); enter (default stop cylinder) and then save:  `w`
+  - reboot.
                     
 
               
