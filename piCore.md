@@ -36,7 +36,7 @@
   - add the following (at the end of the file), and uncomment the DAC/codec you need:   
 
     ``` 
-     gpu_mem=16`
+     gpu_mem=16
      dtparam=i2c_arm=on
      dtparam=spi=on
      dtparam=i2s=on
