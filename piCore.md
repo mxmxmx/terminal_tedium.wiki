@@ -24,11 +24,12 @@
 - now, we can install/configure the few things we need to make things work; the concept involved are bit different, if you're used to raspbian, ubuntu, or the like but not drastically different. to install stuff ("extensions") you use `tce-load`; to make persistent changes, you have to use `filetool.sh -b`.
 
 - first then, install some things we'll need (the `-wi` flag meaning the app will be available "onboot"):
-  - `tce-load -wi alsa.tcz` 
-  - `tce-load -wi alsa-config.tcz` 
-  - ditto for `git.tcz`, `make.tcz`, `gcc.tcz`, `compile-essentials.tcz`, `binutils.tcz`, `wget.tcz`, `tar.tcz`, `acl.tcz`, `wiringpi.tcz`
+  - `tce-load -wi alsa.tcz` (alsa)
+  - `tce-load -wi alsa-config.tcz` (more things for alsa)
+  - also install (with `tce-load -wi`): `git.tcz`, `make.tcz`, `gcc.tcz`, `compile-essentials.tcz`, `binutils.tcz`, `wget.tcz`, `tar.tcz`, `acl.tcz`, `wiringpi.tcz`
 
 - if you intend to use wifi, you'll also need `wireless_tools.tcz` and `wpa_supplicant.tcz`  
+
 
 
                     
