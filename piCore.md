@@ -94,7 +94,8 @@ echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 
 /home/tc/start.sh
 ```
-  
+
+- back up everything: `filetool.sh -b`. pd should now be running your patch after piCore booted up.
 
 
 
