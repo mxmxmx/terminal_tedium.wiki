@@ -1,6 +1,6 @@
 # setting up piCore
 
-- if you don't mind a little more hassle, piCore (tinycore for ARMv6/v7) seems to offer a little better performance than raspbian. +/- a few quirks, setting things up is pretty similar. i found getting wifi to work a little tricky; the easiest thing is probably using a older raspberry with ethernet or usb/serial dongle, if you have one. then port your working pd sketches.
+- if you don't mind a little more config-tediousness, piCore (tinycore for ARMv6/v7) seems to offer a little better performance than raspbian. +/- a few quirks, setting things up is pretty similar. i found getting wifi to work a little tricky; the easiest thing is probably using a older raspberry with ethernet or usb/serial dongle, if you have one. then port your working pd sketches.
 
 
 ### steps:
