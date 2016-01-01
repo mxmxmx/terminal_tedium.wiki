@@ -135,4 +135,6 @@ sleep 2
 sudo /sbin/udhcpc -b -i wlan0 -x hostname:$(/bin/hostname) -p /var/run/udhcpc.wlan0.pid &
 ```
 
+- to make this work with the wlan dongle i use, i also had to add `options 8192cu rtw_power_mgnt=0 rtw_enusbss=0` to /etc/modprobe.conf
+
 - `filetool.sh -b`
