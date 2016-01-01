@@ -1,6 +1,6 @@
 # setting up piCore
 
-- if you don't mind a little more config-tediousness, piCore (tinycore for ARMv6/v7) seems to offer a little better performance than raspbian. +/- a few quirks, setting things up is pretty similar. i found getting wifi to work a little tricky; the easiest thing is probably using a older raspberry with ethernet or usb/serial dongle, if you have one. then port your working pd sketches.
+- if you don't mind a little more config-tediousness, piCore (tinycore for ARMv6/v7) seems to offer a little better performance than raspbian. +/- a few quirks, setting things up is pretty similar. the easiest thing is probably using a older raspberry with ethernet or usb/serial dongle, if you have one. then port your working pd sketches. you can then also set up wireless.
 
 
 ### steps:
@@ -97,8 +97,42 @@ echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 
 - back up everything: `filetool.sh -b`. pd should now be running your patch after piCore booted up.
 
+### wireless.
 
+- one way that works is the following:
 
-                    
+- first run `wpa_passphrase [SSID] [password]`, where SSID is your network name and password the password; copy the output, you'll need it in the next step:
+- now, create a file called `wpa_configure.conf` in `/opt`: `sudo nano /opt/wpa_configure.conf`
+- it'll look somewhat like so (details will depend on your network):
 
-              
+```
+ctrl_interface=/var/run/wpa_supplicant
+
+network={
+        ssid="SSID"
+        proto=RSN
+        key_mgmt=WPA-PSK
+        pairwise=CCMP
+        psk=[the number you've copied above]
+}
+```
+
+- add the path (ie `/opt/wpa_configure.conf`) to `/opt/.filetool.lst`
+
+- now add you can add the wlan stuff to your start-up script:
+
+```
+#!/bin/sh
+
+sudo /home/tc/pd-0.46-7/bin/pd -nogui -noadc -rt -audiobuf 15 /home/tc/mypatch.pd &
+
+sleep 2
+
+sudo wpa_supplicant -B -D wext -i wlan0 -c /opt/wpa_configure.conf &
+
+sleep 2
+
+sudo udhcpc -b -i wlan0 &
+```
+
+- `filetool.sh -b`.
