@@ -1,8 +1,8 @@
-## linux
+# linux
 
 ### these steps are identical for a+, b+, zero, and pi 2. you'll need 1) an internet connection. and 2) some way to access the device (ssh, typically).
 
-# (none of the below requires the terminal tedium hardware attached to the SoC, so you could even use a screen and keyboard.)
+### (none of the below requires the terminal tedium hardware attached to the SoC, so you could even use a screen and keyboard.)
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  
 
