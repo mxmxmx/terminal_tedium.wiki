@@ -1,10 +1,10 @@
 ## linux
 
-### these steps are identical for a+, b+, zero, and pi 2. you'll need an internet connection.
+### these steps are identical for a+, b+, zero, and pi 2. you'll need 1) an internet connection. and 2) some way to access the device (ssh, typically); none of the below requires the terminal tedium hardware attached to the SoC, so you could even use a screen and keyboard.
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  
 
-- alternatively, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). 
+- **_alternatively_**, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). 
 
 - prepare the micro SD card (class 10) -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
@@ -14,31 +14,36 @@
 
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first); and see https://github.com/Hexxeh/rpi-update
 
-- finally, install **wiringPi** and some python stuff, we'll need that later. 
-
 ### configure
 
-- now we need to configure some things: run `sudo raspi-config`. 
-
-- in the menu, make sure that 1) SPI is enabled; 2) overclock to 900 MHz or more (you don't have to, but why not) and 3) re memory_split: we don't need the GPU so let's reduce this to the minimum. save + exit the config tool. 
-
-- alternatively, you can edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines should be added and/or uncommented:
+- now we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added. **uncomment** the DAC you need (`rpi-proto` = wm8731, `hifiberry-dac` = pcm5102a)
 
 ```
-# memory split
+# memory split:
 gpu_mem=16
-# i2s / DAC driver
-dtoverlay=i2s-mmap
-dtoverlay=rpi-proto
-# enable i2c 
+# enable i2c: 
 dtparam=i2c_arm=on
-# enable spi
+# enable spi:
+dtparam=spi=on
+# enable i2s:
 dtparam=i2s=on
+# i2s / DAC driver:
+dtoverlay=i2s-mmap
+#dtoverlay=hifiberry-dac
+#dtoverlay=rpi-proto
+
 ```
+
+- config.txt is als where you'd set overclock settings and so on. or alternatively, `run sudo raspi-config` and choose the settings (in `advanced options`)
+
+- reboot.
+
+
+- finally, we need to install a few things, that we'll need that later.
 
 ### wiringPi:
 
-- you can follow the instructions here: http://wiringpi.com/download-and-install/
+- you can follow the instructions here: http://wiringpi.com/download-and-install/  -- basically, `git clone git://git.drogon.net/wiringPi`
 
 ### python:
 
@@ -47,10 +52,10 @@ dtparam=i2s=on
 
 ### puredata:
 
-- if you intend to use pd, i'd recommend miller puckette's [vanilla release for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile pd-extended yourself, which can be a pain, admittedly.
+- if you intend to use pd, i'd recommend miller puckette's [vanilla release for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile pd-extended yourself, which can be a pain, admittedly. so easiest to just do `wget http://msp.ucsd.edu/Software/pd-0.46-7.armv6.tar.gz` and unzip ... (this is for ARMv6, ie zero and model A+ ; pi 2 would need the ARMv7 version)
 
 ### misc:
 
 - there's various ways to optimize performance (probably not something you need to worry about at this stage). [this](http://wiki.linuxaudio.org/wiki/raspberrypi) is probably a good place to get started, though a lot of it doesn't pertain to our scenario / hardware set-up. take a look at "CPU frequency scaling", "disabling unneeded services" though. 
 
-- if you want to experiment with RT kernels, other distros (say archlinux, piCore), bare metal or whatever, you'll be on your own ...
+- if you want to experiment with RT kernels, other distros (say archlinux, bare metal or whatever, you'll be largely on your own ...
