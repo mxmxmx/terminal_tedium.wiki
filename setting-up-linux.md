@@ -2,7 +2,13 @@
 
 ### these steps are identical for a+, b+, zero, and pi 2. you'll need 1) an internet connection. and 2) some way to access the device.
 
-- ssh + wlan / usb dongle is perhaps the most convenient, but it has to be set up first. (for the model zero, you'll also need a micro-usb adapter). when using a model b+ or pi 2, you can alternatively use the ethernet port. still alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without terminal tedium, evidently)
+- ssh + wlan / usb dongle is perhaps the most convenient, but it has to be set up first. (for the model zero, you'll also need a micro-usb adapter). 
+
+- models b+ or pi 2 should present no problems, ssh is enabled by default and you'd connect using the ethernet port. 
+
+- models A+ and zero are a bit trickier. if you have one lying around, easiest perhaps to use a model b+ or some linux box to set up the uSD card + wifi first.  
+
+- alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without terminal tedium, evidently)
 
 - (none of the below requires the terminal tedium hardware attached to the SoC, so you could even just use a monitor and keyboard.)
 
