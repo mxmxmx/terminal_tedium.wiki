@@ -1,8 +1,12 @@
 # linux
 
-### these steps are identical for a+, b+, zero, and pi 2. you'll need 1) an internet connection. and 2) some way to access the device (ssh, typically).
+### these steps are identical for a+, b+, zero, and pi 2. you'll need 1) an internet connection. and 2) some way to access the device.
 
-### (none of the below requires the terminal tedium hardware attached to the SoC, so you could even just use a monitor and keyboard.)
+- ssh + wlan / usb dongle is perhaps the most convenient, but it has to be set up first. (for the model zero, you'll also need a micro-usb adapter). when using a model b+ or pi 2, you can alternatively use the ethernet port. still alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without terminal tedium, evidently)
+
+- (none of the below requires the terminal tedium hardware attached to the SoC, so you could even just use a monitor and keyboard.)
+
+## anyways ...
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  
 
@@ -12,7 +16,7 @@
 
 - once you flashed the image, insert the micro SD card, plug the raspberry into the terminal tedium, power it up - the power LED should be on now and the activity LED should begin to indicate some, well, activity.
 
-- **access the device**. i'd recommend ssh + using a wlan dongle (for the model zero, you'll need a micro-usb adapter). when using a model b+ or pi 2, you can alternatively use the ethernet port. still alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without terminal tedium, evidently)
+- now ssh into the device.
 
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first); and see https://github.com/Hexxeh/rpi-update
 
