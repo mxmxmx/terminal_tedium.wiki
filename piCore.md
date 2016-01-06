@@ -55,8 +55,8 @@
   - get the terminal tedium stuff: `git clone https://github.com/mxmxmx/terminal_tedium`
   - move the three externals to the `../pd-0.46-7/extra/` folder: 
     - for example: 
-`mv /home/tc/terminal_tedium/software/externals/tedium_input.pd_linux /home/tc/pd-0.46-7/extra/`
-    - (and ditto for tedium_output.pd_linux and terminal_tedium_adc.pd_linux)
+`mv /home/tc/terminal_tedium/software/externals/*.pd_linux /home/tc/pd-0.46-7/extra/`
+
  
 - back up everything: `filetool.sh -b` and reboot
 
