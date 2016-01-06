@@ -53,8 +53,8 @@
   - get pd from the man himself: `wget http://msp.ucsd.edu/Software/pd-0.46-7.armv6.tar.gz` (note this is for **ARMv6**. you'll need a different .gz file for ARMv7. see http://msp.ucsd.edu/Software)
   - untar the zip file: `tar -zxvf pd-0.46-7.armv6.tar.gz`, and remove it: `rm pd-0.46-7.armv6.tar.gz`
   - get the terminal tedium stuff: `git clone https://github.com/mxmxmx/terminal_tedium`
-  - move the three externals to the `../pd-0.46-7/extra/` folder: 
-    - for example: 
+  - move the three externals to the `../pd-0.46-7/extra/` folder; for example:
+
 `mv /home/tc/terminal_tedium/software/externals/*.pd_linux /home/tc/pd-0.46-7/extra/`
 
  
