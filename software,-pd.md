@@ -5,10 +5,10 @@
 
 - in terms of i/o, a pd patch typically will use `[terminal_tedium_adc]` (for the CV inputs), `[tedium_input]` for the gates and switches; and `[tedium_output]` for gate outputs; `[dac~]` for the audio outputs; and `[adc~]` for the audio inputs (wm8731 only, of course). a most basic patch might look like so -- not really doing anything much at all:
 
-![](https://farm1.staticflickr.com/466/19342625032_5c3e97facd_b.jpg)
+![](https://c2.staticflickr.com/2/1656/24273284192_1ca3c762ab_b.jpg)
 
 
-- the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] for the ADC; you have to call it with **sudo** because of the GPIO/SPI access. note that [dac~] and [adc~] aren't pictured.
+- the [loadbang] object on the top left puts out a bang when the patch is loaded and turns on the dsp. a little delay is required, thus [delay 300]. it also turns on the [metro object] for the ADC; you have to call it with **sudo** because of the GPIO/SPI access. note that `[dac~] `and `[adc~]` aren't pictured. the corresponding pcm5102a sketch would look basically similar, except for the GPIO numbers and the message sent to `terminal_tedium_adc` ([see here](https://github.com/mxmxmx/terminal_tedium/wiki/ADC))
 
 ==============================================================================================================
 
