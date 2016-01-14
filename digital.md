@@ -40,7 +40,9 @@ resp.
 
 ![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
 
-- ... this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 16] and [tedium_output 26] are the corresponding output externals. as noted, the pin numbers differ somewhat for the wm8731 version. the patch isn't doing anything interesting: any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
+- ... this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. `[tedium_output 16]` and `[tedium_output 26]` are the corresponding output externals. as noted, the pin numbers differ somewhat for the wm8731 version. 
+
+- the patch isn't doing anything interesting: any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
 
 - if this doesn't work: make sure pd can find the externals (to get more info from pd, use the `-verbose` flag); if it still doesn't work, check your soldering around the NPN transistors.
 
