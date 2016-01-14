@@ -4,46 +4,8 @@
 
 - the pd external (`tedium_input`) is taking care of that, so you don't have to worry about it.
 
-- when **not** using the external, the pull-up resistors need to be activated by some other means; take a look at the OSC client (for C) or **pullup.py** (for python); the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look slightly different for the pcm5102a vs wm8731 version.
+- when **not** using the external, the pull-up resistors need to be activated by some other means; take a look at the OSC client (for C) or **pullup.py** (for python); the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look slightly different for the pcm5102a vs wm8731 version. for details, see below (*).
 
-- for the pcm5102a version, pullup.py will look like this:
-
-```
-#!/usr/bin/env python
-
-# pull up GPIO23-25 (tact switches)
-
-import RPi.GPIO as GPIO
-
-GPIO.setmode(GPIO.BCM)
-
-GPIO.setup(23, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-GPIO.setup(24, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-GPIO.setup(25, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-```
-
--  the wm8731 version will look like this:
-
-```
-#!/usr/bin/env python
-
-# pull up GPIO23-25 (tact switches)
-
-import RPi.GPIO as GPIO
-
-GPIO.setmode(GPIO.BCM)
-
-GPIO.setup(23, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-GPIO.setup(24, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-GPIO.setup(25, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-
-# and pull up GPIO 4, 14, 17, and 27 (gate inputs)
-
-GPIO.setup( 4, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-GPIO.setup(14, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-GPIO.setup(17, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-GPIO.setup(27, GPIO.IN, pull_up_down = GPIO.PUD_UP)
-```
 
 ======================================================================================================
 
@@ -88,8 +50,53 @@ resp.
 
 ======================================================================================================
 
+
 (†) alternatively, the inputs can be handled by adc2FUDI.c; just uncomment everything relating to the GPIO, and recompile; in this case, usage is analogous to the ADC / as follows: 
 
 ![](https://farm8.staticflickr.com/7492/15715532969_4f2eccb4e4_c.jpg)
 
 - back on your raspberry, run pullup.py first; then do `sudo ./adc2FUDI [IP-address] 54321 10 &` (make sure no instance of adc2FUDI is still running). patching a clock into the trigger inputs should result in corresponding 'bangs'; ditto when pushing the buttons. (if using wifi, they're might be some latency. so don't worry). the mapping is (from left to right: 8: clock 1 (top left), 9: clock 2 (top right), 10: clock 3 (bottom left), 11: clock 4 (bottom right), 12: top button, 13: middle button, 14: bottom button)
+
+
+===============================================================================================================
+
+(*) 
+
+- for the pcm5102a version, pullup.py will look like this:
+
+```
+#!/usr/bin/env python
+
+# pull up GPIO23-25 (tact switches)
+
+import RPi.GPIO as GPIO
+
+GPIO.setmode(GPIO.BCM)
+
+GPIO.setup(23, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(24, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(25, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+```
+
+-  the wm8731 version will look like this:
+
+```
+#!/usr/bin/env python
+
+# pull up GPIO23-25 (tact switches)
+
+import RPi.GPIO as GPIO
+
+GPIO.setmode(GPIO.BCM)
+
+GPIO.setup(23, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(24, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(25, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+
+# and pull up GPIO 4, 14, 17, and 27 (gate inputs)
+
+GPIO.setup( 4, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(14, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(17, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+GPIO.setup(27, GPIO.IN, pull_up_down = GPIO.PUD_UP)
+```
