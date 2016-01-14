@@ -4,7 +4,7 @@
 
 - the pd external (`tedium_input`) is taking care of that, so when using those, you **don't** have to worry about it.
 
-- when **not** using the external, the pull-up resistors need to be activated by some other means; take a look at the OSC client (for C) or **pullup.py** (for python), which you'd run at start-up (or something along these lines). note this will look slightly different for the pcm5102a vs wm8731 version. for details, see below (*).
+- when **not** using the external, the pull-up resistors need to be activated by some other means; take a look at the [OSC client](https://github.com/mxmxmx/terminal_tedium/blob/master/software/OSC%20client/main.c#L262-L277) (for C); alternatively, one might run a simple python script such as [pullup.py](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pullup.py) during start-up. note this will look slightly different for the pcm5102a vs wm8731 version. for details, see below (*).
 
 ## gpio externals:
 
