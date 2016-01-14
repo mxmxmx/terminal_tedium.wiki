@@ -1,6 +1,6 @@
 #testing the codec / setting up the PCM5102a (or wm8731)
 
-## to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically:
+to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically:
 
 
 
