@@ -28,12 +28,11 @@ ctl.!default {
 
 3) 
 
-- if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" manually. 
+- if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" manually. or do:
 
-or do:
 `amixer cset numid=14 on` 
 
-which should result in:
+- which should result in:
 
 ```
 numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
@@ -41,9 +40,9 @@ numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
   : values=on
 ``` 
 
-(also double-check the master-volume and ADC settings: run `amixer` and look out for `Master Playback Volume`, `Line Capture Switch`, and `Capture Volume`).
+- (also double-check the master-volume and ADC settings: run `amixer` and look out for `Master Playback Volume`, `Line Capture Switch`, and `Capture Volume`).
 
-store the settings: 
+- store the settings: 
 
 `alsactl store`
 
@@ -59,7 +58,7 @@ card 0: sndrpihifiberry [snd_rpi_hifiberry_dac], device 0: HifiBerry DAC HiFi pc
   Subdevice #0: subdevice #0
 ```
 
-or corresponding message for wm8731:
+- or corresponding message for wm8731:
 
 ```
 **** List of PLAYBACK Hardware Devices ****
@@ -75,7 +74,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
 - run `aplay /path_to_file/file.wav`. you should see this:   
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo`. 
 
-respectively 
+- respectively 
 
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo`. 
 
