@@ -8,8 +8,8 @@
 
 ## gpio externals:
 
--  first, get the [externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. (that'll only work with pd, obviously). 
-
+-  first, get the [pd externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input`] and [`tedium_output`]. 
+ 
 - you can either compile them yourself ([details here](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals)) or use the pre-compiled externals (the stuff ending in .pd_linux); they're also available for osx (see the dummies folder). 
 
 - once compiled, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder: `../extra` (the exact path will depend on how/where you've installed pd); for example:
@@ -26,11 +26,11 @@
 
 ======================================================================================================
 
-- now, run the test-patch called [D_io_test_XXX.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software). eg.
+- now, run the test-patch called [D_io_test](https://github.com/mxmxmx/terminal_tedium/tree/master/software). there's two different versions, they only differ as regards the GPIO numbers being used:
 
 `sudo puredata -noadc -nogui -rt D_io_test_pcm5102a.pd`  
 
-resp.
+- respectively
 
 `sudo puredata -nogui -rt D_io_test_wm8731.pd` 
 
