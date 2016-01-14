@@ -10,9 +10,11 @@
 ![](https://c2.staticflickr.com/2/1656/24273284192_1ca3c762ab_b.jpg)
 
 
-- the `[loadbang]` object in the centre puts out a bang when the patch is loaded and turns on the dsp (note that `[dac~] `and `[adc~]` aren't pictured). a little delay is required for that to work, thus `[delay 300]`. the bang also turns on the `[metro]` object for the ADC. 
+- the `[loadbang]` object in the centre puts out a bang when the patch is loaded and turns on the dsp (note that `[dac~] `and `[adc~]` aren't pictured). a little delay is required for that to work, thus `[delay 300]`. the bang also turns on the `[metro]` object for the ADC and inits the spidev (`[open(`). 
 
-- you have to run the patch with **sudo** because of the GPIO/SPI access. the corresponding pcm5102a sketch would look basically similar, except for the GPIO numbers and the message sent to `terminal_tedium_adc` ([see here](https://github.com/mxmxmx/terminal_tedium/wiki/ADC))
+- you have to run the patch with **sudo** because of the GPIO/SPI access. 
+
+- the corresponding pcm5102a sketch would look basically similar, except for the GPIO numbers and the init message sent to `terminal_tedium_adc` ([see here](https://github.com/mxmxmx/terminal_tedium/wiki/ADC))
 
 ==============================================================================================================
 
