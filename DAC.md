@@ -2,7 +2,7 @@
 
 - to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically:
 
-1) 
+# 1) 
 
 - make sure you've added the codec device tree overlay to `/boot/config.txt` (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux#configure))
 
