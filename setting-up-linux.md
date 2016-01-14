@@ -53,6 +53,10 @@ dtoverlay=i2s-mmap
 
 - finally, we need to install a few things, that we'll need that later.
 
+### terminal tedium misc:
+
+`git clone https://github.com/mxmxmx/terminal_tedium`
+
 ### wiringPi:
 
 - you can follow the instructions here: http://wiringpi.com/download-and-install/  -- basically, `git clone git://git.drogon.net/wiringPi`
