@@ -84,7 +84,7 @@
 # Start serial terminal
 /usr/sbin/startserialtty &
 
-# Set CPU frequency governor to ondemand (default is performance)
+# Set CPU frequency governor to performance
 echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 
 # Load modules
