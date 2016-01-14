@@ -51,7 +51,7 @@ dtoverlay=i2s-mmap
 - reboot.
 
 
-- finally, we need to install a few things, that we'll need that later.
+- finally, we need to install/download a few things, that we'll need that later:
 
 ### terminal tedium misc:
 
