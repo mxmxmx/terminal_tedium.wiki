@@ -18,7 +18,9 @@
 
 ==============================================================================================================
 
-- finally, we need some kind of start-up script(s), in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd). it simply calls a patch called `nameofpatch.pd` located in the folder `/home/pi/` :
+## start up script:
+
+-  now, we need some kind of start-up script(s), in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd). it simply calls a patch called `nameofpatch.pd` located in the folder `/home/pi/` :
 
 ```
 #!/bin/bash
