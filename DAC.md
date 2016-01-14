@@ -1,28 +1,30 @@
 ###testing the codec / setting up the PCM5102a (or wm8731)
 
-- to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically, do:
+- to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically:
 
 1) 
 
-`sudo nano /boot/config.txt`
+- make sure the codec device tree overlay is in `/boot/config.txt`:
 
-and simply add:
-
-`dtoverlay=hifiberry-dac` (= pcm5102a)
+`dtoverlay=hifiberry-dac` (for pcm5102a)
 
 respectively
 
-`dtoverlay=rpi-proto` (= wm8731)
+`dtoverlay=rpi-proto` (for wm8731)
 
-in addition -- if planning to use jack -- enable mmap:
+- if you don't have that line, add it.
+
+- in addition, if planning to use jack, enable mmap:
 
 `dtoverlay=i2s-mmap`
 
 2) 
 
+- configure `/etc/asound.conf`:
+
 `sudo nano /etc/asound.conf`
 
-and add: 
+- then add: 
 
 ```
 pcm.!default  {
@@ -33,6 +35,8 @@ ctl.!default {
   type hw card 0
 }
 ```
+
+- save.
 
 3) 
 
