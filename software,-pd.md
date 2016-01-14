@@ -16,11 +16,10 @@
 
 - the corresponding pcm5102a sketch would look basically similar, except for the GPIO numbers and the init message sent to `terminal_tedium_adc` ([see here](https://github.com/mxmxmx/terminal_tedium/wiki/ADC))
 
-==============================================================================================================
 
 ## start up script:
 
--  now, we need some kind of start-up script(s), in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd). it simply calls a patch called `nameofpatch.pd` located in the folder `/home/pi/` :
+-  now, we need to come up with a start-up script, in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd). it simply calls a patch called `nameofpatch.pd` located in the folder `/home/pi/` :
 
 ```
 #!/bin/bash
@@ -38,7 +37,7 @@ sudo puredata -nogui -noadc -rt /home/pi/nameofpatch.pd  &
 sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 ```
 
-- (more complex things (like changing patches) is possible of course, but requires some more complex little programs running in the background. see the OSC client for some pointers.)
+- (more complex things (like changing patches) is possible of course, but this requires some more complex little programs running in the background. see the OSC client for some pointers.)
 
 - put that script in a folder of your choice, say `/home/pi` (that what the example is using). make it executable - `sudo chmod 755`. entering `/home/pi/pdpd` in the terminal should launch pd. 
 
