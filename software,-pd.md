@@ -3,7 +3,7 @@
 
 - on the pd end of things, we just need to put together the elements from before, and make things start up on start-up.
 
-- in terms of i/o, a pd patch typically will use `[terminal_tedium_adc]` (for the CV inputs), `[tedium_input]` for the gates and switches; and `[tedium_output]` for gate outputs; `[dac~]` for the audio outputs; and `[adc~]` for the audio inputs (wm8731 only, of course). a most basic patch would look like so -- not really doing anything much at all:
+- in terms of i/o, a pd patch typically will use `[terminal_tedium_adc]` (for the CV inputs), `[tedium_input]` for the gates and switches; and `[tedium_output]` for gate outputs; `[dac~]` for the audio outputs; and `[adc~]` for the audio inputs (wm8731 only, of course). a most basic patch might look like so -- not really doing anything much at all:
 
 ![](https://farm1.staticflickr.com/466/19342625032_5c3e97facd_b.jpg)
 
