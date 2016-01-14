@@ -1,12 +1,12 @@
-###testing the codec / setting up the PCM5102a (or wm8731)
+#testing the codec / setting up the PCM5102a (or wm8731)
 
 - to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically:
 
-# 1) 
+### 1) 
 
 - make sure you've added the codec device tree overlay to `/boot/config.txt` (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux#configure))
 
-2) 
+### 2) 
 
 - configure `/etc/asound.conf`:
 
@@ -26,7 +26,7 @@ ctl.!default {
 
 - save.
 
-3) 
+### 3) 
 
 - if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" manually. or do:
 
@@ -46,7 +46,7 @@ numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
 
 `alsactl store`
 
-4) 
+### 4) 
 
 - reboot. running `aplay -l` you should now see: 
 
@@ -67,7 +67,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
   Subdevice #0: subdevice #0
 ```
 
-5) 
+### 5) 
 
 - let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto your rpi/odroid (with scp, say). plug a patchcable(s) into the L and/or R outputs. 
 
