@@ -4,19 +4,7 @@
 
 1) 
 
-- make sure the codec device tree overlay is in `/boot/config.txt`:
-
-`dtoverlay=hifiberry-dac` (for pcm5102a)
-
-respectively
-
-`dtoverlay=rpi-proto` (for wm8731)
-
-- if you don't have that line, add it.
-
-- in addition, if planning to use jack, enable mmap:
-
-`dtoverlay=i2s-mmap`
+- make sure you've added the codec device tree overlay to `/boot/config.txt` (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux#configure))
 
 2) 
 
