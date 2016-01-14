@@ -5,7 +5,7 @@
 
 - in terms of the UI, a pd patch typically will use `[terminal_tedium_adc]` (for the CV inputs), `[tedium_input]` for the gates and switches; and `[tedium_output]` for gate outputs. 
 
-- a most basic patch might look like so -- not really doing anything much at all:
+- a most basic patch might look like so ... not really doing anything much at all:
 
 ![](https://c2.staticflickr.com/2/1656/24273284192_1ca3c762ab_b.jpg)
 
