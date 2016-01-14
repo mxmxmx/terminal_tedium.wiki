@@ -1,21 +1,28 @@
 #inputs/outputs:
 
-## note: the tactile switches + gate inputs ***need*** the **internal pullups** on the GPIO to work.
+## note: the tactile switches + gate inputs ***need*** the **internal pull-ups** on the GPIO to work.
 
-- the pd external (`tedium_input`) is taking care of that, so you don't have to worry about it.
+- the pd external (`tedium_input`) is taking care of that, so when using those, you **don't** have to worry about it.
 
 - when **not** using the external, the pull-up resistors need to be activated by some other means; take a look at the OSC client (for C) or **pullup.py** (for python); the example script [pdpd](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd) is doing just that, among other things; ie it'll pull the pull-up resistors up. during normal operation, the script (or something like it) should be called during start-up. note this will look slightly different for the pcm5102a vs wm8731 version. for details, see below (*).
 
-
-======================================================================================================
-
 ## gpio externals:
 
--  first, get the [externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. (that'll only work with pd, obviously). you can either compile them yourself or use the pre-compiled externals; they're also available for osx (see the dummies folder). either way, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder, e.g.:
+-  first, get the [externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input <GPIO#>`] and [`tedium_output <GPIO#>`]. (that'll only work with pd, obviously). 
 
-`sudo mv tedium_output.pd_linux /usr/lib/pd/extra/` 
+- you can either compile them yourself ([details here](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals)) or use the pre-compiled externals (the stuff ending in .pd_linux); they're also available for osx (see the dummies folder). 
+
+- once compiled, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder: `../extra` (the exact path will depend on how/where you've installed pd); for example:
 
 `sudo mv tedium_input.pd_linux /usr/lib/pd/extra/` 
+
+- or
+
+`sudo mv tedium_input.pd_linux /home/pi/pd-0.46-7/extra/` 
+
+- or simply:
+
+`sudo mv *.pd_linux /usr/lib/pd/extra/` 
 
 ======================================================================================================
 
@@ -27,7 +34,6 @@ resp.
 
 `sudo puredata -nogui -rt D_io_test_wm8731.pd` 
 
-
 - note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. 
 
 - this is the test patch in question (pcm5102a):
@@ -36,7 +42,7 @@ resp.
 
 - ... this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. [tedium_output 16] and [tedium_output 26] are the corresponding output externals. as noted, the pin numbers differ somewhat for the wm8731 version. the patch isn't doing anything interesting: any clock signal applied to gate inputs 1-4 should result in a gate output (on both outputs) + the two leds should light up. ditto for the three tact switches. pressing them should switch the leds on and off. 
 
-- if this doesn't work: forgot to run pullup.py? if it still doesn't work, check your soldering around the NPN transistors.
+- if this doesn't work: make sure pd can find the externals (to get more info from pd, use the `-verbose` flag); if it still doesn't work, check your soldering around the NPN transistors.
 
 =========================================================================
 
