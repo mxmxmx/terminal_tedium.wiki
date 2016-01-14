@@ -36,7 +36,7 @@ resp.
 
 - note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. 
 
-- this is the test patch in question (pcm5102a):
+- this is the test patch in question (pcm5102a) (it'll look similar for wm8731):
 
 ![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
 
