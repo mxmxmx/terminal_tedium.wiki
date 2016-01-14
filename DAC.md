@@ -1,12 +1,14 @@
 #testing the codec / setting up the PCM5102a (or wm8731)
 
-- to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically:
+## to set up the codec, you have to edit /boot/config.txt and /etc/asound.conf ; specifically:
 
-### 1) 
+
+
+### 1) /boot/config.txt
 
 - make sure you've added the codec device tree overlay to `/boot/config.txt` (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux#configure))
 
-### 2) 
+### 2) asound.conf
 
 - configure `/etc/asound.conf`:
 
@@ -26,7 +28,7 @@ ctl.!default {
 
 - save.
 
-### 3) 
+### 3) amixer
 
 - if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" manually. or do:
 
@@ -46,7 +48,7 @@ numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
 
 `alsactl store`
 
-### 4) 
+### 4) aplay/test
 
 - reboot. running `aplay -l` you should now see: 
 
@@ -67,7 +69,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
   Subdevice #0: subdevice #0
 ```
 
-### 5) 
+### 5) play test wav
 
 - let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto your rpi/odroid (with scp, say). plug a patchcable(s) into the L and/or R outputs. 
 
@@ -83,7 +85,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
 - alternatively, use the speaker-test app, eg. `speaker-test -t sine -f 440 -c 2  -Dplug:sysdefault` ; that should result in a 440Hz test tone sent to the left and right outputs, alternatingly.
   
 
-###testing the ADC (wm8731 only)
+### testing the ADC (wm8731 only)
 
 - make sure you've got the alsa settings right (see above, #3), and you have the patch called [passthru.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) ready.
 
