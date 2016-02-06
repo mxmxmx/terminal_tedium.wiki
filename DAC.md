@@ -69,6 +69,12 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
   Subdevice #0: subdevice #0
 ```
 
+- if that's not what you see, blacklist the onboard audio: create a file called raspi-blacklist.conf in `/etc/modprobe.d/` (if it's not already there) and add this line: 
+
+`blacklist snd_bcm2835 `
+
+- reboot. 
+
 ### 5) play test wav
 
 - let's test the DAC is working. move a wav file (stereo, 16 bit/44.1kHz) onto your rpi/odroid (with scp, say). plug a patchcable(s) into the L and/or R outputs. 
