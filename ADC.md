@@ -9,7 +9,7 @@
 
 ![](https://c1.staticflickr.com/1/343/19162445109_ae5d0d2e33_o.png)
 
-- `terminal_tedium_adc` has two additional methods: `smooth` and `deadband`. you can use them to de-jitter the ADC values. more details [here](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals#externals-for-mcp3208--gpio--terminal-tedium).
+- besides `open` (and `close`), `terminal_tedium_adc` has two additional methods: `smooth` and `deadband`. you can use them to de-jitter the ADC values. more details [here](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals#externals-for-mcp3208--gpio--terminal-tedium).
 
 - **if you have the wm8731 version, you can leave things as they are; if using the pcm5102a version, we need to read 8 channels, not just 6; we tell the external by sending not just `[open(` but `[open adc(`.** (ie disconnect the message on the left, and connect the one on the right instead)
 
