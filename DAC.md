@@ -69,7 +69,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
   Subdevice #0: subdevice #0
 ```
 
-- if that's not what you see, blacklist the onboard audio: create a file called raspi-blacklist.conf in `/etc/modprobe.d/` (if it's not already there) and add this line: 
+- if that's not what you see (but some additional cards), blacklist the onboard audio: create a file called raspi-blacklist.conf in `/etc/modprobe.d/` (if it's not already there) and add this line: 
 
 `blacklist snd_bcm2835 `
 
@@ -86,7 +86,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
 
 `Playing WAVE 'file.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo`. 
 
-** ... more importantly, you should also hear some sound, nice and clean, from both the L and R outputs**
+- ... more importantly, you should also **hear** some sound, nice and clean, from both the L and R outputs
 
 - alternatively, use the speaker-test app, eg. `speaker-test -t sine -f 440 -c 2  -Dplug:sysdefault` ; that should result in a 440Hz test tone sent to the left and right outputs, alternatingly.
   
