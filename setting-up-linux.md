@@ -16,7 +16,7 @@
 
 - we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  
 
-- **_alternatively_**, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). 
+- **_alternatively_**, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). advantage being, it's much leaner and you're unlikely to suffer from SD corruption issues (it runs in the RAM).
 
 - prepare the micro SD card (class 10) -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
