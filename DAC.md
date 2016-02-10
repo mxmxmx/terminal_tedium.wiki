@@ -91,7 +91,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
 - alternatively, use the speaker-test app, eg. `speaker-test -t sine -f 440 -c 2  -Dplug:sysdefault` ; that should result in a 440Hz test tone sent to the left and right outputs, alternatingly.
   
 
-### testing the ADC (wm8731 only)
+### 6) testing the ADC (wm8731 only)
 
 - make sure you've got the alsa settings right (see above, #3), and you have the patch called [passthru.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) ready.
 
