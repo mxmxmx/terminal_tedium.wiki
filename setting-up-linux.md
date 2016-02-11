@@ -20,7 +20,7 @@
 
 - **_alternatively_**, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). the **advantage** being, it's much **leaner** and you're less likely to suffer from SD corruption issues (it runs entirely in the RAM).
 
-- there's other options (archlinux, .. ), but this wiki only covers raspbian and piCore. 
+- there's still other options, but this wiki only covers raspbian and piCore. 
 
 ## using raspian:
 
