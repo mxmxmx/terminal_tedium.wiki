@@ -8,15 +8,21 @@
 
 - models A+ and zero are a bit trickier. if you have one lying around, easiest perhaps to use a model b+ or some linux box to set up the uSD card + wifi first.  
 
-- alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without terminal tedium, evidently)
+- alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without the terminal tedium attached, evidently)
 
-- (none of the below requires the terminal tedium hardware attached to the SoC, so you could even just use a monitor and keyboard.)
+- (none of the below requires the terminal tedium hardware attached to the rpi, of course, so you could even just use a monitor and keyboard.)
 
-## anyways ...
+## anyways ... 
 
-- we'll use the vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  
+- you have to choose a distro:
 
-- **_alternatively_**, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). advantage being, it's much leaner and you're unlikely to suffer from SD corruption issues (it runs in the RAM).
+- to use vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  
+
+- **_alternatively_**, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). the **advantage** being, it's much **leaner** and you're less likely to suffer from SD corruption issues (it runs entirely in the RAM).
+
+- there's other options (archlinux, .. ), but this wiki only covers raspbian and piCore. 
+
+## using raspian:
 
 - prepare the micro SD card (class 10) -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
