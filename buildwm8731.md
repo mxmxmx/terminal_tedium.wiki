@@ -1,6 +1,6 @@
 # building it (wm8731 version)
 
-you can follow the values indicated on the pcb. no special precautions required. 
+you can follow the values indicated on the pcb. no special precautions required. except, use 10n where it says 1n (around the MCP6002s). 
 
 [here](https://github.com/mxmxmx/terminal_tedium/blob/master/hardware:panel/silkscreen_bottom.pdf) is the component overlay.
 
