@@ -6,5 +6,25 @@
 
 ### externals
 
-- **if using pd-extended**, i gather there's potential issues with wiringPi / multiple calls to `wiringPiSetup()`. if things throw an error along the lines of `wiringPiSetup*: You must only call this once per program run. This is a fatal error. Please fix your code`, a quick fix is to hack wiringPi.c: replace [line # 2058](https://github.com/WiringPi/WiringPi/blob/master/wiringPi/wiringPi.c#L2058) with `return 0;` and re-build wiringPi.
+- **if using pd-extended**, i gather there's potential issues with wiringPi / multiple calls to `wiringPiSetup()`. if things throw an error along the lines of `wiringPiSetup*: You must only call this once per program run. This is a fatal error. Please fix your code`, a quick fix is to hack wiringPi.c: replace [line # 2058](https://github.com/WiringPi/WiringPi/blob/master/wiringPi/wiringPi.c#L2058) with `return 0;` and re-build wiringPi:
 
+1) uninstall wiringPi
+2) `git clone git://git.drogon.net/wiringPi` 
+3)  ```
+  cd wiringPi 
+  git pull origin ```
+4) locate the file called `wiringPi.c`, open it with nano or vim, go to line 2058 (or thereabouts) and 
+replace 
+
+`(void)wiringPiFailure (WPI_FATAL, "wiringPiSetup*: You must only call this once per program run. This is a fatal error. Please fix your code.\n") ; `
+
+with 
+
+`return 0;`
+
+5) 
+
+```
+cd wiringPi 
+./build 
+````
