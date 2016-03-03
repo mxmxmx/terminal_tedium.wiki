@@ -17,6 +17,6 @@
 
 (7) [putting it all together](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
 
-(0) [using odroid w](https://github.com/mxmxmx/terminal_tedium/wiki/odroid)
+(0) [trouble shooting](https://github.com/mxmxmx/terminal_tedium/wiki/trouble)
 
 ![](https://c1.staticflickr.com/1/716/22705433544_b49226f32b_c.jpg)
