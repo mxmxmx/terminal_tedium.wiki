@@ -1,6 +1,8 @@
 # trouble shooting
 
+### audio i/o
 
+- audio inputs not working? make sure you got the amixer settings [right](https://github.com/mxmxmx/terminal_tedium/wiki/DAC#3-amixer)
 
 ### externals
 
