@@ -46,6 +46,8 @@
 
 - if this doesn't work: make sure pd can find the externals (to get more info from pd, use the `-verbose` flag); if it still doesn't work, check your soldering around the NPN transistors.
 
+- if using pd-extended, i gather there's issues with wiringPi. if things throw an error along the lines of `wiringPiSetup*: You must only call this once per program run. This is a fatal error. Please fix your code`, a quick fix is to hack wiringPi.c: replace [line # 2058](https://github.com/WiringPi/WiringPi/blob/master/wiringPi/wiringPi.c#L2058) with `return 0;` and re-build wiringPi.
+
 =========================================================================
 
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 50ms might look somewhat like this:
