@@ -12,10 +12,12 @@
 
 2) `git clone git://git.drogon.net/wiringPi` 
 
-3)  ```
+3)  
+```
   cd wiringPi 
 
-  git pull origin ```
+  git pull origin 
+```
 
 4) locate the file called `wiringPi.c`, open it with nano or vim, go to line 2058 (or thereabouts) and 
 replace:
@@ -32,4 +34,4 @@ with:
 cd wiringPi 
 
 ./build 
-````
+```
