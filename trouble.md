@@ -14,6 +14,7 @@
 
 3)  ```
   cd wiringPi 
+
   git pull origin ```
 
 4) locate the file called `wiringPi.c`, open it with nano or vim, go to line 2058 (or thereabouts) and 
@@ -29,5 +30,6 @@ with:
 
 ```
 cd wiringPi 
+
 ./build 
 ````
