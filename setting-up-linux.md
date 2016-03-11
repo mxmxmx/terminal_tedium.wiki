@@ -59,6 +59,10 @@ dtoverlay=i2s-mmap
 
 - finally, we need to install/download a few things, that we'll need that later:
 
+### git:
+
+`sudo apt-get install git-core`
+
 ### terminal tedium misc:
 
 `git clone https://github.com/mxmxmx/terminal_tedium`
