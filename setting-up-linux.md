@@ -69,7 +69,15 @@ dtoverlay=i2s-mmap
 
 ### wiringPi:
 
-- you can follow the instructions here: http://wiringpi.com/download-and-install/  -- basically, `git clone git://git.drogon.net/wiringPi`
+- you can follow the instructions here: http://wiringpi.com/download-and-install/  
+- basically:
+ 
+ ```
+  git clone git://git.drogon.net/wiringPi`
+  cd wiringPi 
+  git pull origin 
+  ./build
+ ```
 
 ### python:
 
