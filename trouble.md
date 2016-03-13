@@ -14,8 +14,14 @@
   cd wiringPi 
 
   ./build uninstall
+  
+  cd ..
+
+  rm -r wiringPi
 ```
-2) `git clone git://git.drogon.net/wiringPi` 
+2) reinstall:
+
+`git clone git://git.drogon.net/wiringPi` 
 
 3)  
 ```
