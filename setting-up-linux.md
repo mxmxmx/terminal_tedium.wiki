@@ -77,14 +77,14 @@ dtoverlay=i2s-mmap
   cd wiringPi 
   git pull origin 
  ```
-- 2) in the wiringPi source folder, locate the file called `wiringPi.c`, open it with nano or vim, go to line 2058 (or thereabouts) and 
-replace:
+- 2) in the wiringPi source folder, locate the file called `wiringPi.c`, open it with nano or vim, go to line 2058 (or thereabouts) and replace:
 
-`(void)wiringPiFailure (WPI_FATAL, "wiringPiSetup*: You must only call this once per program run. This is a fatal error. Please fix your code.\n") ; `
-
-with: 
-
-`return 0;`
+   ```
+   (void)wiringPiFailure (WPI_FATAL, "wiringPiSetup*: You must only call this once per program run. This is a fatal error.      
+   Please fix your code.\n") ; 
+  ```
+   with: 
+   `return 0;`
 
 - 3) compile:
 
