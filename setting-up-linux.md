@@ -67,36 +67,12 @@ dtoverlay=i2s-mmap
 
 `git clone https://github.com/mxmxmx/terminal_tedium`
 
-### wiringPi:
+### install wiringPi (included in terminal_tedium repo):
  
-- atm, this needs a little fix:
- 
-- 1) get wiringPi:
  ```
-  git clone git://git.drogon.net/wiringPi`
-  cd wiringPi 
-  git pull origin 
- ```
-- 2) in the wiringPi source folder, locate the file called `wiringPi.c`, open it with nano or vim, go to line 2058 (or thereabouts) and replace:
-
-   ```
-   (void)wiringPiFailure (WPI_FATAL, "wiringPiSetup*: You must only call this once per program run. This is a fatal error.      
-   Please fix your code.\n") ; 
-  ```
-   with: 
-   `return 0;`
-
-- 3) compile:
-
- ```
-  cd wiringPi 
+  cd terminal_tedium/software/WiringPi/
   ./build
  ```
-
-### python:
-
-- `sudo apt-get install python-setuptools python-pip python-dev`  
-- `sudo pip install spidev`
 
 ### puredata:
 
