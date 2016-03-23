@@ -16,7 +16,7 @@
 
 - you have to choose a distro:
 
-- to use vanilla raspian, get it here: http://www.raspberrypi.org/downloads/  
+- to use vanilla raspian, get it here: https://www.raspberrypi.org/downloads/raspbian/ (use Lite) 
 
 - **_alternatively_**, you may want to try [piCore](https://github.com/mxmxmx/terminal_tedium/wiki/piCore). the **advantage** being, it's much **leaner** and you're less likely to suffer from SD corruption issues (it runs entirely in the RAM).
 
