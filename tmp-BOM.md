@@ -61,7 +61,7 @@
 | what | # | package | note |
 | --- | ---: | --- | --- |
 | crystal 12.288 MHz | 1x | HC-49/S |  low profile |
-| electrolyic capacitor (10uF)	| 2x | 2.5mm |	35V (for DC block / output) |
+| electrolyic capacitor, 10uF | 2x | 2.5mm | 35V (for DC block / **audio** output) |
 | inductance, 10uH | 1x | - | e.g. mouser # 542-78F100-RC |
 | RECOM 785.0 1.0 | 1x | - | mouser # 919-R-785.0-1.0 (†) |
 | 3mm LEDs | 2x | - | (use ultrabright) |
