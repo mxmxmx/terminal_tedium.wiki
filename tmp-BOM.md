@@ -1,7 +1,6 @@
 #BOM for terminal tedium IO 
 
-
-###resistors 0603:###
+###resistors 0603:
 
 | value | # | note |
 | --- | ---: | --- |
