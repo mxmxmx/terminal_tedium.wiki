@@ -60,11 +60,11 @@
 
 | what | # | package | note |
 | --- | ---: | --- | --- |
-| crystal 12.288 MHz | 1x | HC-49/S |  low profile |
-| electrolyic capacitor, 10uF | 2x | 2.5mm | 35V (for DC block / **audio** output) |
+| 12.288 MHz crystal | 1x | HC-49/S |  low profile |
+| electrolytic capacitor, **10uF** | 2x | 2.5mm | 16V+ (for DC block / **audio** output) |
 | inductance, 10uH | 1x | - | e.g. mouser # 542-78F100-RC |
 | RECOM 785.0 1.0 | 1x | - | mouser # 919-R-785.0-1.0 (†) |
-| 3mm LEDs | 2x | - | (use ultrabright) |
+| 3mm LEDs | 2x | - | (use ultra-bright) |
 
 - (†) the 500 ma version should do for models a+, b+; pi 2 needs 1.0, it looks like; as a cheaper/less efficient solution, use a 7805. if planning to power the raspberry via usb (= 5v disconnected! or no 5V regulator soldered), no such $ regulator is needed, of course.
 
@@ -78,7 +78,7 @@
 | illum. tact switch | 1x | multimecs 5E/5G series; e.g. mouser # 642-5GTH93542 (= YELLOW) |
 | caps, black | 2x | mouser # 642-1SS09-15.0, or 642-1SS09-16.0 |
 | caps, transparent | 1x | mouser # 642-1IS11-15.0, or 642-1IS11-16.0 |
-| single row 2-pin male (RM2.54) + little jumper plastic thingie to match (or use wire): 1x ( = the 5V power jumper)
+| 2-pin header, male | 1x | RM2.54 (+ little jumper plastic thingie to match (= the 5V power jumper)|
 | raspberry GPIO socket, 2x20, RM2.54 | 1x | extra-tall female socket for RPI (†) |
 | spacer/standoff (M3) | 2x | to match height of the 2x20 socket/header (c. 20mm for pi B+, pi 2, pi 3) |
 
