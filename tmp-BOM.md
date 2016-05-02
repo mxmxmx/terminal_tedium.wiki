@@ -17,7 +17,7 @@
 | 47k | 5x | |                
 | 49k9 | 2x | (or use 47k) |
 | 100k | 14x |  |			
-| LED resistors | 2x | (for 3mm LEDs) (†) |
+| LED resistors | 2x | (for the 3mm LEDs) (†) |
 
 - (†) best to use ultrabright 3mm LEDs, and correspondingly large resistor values (to taste) (V+ = 3.3v); for the illuminated tact switch, 200R works ok (as per BOM)
 
