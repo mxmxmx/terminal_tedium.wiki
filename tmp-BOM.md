@@ -6,20 +6,21 @@
 | value | # | note |
 | --- | ---: | --- |
 | 200R | 2x | |
-- 220R filter bead    4x (BLM18BB221SN1D, mouser # 81-BLM18BB221SN1D)
-- 510R            	5x
-- 1k 					4x
-- 4k7					2x 
-- 5k6        		    2x
-- 10k 				2x
-- 24k9 				12x
-- 27k					2x 
-- 33k 				5x
-- 47k                 5x 
-- 49k9 				2x (or use 47k)
-- 100k 				14x  
-- led resistors:      2x (for 3mm LED) (†) 
+| 220R | 4x | filter bead: BLM18BB221SN1D, mouser # 81-BLM18BB221SN1D |
+| 510R | 5x | |
+|1k | 4x | |
+| 4k7 | 2x | |					
+| 5k6 | 2x | |        		 
+| 10k | 2x | | 				
+| 24k9 | 12x | |				
+| 27k | 2x | | 					
+| 33k | 5x | | 			
+| 47k | 5x | |                
+| 49k9 | 2x | (or use 47k) |
+| 100k | 14x |  |			
+| LED resistors | 2x | (for 3mm LEDs) (†) |
 
+(†) best to use ultrabright 3mm LEDs, and correspondingly large resistor values (to taste) (V+ = 3.3v); for the illuminated button, 200R works ok (as per BOM)
 ==============================
 
 ###caps 0603 (16v or better):###
@@ -82,7 +83,7 @@
 
 ###notes:###
 
-(†) i'd use ultrabright 3mm leds, and correspondingly large resistor values (to taste) (V+ = 3.3v); for the illuminated button, 200R works ok (as per BOM)
+
 
 (††) two of the TL072s are in the audio path — if you’d like to use something better for the output stage, eg. stuff like OPA1662 or LME49720.
 
