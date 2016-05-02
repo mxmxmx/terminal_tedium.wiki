@@ -20,7 +20,7 @@
 | 100k | 14x |  |			
 | LED resistors | 2x | (for 3mm LEDs) (†) |
 
-(†) best to use ultrabright 3mm LEDs, and correspondingly large resistor values (to taste) (V+ = 3.3v); for the illuminated button, 200R works ok (as per BOM)
+- (†) best to use ultrabright 3mm LEDs, and correspondingly large resistor values (to taste) (V+ = 3.3v); for the illuminated button, 200R works ok (as per BOM)
 ==============================
 
 ###caps 0603 (25v or better):###
@@ -56,7 +56,7 @@
 | LM4040-2v5 | 1x | SOT-23 | - |
 | LM4040-10v | 1x | SOT-23 | - |
 
-(†) two of the TL072s are in the audio path — if you’d like, use something better for the output stage.
+- (†) two of the TL072s are in the audio path — if you’d like, use something better for the output stage.
 
 ###through-hole parts:###
 
@@ -68,7 +68,7 @@
 | RECOM 785.0 1.0 | 1x | - | mouser # 919-R-785.0-1.0 (†) |
 | 3mm LEDs | 2x | - | (use ultrabright) |
 
-(†) the 500 ma version should do for models a+, b+; pi 2 needs 1.0, it looks like; as a cheaper/less efficient solution, use a 7805. if planning to power the raspberry via usb (= 5v disconnected! or no 5V regulator soldered), no such $ regulator is needed, of course.
+- (†) the 500 ma version should do for models a+, b+; pi 2 needs 1.0, it looks like; as a cheaper/less efficient solution, use a 7805. if planning to power the raspberry via usb (= 5v disconnected! or no 5V regulator soldered), no such $ regulator is needed, of course.
 
 ###misc:###
 
@@ -84,7 +84,7 @@
 | raspberry GPIO socket, 2x20, RM2.54 | 1x | extra-tall female socket for RPI (†) |
 | spacer/standoff (M3) | 2x | to match height of the 2x20 socket/header (c. 20mm for pi B+, pi 2, pi 3) |
 
-(†) or four of [these](http://www.taydaelectronics.com/connectors-sockets/stackable-headers/stackable-header-10-pins-2-54mm.html), for example, will do; if planning to use model A+ or zero, the socket doesn't have to be as tall. 
+- (†) or four of [these](http://www.taydaelectronics.com/connectors-sockets/stackable-headers/stackable-header-10-pins-2-54mm.html), for example, will do; if planning to use model A+ or zero, the socket doesn't have to be as tall. 
 
 
 
