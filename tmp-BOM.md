@@ -49,7 +49,7 @@
 | MCP6002 | 1x | SOIC8 | mouser # 579-MCP6002T-I/SN |
 | MCP6004 | 1x | SOIC14 | mouser # 579-MCP6004T-I/SL |
 | MMBT3904 | 4x | SOT-23 | mouser # 512-MMBT3904 |
-| SM5817PL-TP | 3x | - | Schottky diodes (or use 1206 ferrit bead, rated 1A) |
+| SM5817PL-TP | 3x | SOD-123FL | Schottky diodes (or use 1206 ferrit bead, rated 1A) |
 | ADP150 | 1x | TSOT | 3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7 |
 | LM4040-2v5 | 1x | SOT-23 | - |
 | LM4040-10v | 1x | SOT-23 | - |
