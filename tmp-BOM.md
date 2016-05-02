@@ -75,7 +75,7 @@
 | jacks | 16x | thonkiconn/kobiconn |
 | pots | 6x | 9mm vertical, 10kB |
 | tact switches | 2x | multimecs 5E/5G series; mouser # 642-5GTH935 |
-| illum. tact switch | 1x | multimecs 5E/5G series; e.g. mouser # 642-5GTH93542 (= YELLOW) |
+| illum. tact switch | 1x | ditto; e.g. mouser # 642-5GTH93542 (= YELLOW) |
 | caps, black | 2x | mouser # 642-1SS09-15.0, or 642-1SS09-16.0 |
 | caps, transparent | 1x | mouser # 642-1IS11-15.0, or 642-1IS11-16.0 |
 | 2-pin header, male | 1x | RM2.54 (+ little jumper plastic thingie to match (= the 5V power jumper)|
