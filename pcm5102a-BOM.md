@@ -44,16 +44,16 @@
 - 10uF (electrolytic)      1x      
 - 22uf (electrolytic)	   3x
 - +3v3 regulator 78L33     1x (TO 92)
-— -5v  regulator 79L05     1x (TO 92) (or hack-replace with LM4040-5v + ~ 1k 0805 resistor ‡)
+- -5v  regulator 79L05     1x (TO 92) (or hack-replace with LM4040-5v + ~ 1k 0805 resistor ‡)
 - +5v  RECOM 785.0 1.0.    1x (the 500 ma version should do for models a+, b+; pi 2 needs 1.0, it looks like; as a cheaper solution, use a 7805)
 - LEDs  2x (i'd use ultrabright) 
 
 ###misc:
 
--jacks 			16x (thonkiconn/kobiconn)
+- jacks 		16x (thonkiconn/kobiconn)
 - pots			6x  (9mm vertical; linear (50k-100k will do)
 - tact switches 	3x  (multimecs 5E/5G)* (mouser #: 642-5GTH935)
-+ caps			3x  (multimecs “1SS09-15.0”) (mouser #: 642-1SS09-15.0, or 16.0)
+- + caps		3x  (multimecs “1SS09-15.0”) (mouser #: 642-1SS09-15.0, or 16.0)
 
 - single row 2-pin male header (RM2.54) + little jumper plastic thingie to match (or use wire): 1x
 - LONG female headers to match rpi b+ GPIO (2x20, RM2.54): 1x (***)
@@ -68,11 +68,8 @@
 ##notes: 
 
 - (‡) replacing the 79L05 with a LM4040 is fairly straightforward, but they're *not* pin-compatible, of course. it might reduce jitter slightly.
-
 - (*) i'd use ultrabright leds, and correspondingly large resistor values (to taste)
-
 - (**) one of the TL072 is in the audio path — if you’d like to use something better for the output stage, i’ve used an OPA1662
-
 - (***) four of these, for example, will do : http://www.taydaelectronics.com/connectors-sockets/stackable-headers/stackable-header-10-pins-2-54mm.html
 
 
