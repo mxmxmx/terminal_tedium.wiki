@@ -12,9 +12,8 @@
 - 10k 		2x 
 - 20k 		2x 
 - 33k 		20x 
-- 49k9 		6x 
-- 100k 		20x 
-
+- 49k9 		6x
+- 100k 		20x
 - led resistors   2x (*)
 
 ###caps 0805 (16v or better):
@@ -32,7 +31,6 @@
 - MCP3208 (SOIC16): 1x  (mouser # 579-MCP3208CISL)
 - TL072 (SOIC8):    5x  (**)
 - LM358 (SOIC8):    1x
-
 - NPN transistors (MMBT3904): 4x 
 - SM5817 Schottky diodes: 3x (or use 1206 ferrit bead, rated 1A)
 - BAT54s Schottky diodes: (sot-23) 8x 
@@ -53,8 +51,7 @@
 - jacks 		16x (thonkiconn/kobiconn)
 - pots			6x  (9mm vertical; linear (50k-100k will do)
 - tact switches 	3x  (multimecs 5E/5G)* (mouser #: 642-5GTH935)
-- + caps		3x  (multimecs “1SS09-15.0”) (mouser #: 642-1SS09-15.0, or 16.0)
-
+- & caps		3x  (multimecs “1SS09-15.0”) (mouser #: 642-1SS09-15.0, or 16.0)
 - single row 2-pin male header (RM2.54) + little jumper plastic thingie to match (or use wire): 1x
 - LONG female headers to match rpi b+ GPIO (2x20, RM2.54): 1x (***)
 - spacer/standoff (M3) (to match the 2x20 header): 2x (c. 20mm)
@@ -69,8 +66,8 @@
 
 - (‡) replacing the 79L05 with a LM4040 is fairly straightforward, but they're *not* pin-compatible, of course. it might reduce jitter slightly.
 - (*) i'd use ultrabright leds, and correspondingly large resistor values (to taste)
-- (**) one of the TL072 is in the audio path — if you’d like to use something better for the output stage, i’ve used an OPA1662
-- (***) four of these, for example, will do : http://www.taydaelectronics.com/connectors-sockets/stackable-headers/stackable-header-10-pins-2-54mm.html
+- (**) one of the TL072 is in the **audio path** — if you’d like to use something better for the output stage, i’ve used an OPA1662
+- (***) four of [these](http://www.taydaelectronics.com/connectors-sockets/stackable-headers/stackable-header-10-pins-2-54mm.html), for example, will do.
 
 
 
