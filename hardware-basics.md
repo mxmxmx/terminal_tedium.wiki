@@ -1,7 +1,7 @@
 # terminal tedium
 
 
-- a simple/generic eurorack "adapter" for the raspberry pi SBC (zero, A+, B+, pi 2, pi 3). it’s meant to be used _headless_ (hence the name (a.o.)).
+- a simple/generic eurorack "adapter" for the raspberry pi SBC (zero, A+, B+, pi 2, pi 3). it’s meant to be used ** _headless_** (hence the name (a.o.)).
 
       <img src="https://c1.staticflickr.com/1/574/22746127472_95676d8e11_c.jpg" width="70%">.
 
