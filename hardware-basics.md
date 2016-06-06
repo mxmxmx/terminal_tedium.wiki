@@ -8,10 +8,12 @@
 - essentially, the board features the [wm8731 stereo codec](http://www.cs.columbia.edu/~sedwards/classes/2008/4840/Wolfson-WM8731-audio-CODEC.pdf), as well as a general purpose **12-bit ADC (MCP3208)** (for the CV inputs). So, basically, it’s a **soundcard + controller**. (previous versions used the TI pcm5102a DAC, which had no inputs however). 
 
 - in total, there’s:
-   - 2x 16bit/48kHz audio outputs (10VPP)
-   - 2x 16bit/48kHz audio inputs (wm8731 version only)
+   - 2x **16bit/48kHz** audio **outputs** (10VPP)
+   - 2x **16bit/48kHz** audio **inputs** (wm8731 version only)
    - 6x (respectively 8x) **CV inputs** (-/+ 5V) 
-   - 4x **digital inputs**; 3x tact switches; and 2x **digital outputs** (~10v). 
+   - 4x **digital inputs** (> 2.5V)
+   - 3x tact switches
+   - 2x **digital outputs** (~10v). 
   
 - The focus was entirely on the DAC/getting decent audio out (and audio in); the CV bit of things (bandwidth) is less satisfying (ie when compared to MCU-based modules) (though still useable for many purposes ... and, to be sure, better than midi).
 
