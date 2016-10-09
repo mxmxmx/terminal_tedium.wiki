@@ -37,7 +37,7 @@ ctl.!default {
 - which should result in:
 
 ```
-numid=14,iface=MIXER,name='Output Mixer HiFi Playback Switch'
+numid=13,iface=MIXER,name='Output Mixer HiFi Playback Switch'
   ; type=BOOLEAN,access=rw------,values=1
   : values=on
 ``` 
