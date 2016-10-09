@@ -32,7 +32,7 @@ ctl.!default {
 
 - if/when using wm8731, open alsamixer and unmute "Output Mixer HiFi Playback Switch" manually. or do:
 
-`amixer cset numid=14 on` 
+`amixer cset numid=13 on` 
 
 - which should result in:
 
