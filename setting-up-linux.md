@@ -34,9 +34,11 @@
 
 ### configure
 
-- now we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added. **uncomment** the DAC you need (`rpi-proto` = wm8731, `hifiberry-dac` = pcm5102a)
+- now we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added or modified. (`rpi-proto` = wm8731, for pcm5102a use `dtoverlay=hifiberry-dac` instead)
 
 ```
+# disable snd-bcm2835
+dtparam=audio=off 
 # memory split:
 gpu_mem=16
 # enable i2c: 
@@ -47,8 +49,7 @@ dtparam=spi=on
 dtparam=i2s=on
 # i2s / DAC driver:
 dtoverlay=i2s-mmap
-#dtoverlay=hifiberry-dac
-#dtoverlay=rpi-proto
+dtoverlay=rpi-proto
 
 ```
 
