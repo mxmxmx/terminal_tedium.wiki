@@ -42,7 +42,7 @@ numid=13,iface=MIXER,name='Output Mixer HiFi Playback Switch'
   : values=on
 ``` 
 
-- (also double-check the master-volume and ADC settings: run `amixer` and look out for `Master Playback Volume`, `Line Capture Switch`, and `Capture Volume`).
+- (also double-check the master-volume and ADC settings: run `amixer` and look out for `Master Playback Volume`, `Line Capture Switch`, and `Capture Volume`). alternatively, run `alsamixer`, press `tab` to go the capture settings and select `Line` (first select the column saying `Line`, then press the space bar).
 
 - store the settings: 
 
