@@ -28,5 +28,3 @@
 
 ## [wm8731 version](https://github.com/mxmxmx/terminal_tedium/wiki/wm8731)
 
-##[pcm5102a version](https://github.com/mxmxmx/terminal_tedium/wiki/pcm5102a)
-
