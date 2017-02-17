@@ -1,10 +1,10 @@
 # linux
 
-### these steps are identical for a+, b+, zero, and pi 2. you'll need 1) an internet connection. and 2) some way to access the device.
+### these steps are identical for a+, b+, zero, pi 2, and pi 3. you'll need 1) an internet connection. and 2) some way to access the device.
 
 - ssh + wlan / usb dongle is perhaps the most convenient, but it has to be set up first. (for the model zero, in that case you'll also need a OTG adapter). 
 
-- models b+ or pi 2 should present no problems, ssh is enabled by default and you'd connect using the ethernet port. 
+- models b+, pi 2 and 3 should present no problems, ssh is enabled by default and you'd connect using the ethernet port. 
 
 - models A+ and zero are a bit trickier. if you have one lying around, easiest perhaps to use a model b+ or some linux box to set up the uSD card + wifi first.
 
