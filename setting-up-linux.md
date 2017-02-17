@@ -6,7 +6,7 @@
 
 - models b+ or pi 2 should present no problems, ssh is enabled by default and you'd connect using the ethernet port. 
 
-- models A+ and zero are a bit trickier. if you have one lying around, easiest perhaps to use a model b+ or some linux box to set up the uSD card + wifi first; with zero, you can also try [OTG](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a).
+- models A+ and zero are a bit trickier. if you have one lying around, easiest perhaps to use a model b+ or some linux box to set up the uSD card + wifi first; with zero, you can also try to set up the USB [OTG](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a) (or [here](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/serial-gadget))
 
 - alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without the terminal tedium attached, evidently)
 
