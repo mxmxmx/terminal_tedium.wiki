@@ -10,7 +10,7 @@
 
 - alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without the terminal tedium attached, evidently).
 
-- with zero, you can also try to set up USB [OTG](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a) (or [here](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/serial-gadget)).
+- with zero, you can also try to set up USB [OTG](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a) (or [here](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/serial-gadget)). (in theory, zero could even be turned into a usb audio device. (see e.g. [here](https://gist.github.com/gbaman/50b6cca61dd1c3f88f41)), but i don't know how well this would work).
 
 - (none of the below requires the terminal tedium hardware attached to the r-pi, of course, so you could even just use a monitor and keyboard.)
 
