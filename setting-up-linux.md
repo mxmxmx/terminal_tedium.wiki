@@ -70,12 +70,19 @@ dtoverlay=rpi-proto
 
 `git clone https://github.com/mxmxmx/terminal_tedium`
 
-### install wiringPi (included in terminal_tedium repo):
+### install wiringPi:
  
- ```
-  cd terminal_tedium/software/WiringPi/
-  ./build
- ```
+`git clone git://git.drogon.net/wiringPi`
+
+```
+cd wiringPi 
+git pull origin 
+```
+
+```
+cd wiringPi 
+./build 
+```
 
 ### puredata:
 
