@@ -52,7 +52,7 @@
 
 - (this shouldn't result in any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs)
 
-- note: this only covers the basics, no fancy optimizations or the like.
+- note: the script only covers the basics to get you going, no fancy optimizations or the like.
 
 ##long version:
 
