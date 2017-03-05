@@ -31,9 +31,9 @@
 
 - **if you have the wm8731 version, you can leave things as they are; if using the pcm5102a version, we need to read 8 channels, not just 6; we tell the external by sending not just `[open(` but `[open adc(`.** (ie disconnect the message on the left, and connect the one on the right instead)
 
-- once compiled, move the external to your external folder, say /home/pi/pd-0.46-7/extra
+- once compiled, move the external to your external folder, say /home/pi/pd-0.47-1/extra
 
-- now run the patch (modified, if need be): e.g. `sudo /home/pi/pd-0.46-7/bin/pd -rt -nogui -noadc -verbose adc_test.pd`
+- now run the patch (modified, if need be): e.g. `sudo /home/pi/pd-0.47-1/bin/pd -rt -nogui -noadc -verbose adc_test.pd`
 
 - this should print something to your shell: e.g. `adc:: 1725 1159 2332 591 31 1471 0 0`, where the values map onto the panel pots (1st pot = 1st position, 2nd pot = 2nd position, etc). 
 
