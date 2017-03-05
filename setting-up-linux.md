@@ -36,7 +36,7 @@
 
 ### configure
 
-##short version:
+##short version (wm8731 only):
 
 - type:
 
