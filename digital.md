@@ -8,23 +8,27 @@
 
 ## gpio externals:
 
--  first, get the [pd externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input`] and [`tedium_output`]. 
+- note: the installation procedure below refers to **manual** installation. simply running `install.sh` will do the same.
+
+  -  first, get the [pd externals](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals) for gate inputs, gate outputs, and the switches: [`tedium_input`] and [`tedium_output`]. 
  
-- you can either compile them yourself ([details here](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals)) or use the pre-compiled externals (the stuff ending in .pd_linux); they're also available for osx (see the dummies folder). 
+  - you can either compile them yourself ([details here](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals)) or use the pre-compiled externals (the stuff ending in .pd_linux); they're also available for osx (see the dummies folder). 
 
-- once compiled, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder: `../extra` (the exact path will depend on how/where you've installed pd); for example:
+  - once compiled, move `tedium_input.pd_linux` and `tedium_output.pd_linux` to your externals folder: `../extra` (the exact path will depend on how/where you've installed pd); for example:
 
-`sudo mv tedium_input.pd_linux /usr/lib/pd/extra/` 
+ `sudo mv tedium_input.pd_linux /usr/lib/pd/extra/` 
 
-- or
+ - or
 
-`sudo mv tedium_input.pd_linux /home/pi/pd-0.46-7/extra/` 
+ `sudo mv tedium_input.pd_linux /home/pi/pd-0.46-7/extra/` 
 
-- or simply:
+ - or simply:
 
-`sudo mv *.pd_linux /usr/lib/pd/extra/` 
+ `sudo mv *.pd_linux /usr/lib/pd/extra/` 
 
 ======================================================================================================
+
+## gpio test: 
 
 - now, run the test-patch called [D_io_test](https://github.com/mxmxmx/terminal_tedium/tree/master/software). there's two different versions, they only differ as regards the GPIO numbers being used:
 
