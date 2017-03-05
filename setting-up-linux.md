@@ -92,13 +92,13 @@ cd wiringPi
 
 - there's various ways to optimize **performance** (probably not something you need to worry about at this stage, but once you've confirmed things are basically working). [this](http://wiki.linuxaudio.org/wiki/raspberrypi) is probably a good place to get started, though a lot of it doesn't pertain to our scenario / hardware set-up. in particular, take a look at "CPU frequency scaling", which is something you'd put in [rc.local](https://www.raspberrypi.org/documentation/linux/usage/rc-local.md) or a script such as [this](https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start), which you'd run during start-up. NB: details somewhat depend on the hardware. 
 
-  - for pi zero, you'd do:
+  - for **pi zero**, you'd do:
 
  ```
  ## set CPU scaling governor to performance
  echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
  ```
-  - pi 2 and pi 3 have several cores:
+  - **pi 2** and **pi 3** have several cores, so:
  ```
  for cpu in /sys/devices/system/cpu/cpu[0-9]*; do 
    echo -n performance | sudo tee $cpu/cpufreq/scaling_governor 
