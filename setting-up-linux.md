@@ -82,7 +82,7 @@ git pull origin
 
 ### puredata:
 
-- if you intend to use pd, i'd recommend miller puckette's [vanilla release for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile it yourself, which can be a pain, admittedly. so easiest to just do `wget http://msp.ucsd.edu/Software/pd-0.46-7.armv6.tar.gz` and unzip ... (this is for ARMv6, ie zero and model A+ ; pi 2 would need the ARMv7 version)
+- if you intend to use pd, i'd recommend miller puckette's [vanilla release for ARMv6/linux resp. ARMv7/linux](http://msp.ucsd.edu/software.html); or compile it yourself, which can be a pain, admittedly. so easiest to just do `wget http://msp.ucsd.edu/Software/pd-0.46-7.armv6.tar.gz` and unzip (`tar -xvzf`) ... (this is for ARMv6, ie zero and model A+ ; pi 2 would need the ARMv7 version)
 
 ### misc:
 
