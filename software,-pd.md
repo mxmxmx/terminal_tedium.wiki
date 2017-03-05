@@ -28,7 +28,7 @@
 sudo puredata -nogui -noadc -rt /home/pi/nameofpatch.pd  &
 ```
 
-- note this uses the `-noadc` flag; for wm8731, it'll look like:
+- note this uses the `-noadc` flag; for **wm8731**, it'll look like:
 
 ```
 #!/bin/bash
@@ -47,13 +47,7 @@ sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 
 - optimisations etc. there's lots of room for improvement/experimentation. you might consider using a different distribution, there's realtime kernels or using jack* (not ALSA). you're on your own here though. 
 
-- some simple/basics things can be found in this script (also installed via `install.sh`): https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start  (in particular, note the line 
-`echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`). 
-you can simply add it to rc.local, too, **before** the pd script (and after chmod 755-ing it). ie:
-
-`sudo /home/pi/rt_start`
-
-`/home/pi/pdpd`
+- some simple/basics things can be found in the rt_start script (also installed via `install.sh`) (in particular, note the line `echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`). you can simply add it to rc.local, too, **before** the pd script (and after chmod 755-ing it).
 
 - in terms of audio latency, the best results (with pcm5102a) i got is with something like:
 
