@@ -60,9 +60,9 @@
 
 #notes:
 
-## _not_ using the externals.
+## _not_ using the pd-externals.
 
-- (†) alternatively, the inputs can be handled by adc2FUDI.c; just uncomment everything relating to the GPIO, and recompile; in this case, usage is analogous to the ADC / as follows: 
+- (†) alternatively, the inputs (in pd) can be handled by adc2FUDI.c. just uncomment everything relating to the GPIO, and recompile; in this case, usage is analogous to the ADC / as follows: 
 
   <img src="https://farm8.staticflickr.com/7492/15715532969_4f2eccb4e4_c.jpg" width="70%">
 
