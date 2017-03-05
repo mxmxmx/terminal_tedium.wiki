@@ -36,6 +36,23 @@
 
 ### configure
 
+##short version:
+
+- type:
+
+`wget https://raw.githubusercontent.com/mxmxmx/terminal_tedium/master/software/install.sh`
+
+`sudo chmod +x install.sh`
+
+`sudo bash install.sh`
+
+- this will configure/install a bunch of things, then reboot. after rebooting, try the passthru.pd example. cd into /terminal_tedium/software, then run: 
+
+ `sudo pd -nogui -rt passthru.pd`
+
+
+##long version:
+
 - now we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added or modified. (`rpi-proto` = wm8731, for pcm5102a use `dtoverlay=hifiberry-dac` instead)
 
 ```
