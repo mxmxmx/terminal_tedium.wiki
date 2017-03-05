@@ -95,7 +95,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
 
 - start the patch: eg. `sudo /home/pi/pd-0.46-7/bin/pd -rt -r 48000 -nogui passthru.pd`. this is basically just feeding the signal through pd (plus some high-pass and attenuation): 
 
-<img src="https://c1.staticflickr.com/1/613/23069691463_e6af334dd6_o.png" width="70%">
+  <img src="https://c1.staticflickr.com/1/613/23069691463_e6af334dd6_o.png" width="60%">
 
 - now, feed a signal into the left input, say a sine wave; as there's no onboard attenuation, typically it'll make sense to use an attenuator such as A183-1. the signal should be present at both the left and right outputs (R_in is normalled to L_in); next, the right input (in which case the signal should be present at R_out only). it shouldn't clip and not look distorted (when you look at it with, say, a scope).
 
