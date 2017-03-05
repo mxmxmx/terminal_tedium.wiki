@@ -41,13 +41,13 @@ sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 
 - put that script in a folder of your choice, say `/home/pi` (that what the example is using). make it executable - `sudo chmod 755`. entering `/home/pi/pdpd` in the terminal should launch pd. 
 
-- next, we need to edit rc.local so that the script will automatically run at start-up. you can do so with `sudo nano /etc/rc.local` (or your editor of choice). simply add the line `/home/pi/pdpd` before `exit 0`. then reboot. your terminal tedium should be booting up now with pd/your patch running
+- next, we need to edit rc.local so that the script will automatically run at start-up. you can do so with `sudo nano /etc/rc.local` (or your editor of choice). simply add the line `/home/pi/pdpd` at the very end, right **before** `exit 0`. then reboot. your terminal tedium should now be booting up with pd/your patch running
 
 ## finally .. 
 
 - optimisations etc. there's lots of room for improvement/experimentation. you might consider using a different distribution, there's realtime kernels or using jack* (not ALSA). you're on your own here though. 
 
-- some simple/basics things can be found in the rt_start script (also installed via `install.sh`) (in particular, note the line `echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`). you can simply add it to rc.local, too, **before** the pd script (and after chmod 755-ing it).
+- some simple/basics things can be found in the rt_start script (also installed via `install.sh`, and invoked by rc.local) (in particular, note the line `echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`). 
 
 - in terms of audio latency, the best results (with pcm5102a) i got is with something like:
 
