@@ -77,10 +77,6 @@ dtoverlay=rpi-proto
 ```
 cd wiringPi 
 git pull origin 
-```
-
-```
-cd wiringPi 
 ./build 
 ```
 
