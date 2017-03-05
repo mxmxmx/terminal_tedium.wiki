@@ -1,7 +1,7 @@
 ### ADC (mcp3208) doing ok?
 
 
-#### compile ADC external (alternatively, simply run install.sh):
+#### A. compile ADC external (or simply run install.sh):
 
 - the following steps assume that 1) pd is installed and 2) the SPI device enabled (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux#configure)):
 
@@ -23,7 +23,7 @@
   sudo mv terminal_tedium_adc.pd_linux /home/pi/pd-0.47-1/extra/
   ```
 
-#### test ADC:
+#### B. test ADC:
 
 - locate the test patch called [adc_test.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) on your pi. 
 
