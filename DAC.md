@@ -93,7 +93,7 @@ card 0: sndrpiproto [snd_rpi_proto], device 0: WM8731 HiFi wm8731-hifi-0 []
 
 - make sure you've got the alsa settings right (see above, #3), and you have the patch called [passthru.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) ready.
 
-- start the patch: eg. `sudo /home/pi/pd-0.46-7/bin/pd -rt -r 48000 -nogui passthru.pd`. this is basically just feeding the signal through pd (plus some high-pass and attenuation): 
+- start the patch: eg. `sudo pd -rt -r 48000 -nogui passthru.pd`. this is basically just feeding the signal through pd (plus some high-pass and attenuation): 
 
   <img src="https://c1.staticflickr.com/1/613/23069691463_e6af334dd6_o.png" width="60%">
 
