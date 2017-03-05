@@ -4,7 +4,7 @@
 
 - ssh + wlan / usb dongle is perhaps the most convenient, but it has to be set up first. (for the model zero, in that case you'll also need a OTG adapter). 
 
-- models b+, pi 2 and 3 should present no problems, ssh is enabled by default and you'd connect using the ethernet port. 
+- models b+, pi 2 and 3 should present no problems, ssh is enabled easily (see below) and you'd connect using the ethernet port. 
 
 - models A+ and zero are a bit trickier. if you have one lying around, easiest perhaps to use a pi model b+, 2, or 3 or some other linux box to set up the uSD card + wifi first.
 
