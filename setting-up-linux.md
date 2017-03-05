@@ -56,7 +56,7 @@
 
  `sudo pd -nogui -rt D_io_test_wm8731.pd`
 
-- more details on testing: [here](https://github.com/mxmxmx/terminal_tedium/wiki/DAC#4-aplaytest) and [here](https://github.com/mxmxmx/terminal_tedium/wiki/digital#gpio-test) and [here](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
+- more details on testing: [here](https://github.com/mxmxmx/terminal_tedium/wiki/DAC#4-aplaytest) and [here](https://github.com/mxmxmx/terminal_tedium/wiki/digital#gpio-test) and [here](https://github.com/mxmxmx/terminal_tedium/wiki/ADC#test-adc)
 
 ##long version:
 
