@@ -36,7 +36,7 @@
 
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first); and see https://github.com/Hexxeh/rpi-update
 
-### configure
+#configure:
 
 ##short version (wm8731 only):
 
