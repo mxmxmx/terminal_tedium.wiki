@@ -28,7 +28,7 @@
 
 - prepare the micro SD card (class 10) — if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
-- to use **ssh**, you'll have to enable it first. you can do so by putting a file called `ssh` into the boot directory.
+- to use **ssh**, you'll have to enable it first. you can do so simply by putting a file called `ssh` into the boot directory.
 
 - once you've flashed the image + added the `ssh` file, insert the micro SD card into its socket, plug the raspberry into the terminal tedium, power it up — the power LED should be on now and the activity LED should begin to indicate some, well, activity.
 
