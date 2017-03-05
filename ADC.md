@@ -1,6 +1,8 @@
 ### ADC (mcp3208) doing ok?
 
 
+#### compile ADC external (alternatively, simply run install.sh):
+
 - the following steps assume that 1) pd is installed and 2) the SPI device enabled (see [here](https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux#configure)):
 
 - compile / install the [spi external](https://github.com/mxmxmx/terminal_tedium/tree/master/software/externals): [terminal_tedium_adc]:
@@ -21,7 +23,9 @@
   sudo mv terminal_tedium_adc.pd_linux /home/pi/pd-0.47-1/extra/
   ```
 
-- now move the test patch called [adc_test.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) onto your rpi. 
+#### test ADC:
+
+- locate the test patch called [adc_test.pd](https://github.com/mxmxmx/terminal_tedium/tree/master/software) on your pi. 
 
 - the gist of the patch simply looks somewhat like this:
 
@@ -31,9 +35,7 @@
 
 - **if you have the wm8731 version, you can leave things as they are; if using the pcm5102a version, we need to read 8 channels, not just 6; we tell the external by sending not just `[open(` but `[open adc(`.** (ie disconnect the message on the left, and connect the one on the right instead)
 
-- once compiled, move the external to your external folder, say /home/pi/pd-0.47-1/extra
-
-- now run the patch (modified, if need be): e.g. `sudo /home/pi/pd-0.47-1/bin/pd -rt -nogui -noadc -verbose adc_test.pd`
+- now run the patch (modified, if need be): e.g. `sudo pd -rt -nogui -noadc -verbose adc_test.pd`
 
 - this should print something to your shell: e.g. `adc:: 1725 1159 2332 591 31 1471 0 0`, where the values map onto the panel pots (1st pot = 1st position, 2nd pot = 2nd position, etc). 
 
