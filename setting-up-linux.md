@@ -94,17 +94,15 @@ cd wiringPi
 
   - for pi zero, you'd do:
 
-```
-## set CPU scaling governor to performance
-echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
-```
-
-    - pi 2 and pi 3 which have several cores, so:
-
-```
-for cpu in /sys/devices/system/cpu/cpu[0-9]*; do 
+ ```
+ ## set CPU scaling governor to performance
+ echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+ ```
+  - pi 2 and pi 3 have several cores:
+ ```
+ for cpu in /sys/devices/system/cpu/cpu[0-9]*; do 
    echo -n performance | sudo tee $cpu/cpufreq/scaling_governor 
-done 
-```
+ done 
+ ```
 
 - if you want to experiment with RT kernels, other distros (archlinux, etc), bare metal, or whatever, you'll be largely on your own ...
