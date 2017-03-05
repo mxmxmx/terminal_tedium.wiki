@@ -54,7 +54,7 @@
 
 ##long version:
 
-- now we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added or modified. (`rpi-proto` = wm8731, for pcm5102a use `dtoverlay=hifiberry-dac` instead)
+- alternatively, you can set things up manually.... we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added or modified. (`rpi-proto` = wm8731, for pcm5102a use `dtoverlay=hifiberry-dac` instead)
 
 ```
 # disable snd-bcm2835
