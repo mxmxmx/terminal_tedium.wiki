@@ -17,7 +17,7 @@
 - the corresponding pcm5102a sketch would look basically similar, except for the GPIO numbers and the init message sent to `terminal_tedium_adc` ([see here](https://github.com/mxmxmx/terminal_tedium/wiki/ADC))
 
 
-## start up script:
+## start up script 
 
 -  now, we need to come up with a start-up script, in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd). it simply calls a patch called `nameofpatch.pd` located in the folder `/home/pi/` :
 
@@ -41,13 +41,13 @@ sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 
 - put that script in a folder of your choice, say `/home/pi` (that what the example is using). make it executable - `sudo chmod 755`. entering `/home/pi/pdpd` in the terminal should launch pd. 
 
-- next, we need to edit rc.local so that the script will automatically run at start-up. you can do so with `sudo nano /etc/rc.local` (or your editor of choice). simply add the line `/home/pi/pdpd`. then reboot. your terminal tedium should be booting up now with pd/your patch running
+- next, we need to edit rc.local so that the script will automatically run at start-up. you can do so with `sudo nano /etc/rc.local` (or your editor of choice). simply add the line `/home/pi/pdpd` before `exit 0`. then reboot. your terminal tedium should be booting up now with pd/your patch running
 
 ## finally .. 
 
 - optimisations etc. there's lots of room for improvement/experimentation. you might consider using a different distribution, there's realtime kernels or using jack* (not ALSA). you're on your own here though. 
 
-- some simple/basics things can be found in this script: https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start  (in particular, note the line 
+- some simple/basics things can be found in this script (also installed via `install.sh`): https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start  (in particular, note the line 
 `echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`). 
 you can simply add it to rc.local, too, **before** the pd script (and after chmod 755-ing it). ie:
 
