@@ -26,9 +26,11 @@
 
 ## using raspian:
 
-- prepare the micro SD card (class 10) -- if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
+- prepare the micro SD card (class 10) — if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
-- once you flashed the image, insert the micro SD card, plug the raspberry into the terminal tedium, power it up - the power LED should be on now and the activity LED should begin to indicate some, well, activity.
+- to use **ssh**, you'll have to enable it first. you can do so by putting a file called `ssh` into the boot directory.
+
+- once you've flashed the image + added the `ssh` file, insert the micro SD card into its socket, plug the raspberry into the terminal tedium, power it up — the power LED should be on now and the activity LED should begin to indicate some, well, activity.
 
 - now ssh into the device.
 
@@ -40,17 +42,21 @@
 
 - type:
 
-`wget https://raw.githubusercontent.com/mxmxmx/terminal_tedium/master/software/install.sh`
+ `wget https://raw.githubusercontent.com/mxmxmx/terminal_tedium/master/software/install.sh`
 
-`sudo chmod +x install.sh`
+ `sudo chmod +x install.sh`
 
-`sudo bash install.sh`
+ `sudo bash install.sh`
 
-- this will configure/install a bunch of things (pd, the i/o externals, alsa, device-tree), then reboot. after rebooting, try the passthru.pd example. cd into /terminal_tedium/software, then run: 
+- this will configure/install a bunch of things (pd, the i/o externals, alsa, device-tree, rc.local), then reboot. once rebooted, try the passthru.pd example. cd into /terminal_tedium/software, then run: 
 
  `sudo pd -nogui -rt passthru.pd`
 
-- (this shouldn't result in any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs)
+- this shouldn't result in any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs. ditto for:
+
+ `sudo pd -nogui -rt D_io_test_wm8731.pd`
+
+- more details on testing: [here](https://github.com/mxmxmx/terminal_tedium/wiki/DAC#4-aplaytest) and [here](https://github.com/mxmxmx/terminal_tedium/wiki/digital#gpio-test) and [here](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
 
 ##long version:
 
