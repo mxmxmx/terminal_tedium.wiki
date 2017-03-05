@@ -99,7 +99,7 @@ cd wiringPi
 echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 ```
 
-  - and in case of pi 2 and pi 3, which have several cores:
+   - pi 2 and pi 3 which have several cores, so:
 
 ```
 for cpu in /sys/devices/system/cpu/cpu[0-9]*; do 
