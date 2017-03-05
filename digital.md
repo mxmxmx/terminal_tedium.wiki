@@ -28,17 +28,17 @@
 
 - now, run the test-patch called [D_io_test](https://github.com/mxmxmx/terminal_tedium/tree/master/software). there's two different versions, they only differ as regards the GPIO numbers being used:
 
-`sudo puredata -noadc -nogui -rt D_io_test_pcm5102a.pd`  
+`sudo puredata -nogui -rt D_io_test_wm8731.pd` 
 
 - respectively
 
-`sudo puredata -nogui -rt D_io_test_wm8731.pd` 
+`sudo puredata -noadc -nogui -rt D_io_test_pcm5102a.pd`  
 
 - note the `sudo` (needed for the externals to work). `-noadc` because the pcm5102a is just a DAC. 
 
 - this is the test patch in question (pcm5102a) (it'll look similar for wm8731):
 
-![](https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg)
+<img src="https://c2.staticflickr.com/4/3831/19322343896_afdf7961e6_b.jpg" width="70%">
 
 - ... this just toggles the two gate outputs/LEDs. GPIO_num = 4, 17, 2, and 3 are the gate inputs; GPIO_num 23, 24, and 25 would be the tact switches. `[tedium_output 16]` and `[tedium_output 26]` are the corresponding output externals. as noted, the pin numbers differ somewhat for the wm8731 version. 
 
