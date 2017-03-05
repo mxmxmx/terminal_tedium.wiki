@@ -50,7 +50,7 @@
 
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 50ms might look somewhat like this:
 
-  <img src="https://c1.staticflickr.com/1/421/19355300335_8204875c21_o.png" width="70%">
+  <img src="https://c1.staticflickr.com/1/421/19355300335_8204875c21_o.png" width="50%">
 
 - alternatively, use adc2FUDI.c for the inputs -- see the note (†) at the bottom of the page
 
