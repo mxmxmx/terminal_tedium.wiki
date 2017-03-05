@@ -52,6 +52,8 @@
 
 - (this shouldn't result in any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs)
 
+- note: this only covers the basics, no fancy optimizations or the like.
+
 ##long version:
 
 - now we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added or modified. (`rpi-proto` = wm8731, for pcm5102a use `dtoverlay=hifiberry-dac` instead)
