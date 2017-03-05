@@ -46,13 +46,11 @@
 
 `sudo bash install.sh`
 
-- this will configure/install a bunch of things, then reboot. after rebooting, try the passthru.pd example. cd into /terminal_tedium/software, then run: 
+- this will configure/install a bunch of things (pd, the i/o externals, alsa, device-tree), then reboot. after rebooting, try the passthru.pd example. cd into /terminal_tedium/software, then run: 
 
  `sudo pd -nogui -rt passthru.pd`
 
 - (this shouldn't result in any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs)
-
-- **note:** the script only covers the basics to get you started.
 
 ##long version:
 
