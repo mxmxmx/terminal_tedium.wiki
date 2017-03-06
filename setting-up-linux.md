@@ -50,16 +50,16 @@
 
 - this will configure/install a bunch of things (pd, the i/o externals, alsa, device-tree, rc.local), then reboot. that's it. 
 
-- once rebooted, you can test whether the inputs and outputs are properly working. try the passthru.pd example first: cd into /terminal_tedium/software, then run: 
+- once the thing has rebooted, you can test whether the inputs and outputs are properly working. try the `passthru.pd` example first: cd into /terminal_tedium/software, then run: 
 
- `sudo pd -nogui -rt passthru.pd`
+ `sudo pd -nogui -rt -r 48000 passthru.pd`
 
-- this shouldn't throw any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs.
+- this shouldn't complain/throw a lot of errors ... and any sound source patched into the audio inputs should be passed on through to the outputs.
 
 - for more details on testing, see 
-  - [here (codec)](https://github.com/mxmxmx/terminal_tedium/wiki/DAC#4-aplaytest),
-  - [here (digital i/o)](https://github.com/mxmxmx/terminal_tedium/wiki/digital#gpio-test), and 
-  - [here (CV inputs)](https://github.com/mxmxmx/terminal_tedium/wiki/ADC#test-adc)
+  - [here: codec](https://github.com/mxmxmx/terminal_tedium/wiki/DAC#4-aplaytest),
+  - [here: digital i/o](https://github.com/mxmxmx/terminal_tedium/wiki/digital#gpio-test), and 
+  - [here: CV inputs](https://github.com/mxmxmx/terminal_tedium/wiki/ADC#test-adc).
 
 ##long version:
 
