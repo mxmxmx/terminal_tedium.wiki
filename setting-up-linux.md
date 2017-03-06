@@ -52,7 +52,7 @@
 
  `sudo pd -nogui -rt passthru.pd`
 
-- this shouldn't result in any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs. ditto for:
+- this shouldn't throw errors ... and any sound source patched into the audio inputs should be passed on through to the outputs. ditto for:
 
  `sudo pd -nogui -rt D_io_test_wm8731.pd`
 
