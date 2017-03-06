@@ -50,13 +50,11 @@
 
 - this will configure/install a bunch of things (pd, the i/o externals, alsa, device-tree, rc.local), then reboot. that's it. 
 
-- once rebooted, test the inputs and outputs are properly working. try the passthru.pd example first: cd into /terminal_tedium/software, then run: 
+- once rebooted, you can test whether the inputs and outputs are properly working. try the passthru.pd example first: cd into /terminal_tedium/software, then run: 
 
  `sudo pd -nogui -rt passthru.pd`
 
-- this shouldn't throw any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs. ditto for:
-
- `sudo pd -nogui -rt D_io_test_wm8731.pd`
+- this shouldn't throw any errors ... and any sound source patched into the audio inputs should be passed on through to the outputs.
 
 - for more details on testing, see 
   - [here (codec)](https://github.com/mxmxmx/terminal_tedium/wiki/DAC#4-aplaytest),
