@@ -12,15 +12,15 @@
 
 - with zero, you can also try to set up USB [OTG](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a) (or [here](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/serial-gadget)). (in theory, using the `g_audio` module, a pi zero could even be turned into an USB audio device. (see e.g. [here](https://gist.github.com/gbaman/50b6cca61dd1c3f88f41)), but i don't know how well this would work).
 
-- with zero W, things are very easy. just move the image onto the SD card (see below), then create two files, one called `ssh` (this can be empty), the other `wpa_supplicant.conf`. the latter should contain your WLAN settings, basically:
+- with zero W, things are very easy. just move the image onto the SD card (see below), then create two files, one called `ssh` (this can be empty), the other `wpa_supplicant.conf`. the latter should contain your WLAN settings, basically/typically:
 
-```
-network={
+ ```
+ network={
     ssid="YOUR_NETWORK_NAME"
     psk="YOUR_PASSWORD"
     key_mgmt=WPA-PSK
-}
-```
+ }
+ ```
 
 - (none of the below requires the terminal tedium hardware attached to the r-pi, of course, so you could even just use a monitor and keyboard.)
 
