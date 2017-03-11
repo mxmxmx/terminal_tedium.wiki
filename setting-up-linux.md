@@ -68,6 +68,8 @@
   - [here: digital i/o](https://github.com/mxmxmx/terminal_tedium/wiki/digital#gpio-test), and 
   - [here: CV inputs](https://github.com/mxmxmx/terminal_tedium/wiki/ADC#test-adc).
 
+- note that the script installs a start-up script in called **rt_start** in `/home/pi/terminal_tedium/software`. this will be called by `rc.local` during boot-up. you can modify it or use a similar script to automate various tasks, like running a puredata patch.
+
 ##long version:
 
 - alternatively, you can set things up manually.... we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added or modified. (`rpi-proto` = wm8731, for pcm5102a use `dtoverlay=hifiberry-dac` instead)
