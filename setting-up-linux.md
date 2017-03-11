@@ -1,26 +1,12 @@
 # linux
 
-### these steps are identical for a+, b+, zero, pi 2, and pi 3. you'll need 1) an internet connection. and 2) some way to access the device.
+### these steps are identical for a+, b+, zero (W), pi 2, and pi 3. you'll need 1) an internet connection. and 2) some way to access the device.
 
-- ssh + wlan / usb dongle is perhaps the most convenient, but it has to be set up first. (for the model zero, in that case you'll also need a OTG adapter). 
-
-- models b+, pi 2 and 3 should present no problems, ssh is enabled easily (see below) and you'd connect using the ethernet port. 
-
-- models A+ and zero are a bit trickier. if you have one lying around, easiest perhaps to use a pi model b+, 2, or 3 or some other linux box to set up the uSD card + wifi first.
+- ssh + wlan is perhaps the most convenient. ssh is enabled easily (see below). zero W and pi 3 come with onboard wifi, which can be configured prior to first boot (also see below). for the other models you'll need an USB wifi dongle. models b+, pi 2 and pi 3 also have an ethernet port.
 
 - alternatively, you could use a USB/TTL cable like this one: http://www.adafruit.com/product/954 (in which case you'd have to proceed without the terminal tedium attached, evidently).
 
 - with zero, you can also try to set up USB [OTG](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a) (or [here](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/serial-gadget)). (in theory, using the `g_audio` module, a pi zero could even be turned into an USB audio device. (see e.g. [here](https://gist.github.com/gbaman/50b6cca61dd1c3f88f41)), but i don't know how well this would work).
-
-- with zero W, things are very easy. just move the image onto the SD card (see below), then create two files and also move them onto the SD card (the `/boot` directory): one must be called `ssh` (this can be empty), the other `wpa_supplicant.conf`. the latter should contain your WLAN settings, basically/typically:
-
- ```
- network={
-    ssid="YOUR_NETWORK_NAME"
-    psk="YOUR_PASSWORD"
-    key_mgmt=WPA-PSK
- }
- ```
 
 - (none of the below requires the terminal tedium hardware attached to the r-pi, of course, so you could even just use a monitor and keyboard.)
 
@@ -38,9 +24,20 @@
 
 - prepare the micro SD card (class 10) — if you haven't done this before, see here: http://elinux.org/RPi_Easy_SD_Card_Setup
 
-- to use **ssh**, you'll have to enable it first. you can do so simply by putting a file called `ssh` into the boot directory.
+- to use **ssh**, you'll have to enable it first, as mentioned. you can do so simply by putting a file (any file) called `ssh` into the boot directory once you've moved the image onto the SD card.
 
-- once you've flashed the image + added the `ssh` file, insert the micro SD card into its socket, plug the raspberry into the terminal tedium, power it up — the power LED should be on now and the activity LED should begin to indicate some, well, activity.
+- to enable/configure wifi (if applicable), create yet another file called `wpa_supplicant.conf`. the latter should contain your WLAN settings, basically/typically:
+
+ ```
+ network={
+    ssid="YOUR_NETWORK_NAME"
+    psk="YOUR_PASSWORD"
+    key_mgmt=WPA-PSK
+ }
+ ```
+
+
+- once you've flashed the image, and have added the `ssh` and `wpa_supplicant.conf files, insert the micro SD card into its socket, plug the raspberry into the terminal tedium, power it up — the power LED should be on now and the activity LED should begin to indicate some, well, activity.
 
 - now ssh into the device.
 
