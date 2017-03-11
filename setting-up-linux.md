@@ -26,7 +26,7 @@
 
 - to use **ssh**, you'll have to enable it first, as mentioned. you can do so simply by putting a file (any file) called `ssh` in the top directory of the SD card (ie once you've flashed the image onto the SD card).
 
-- to enable/configure wifi (if applicable), create yet another file, call it `wpa_supplicant.conf`, and put that also in the boot directory. the latter should contain your WLAN settings, basically/typically:
+- to enable/configure **wifi** (if applicable), create yet another file, call it `wpa_supplicant.conf`, and put that also in the boot directory. the latter should contain your WLAN settings, basically/typically:
 
  ```
  network={
