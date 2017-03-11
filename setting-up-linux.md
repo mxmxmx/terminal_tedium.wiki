@@ -68,7 +68,7 @@
   - [here: digital i/o](https://github.com/mxmxmx/terminal_tedium/wiki/digital#gpio-test), and 
   - [here: CV inputs](https://github.com/mxmxmx/terminal_tedium/wiki/ADC#test-adc).
 
-- note that the install-script puts a start-up script called **rt_start** in `/home/pi/terminal_tedium/software`. this will be invoked by `rc.local` during boot-up. you can modify it or use a similar script to automate various tasks, like running a puredata patch. (also see [here](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd#start-up-script)
+- note that the install-script puts a start-up script called **rt_start** in `/home/pi/terminal_tedium/software`. this will be invoked by `rc.local` during boot-up. you can modify it or use a similar script to automate various tasks, like running a puredata patch. (also see [here](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd#start-up-script))
 
 ##long version:
 
