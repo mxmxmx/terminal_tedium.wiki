@@ -20,3 +20,7 @@
 - the `+` next to the one tact switch is where pin 3 (anode) of the 5GTH93542 part goes:
 
 ![](https://c2.staticflickr.com/6/5689/24107401405_422985d685_c.jpg)
+
+- with zero W attached:
+
+![](https://c2.staticflickr.com/4/3943/33244967101_ebb153c873_b.jpg)
