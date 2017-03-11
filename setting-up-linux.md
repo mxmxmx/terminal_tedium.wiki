@@ -37,9 +37,9 @@
  ```
 
 
-- once you've flashed the image, and have added the `ssh` and `wpa_supplicant.conf files, insert the micro SD card into its socket, plug the raspberry into the terminal tedium, power it up — the power LED should be on now and the activity LED should begin to indicate some, well, activity.
+- once you've flashed the image, and added the `ssh` and `wpa_supplicant.conf` files, insert the micro SD card into its socket, plug the raspberry into the terminal tedium, power it up — the power LED should be on now and the activity LED should begin to indicate some, well, activity.
 
-- now ssh into the device.
+- now ssh into the device. to do so you'll need to figure out the IP address of the raspberry in your network. then type: `ssh pi@192.168.xx.xx` (... using the IP address you've just figured out). the default password is `raspberry`.
 
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first); and see https://github.com/Hexxeh/rpi-update
 
