@@ -19,29 +19,22 @@
 
 ## start up script 
 
--  now, we need to come up with a start-up script, in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/pdpd). it simply calls a patch called `nameofpatch.pd` located in the folder `/home/pi/` :
+-  now, we need to come up with a start-up script, in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start_armv7); something like this should be called during boot-up by `rc.local`. 
+
+- note: when you've used the install script, this script will be called `rt_start` and already live in `/home/pi/terminal_tedium/software/`.
+
+- you can easily expand it to run a pd patch on start-up, too. simply add (before the line that says `exit`) something like
 
 ```
-#!/bin/bash
-
-## start pd
-sudo puredata -nogui -noadc -rt /home/pi/nameofpatch.pd  &
-```
-
-- note this uses the `-noadc` flag; for **wm8731**, it'll look like:
-
-```
-#!/bin/bash
-
 ## start pd
 sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 ```
 
+- note that `-nogui` flag. this is because there's no gui.
+
 - (more complex things (like changing patches) is possible of course, but this requires some more complex little programs running in the background. see the OSC client for some pointers.)
 
-- put that script in a folder of your choice, say `/home/pi` (that what the example is using). make it executable - `sudo chmod 755`. entering `/home/pi/pdpd` in the terminal should launch pd. 
-
-- next, we need to edit rc.local so that the script will automatically run at start-up. you can do so with `sudo nano /etc/rc.local` (or your editor of choice). simply add the line `/home/pi/pdpd` at the very end, right **before** `exit 0`. then reboot. your terminal tedium should now be booting up with pd/your patch running
+- if it doesn't work, make sure the script is executable: `sudo chmod 755`. 
 
 ## finally .. 
 
