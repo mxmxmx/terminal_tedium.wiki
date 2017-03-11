@@ -21,7 +21,7 @@
 
 -  now, we need to come up with a start-up script, in which we launch pd and possibly a few other things as well. an example can be found [here](https://github.com/mxmxmx/terminal_tedium/blob/master/software/rt_start_armv7); something like this should be called during boot-up by `rc.local`. 
 
-- note: when you've used the install script, this script will be called `rt_start` and already live in `/home/pi/terminal_tedium/software/`.
+- note: when you've used the install script, the above script will be called `rt_start` and already live in `/home/pi/terminal_tedium/software/`.
 
 - you can easily expand it to run a pd patch on start-up, too. simply add (before the line that says `exit`) something like
 
