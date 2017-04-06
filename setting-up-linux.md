@@ -43,9 +43,9 @@
 
 - once connected, make sure you have the latest kernel: in the terminal, run `rpi-update`. reboot. (you may be prompted to resize your SD card first); and see https://github.com/Hexxeh/rpi-update
 
-#configure:
+# configure:
 
-##short version (wm8731 only):
+## short version (wm8731 only):
 
 - type:
 
@@ -70,7 +70,7 @@
 
 - note that the install-script puts a start-up script called **rt_start** in `/home/pi/terminal_tedium/software`. this will be invoked by `rc.local` during boot-up. you can modify it or use a similar script to automate various tasks, like running a puredata patch. (also see [here](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd#start-up-script))
 
-##long version:
+## long version:
 
 - alternatively, you can set things up manually.... we need to configure some things: easiest to edit /boot/config.txt : `sudo nano /boot/config.txt` and add the device tree overlays. the following lines (at least) should be added or modified. (`rpi-proto` = wm8731, for pcm5102a use `dtoverlay=hifiberry-dac` instead)
 
