@@ -3,7 +3,7 @@
 
 - a simple/generic eurorack "adapter" for the raspberry pi SBC (zero, A+, B+, pi 2, pi 3). it’s meant to be used **_headless_** (hence the name (a.o.)).
 
-      <img src="https://c1.staticflickr.com/1/574/22746127472_95676d8e11_c.jpg" width="80%">.
+   <img src="https://c1.staticflickr.com/1/574/22746127472_95676d8e11_c.jpg" width="80%">.
 
 - essentially, the board features the [wm8731 stereo codec](http://www.cs.columbia.edu/~sedwards/classes/2008/4840/Wolfson-WM8731-audio-CODEC.pdf), as well as a general purpose **12-bit ADC (MCP3208)** (for the CV inputs). So, basically, it’s a **soundcard + controller**. (previous versions, otherwise similar, used the TI pcm5102a DAC, which had no inputs however). 
 
