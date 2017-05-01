@@ -1,6 +1,6 @@
 # terminal tedium
 
-![](https://c1.staticflickr.com/3/2866/34338941096_812d255a07_c.jpg)
+ ![](https://c1.staticflickr.com/3/2866/34338941096_1fe801df6f_c.jpg)
 
 
 (1) [hardware basics](https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics)
