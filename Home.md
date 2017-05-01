@@ -1,6 +1,6 @@
 # terminal tedium
 
-![](https://c1.staticflickr.com/1/760/21609578236_35f325278c_b.jpg)
+![](https://c1.staticflickr.com/3/2866/34338941096_812d255a07_c.jpg)
 
 
 (1) [hardware basics](https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics)
@@ -18,5 +18,3 @@
 (7) [putting it all together](https://github.com/mxmxmx/terminal_tedium/wiki/software,-pd)
 
 (0) [trouble shooting](https://github.com/mxmxmx/terminal_tedium/wiki/trouble)
-
-![](https://c1.staticflickr.com/1/716/22705433544_b49226f32b_c.jpg)
