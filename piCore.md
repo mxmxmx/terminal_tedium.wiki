@@ -16,12 +16,12 @@
   - type `p`, that will list two partitions: `/dev/mmcblk0p1` and `/dev/mmcblk0p2`
   - write down the start cylinder of `/dev/mmcblk0p2`
   - **delete** `/dev/mmcblk0p2`: type `d`, then `2` (= partition #2)
-  - write the changes: type 'w'
-  - reboot: type 'sudo reboot'
+  - write the changes: type `w`
+  - reboot: type `sudo reboot`
   - ssh into piCore again, as above
   - type `sudo fdisk -u /dev/mmcblk0`
   - **recreate** `/dev/mmcblk0p2`: type type `n` (new), then `p` (primary), then `2` (= partition #2), then the number you've written down (start cylinder); enter (default stop cylinder) and then save:  `w`
-  - reboot: type 'sudo reboot'
+  - reboot: type `sudo reboot`
 
 - once rebooted, resize the filesystem: `sudo resize2fs /dev/mmcblk0p2`
 
