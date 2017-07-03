@@ -5,7 +5,7 @@
 
 ### steps:
 
-- get piCore [here](http://forum.tinycorelinux.net/index.php/board,69.0.html) (7.x at the time of writing)
+- get piCore [here](http://forum.tinycorelinux.net/index.php/board,69.0.html) (9.0.3 at the time of writing)
 
 - move the image onto your SD card.
 
