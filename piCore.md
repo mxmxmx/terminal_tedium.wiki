@@ -65,7 +65,7 @@
 
 - once rebooted, give pd a testrun: e.g. `sudo /home/tc/pd-0.46-7/bin/pd -nogui -noadc -rt /home/tc/terminal_tedium/software/adc_test.pd` (this shouldn't complain)
 
-### start up script
+### start up script:
 
 - at this point, things should be ready to use. a start up script will start things at set-up; in the following example, we put one called start.sh into the home directory:
   - `touch /home/tc/start.sh`
@@ -103,7 +103,7 @@ echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 
 - back up everything: `filetool.sh -b`. pd should now be running your patch after piCore booted up.
 
-### wireless.
+### wireless:
 One way that works is the following:
 
 - first run `wpa_passphrase [SSID] [password]`, where SSID is your network name and password the password; copy the output, you'll need it in the next step
