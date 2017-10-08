@@ -104,10 +104,9 @@ echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 - back up everything: `filetool.sh -b`. pd should now be running your patch after piCore booted up.
 
 ### wireless.
+One way that works is the following:
 
-- one way that works is the following:
-
-- first run `wpa_passphrase [SSID] [password]`, where SSID is your network name and password the password; copy the output, you'll need it in the next step:
+- first run `wpa_passphrase [SSID] [password]`, where SSID is your network name and password the password; copy the output, you'll need it in the next step
 - now, create a file called `wpa_configure.conf` in `/opt`: `sudo nano /opt/wpa_configure.conf`
 - it'll look somewhat like so (details will depend on your network):
 
