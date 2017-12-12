@@ -49,3 +49,11 @@ sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 - as the wm8731 codec runs at a fixed clock, use 48k:
 
 `sudo puredata -noadc -nogui -rt -r 48000 -audiobuf 5 [yourpatch].pd`
+
+## places to find Pd patches for Terminal Tedium
+Here are a few places where you can find Pd patches that others have written for the Terminal Tedium. 
+
+- [Old Man Fury's Github repos](https://github.com/oldmanfury)
+- [Wilsontr's Github repo](https://github.com/wilsontr/tt-patches)
+- [j-p-higgins' Github repo](https://github.com/j-p-higgins/jh.tt)
+- [North Coast Modular Collective's Github repo](https://github.com/NorthCoastModularCollective/Terminal-Tedium-Pd-Patches)
