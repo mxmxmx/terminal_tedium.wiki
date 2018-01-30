@@ -29,6 +29,10 @@
 - to enable/configure **wifi** (if applicable), create yet another file, call it `wpa_supplicant.conf`, and put that also in the boot directory. the latter should contain your WLAN settings, basically/typically:
 
  ```
+ ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+ update_config=1
+ country=US
+
  network={
     ssid="YOUR_NETWORK_NAME"
     psk="YOUR_PASSWORD"
