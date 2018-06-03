@@ -29,8 +29,8 @@
 
 - first then, install some things we'll need (the `-wi` flag meaning the app will be available "onboot"):
   - `tce-load -wi alsa.tcz` (alsa)
-  - `tce-load -wi alsa-utils.tcz` (more things for alsa)
-  - also install (using `tce-load -wi`): `git.tcz`, `make.tcz`, `gcc.tcz`, `compiletc.tcz`, `wget.tcz`, `tar.tcz`, `acl.tcz`, `wiringpi.tcz`, `wiringpi-dev.tcz`, `libunistring.tcz`
+  - `tce-load -wi alsa-config.tcz` (more things for alsa)
+  - also install (using `tce-load -wi`): `alsa-dev.tcz`, `git.tcz`, `make.tcz`, `gcc.tcz`, `compiletc.tcz`, `wget.tcz`, `tar.tcz`, `acl.tcz`, `wiringpi.tcz`, `wiringpi-dev.tcz`, `libunistring.tcz`
 , and `nano.tcz` (or whichever editor you prefer)
 
 - if you intend to use wifi, you'll also need `wireless_tools.tcz` and `wpa_supplicant.tcz`  
