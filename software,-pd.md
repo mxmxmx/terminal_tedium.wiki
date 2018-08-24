@@ -36,6 +36,8 @@ sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 
 - if it doesn't work, make sure the script is executable: `sudo chmod 755`. 
 
+- If you get `sudo: puredata: command not found` use the full full path to the binary.
+
 ## finally .. 
 
 - optimisations etc. there's lots of room for improvement/experimentation. you might consider using a different distribution, there's realtime kernels or using jack* (not ALSA). you're on your own here though. 
