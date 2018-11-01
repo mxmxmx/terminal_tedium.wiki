@@ -36,7 +36,7 @@ sudo puredata -nogui -rt /home/pi/nameofpatch.pd  &
 
 - if it doesn't work, make sure the script is executable: `sudo chmod 755`. 
 
-- If you get `sudo: puredata: command not found` use the full full path to the binary.
+- If you get `sudo: puredata: command not found` use the full path to the binary.
 
 ## finally .. 
 
