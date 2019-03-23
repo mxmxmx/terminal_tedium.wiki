@@ -59,3 +59,4 @@ Here are a few places where you can find Pd patches that others have written for
 - [Wilsontr's Github repo](https://github.com/wilsontr/tt-patches)
 - [j-p-higgins' Github repo](https://github.com/j-p-higgins/jh.tt)
 - [North Coast Modular Collective's Github repo](https://github.com/NorthCoastModularCollective/Terminal-Tedium-Pd-Patches)
+- [JMC64 Patches](https://github.com/JMC64/Terminal-Tedium-)
