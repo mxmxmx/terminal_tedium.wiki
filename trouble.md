@@ -13,7 +13,7 @@
 
   ![](https://live.staticflickr.com/65535/47735794891_e06e39e877_z.jpg)
 
-- once cut, you have to come up with an alternative source of 3v3. fortunately (see rpi pinout), 5V is close (pins 2, 4), and so is gnd (pin 6); or you can use the two pin header labelled `5v_pwr` and the gnd lug of a/the nearby pot. one way of doing it (so you don't have to look at it), is to solder the regulator (if TH) on the top side of the board, then pull 3v3 through the hole and solder it to the one leg of the 4k7 resistor (the one that was connected to pin 1):
+- once cut, you have to come up with an alternative source of 3v3. fortunately (see rpi pinout), 5V is close (pins 2, 4), and so is gnd (pin 6); or you can tap 5V at the two-pin header labelled `5v_pwr` and 0v at the gnd lug of a/the nearby pot. one way of doing it (so you don't have to look at it), is to solder the regulator (if TH) on the top side of the board, then pull 3v3 through the hole and solder it to the one leg of the 4k7 resistor (the one that was connected to pin 1):
 
   ![](https://live.staticflickr.com/65535/47678844562_052ac278b2.jpg)
 
