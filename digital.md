@@ -48,8 +48,6 @@
 
 - if this doesn't work: make sure pd can find the externals (to get more info from pd, use the `-verbose` flag); if it still doesn't work, check your soldering around the NPN transistors.
 
-=========================================================================
-
 - in practice, you'd probably go about the outputs differently; for instance, setting the pulse-width of the second/lower gate output (= right inlet) to 50ms might look somewhat like this:
 
   <img src="https://c1.staticflickr.com/1/421/19355300335_8204875c21_o.png" width="40%">
@@ -68,7 +66,7 @@
 
 - note that you could alternatively send the output of ./adc2FUDI to any IP-address in your network, e.g. your laptop.
 
-===============================================================================================================
+***
 
 (*) 
 
