@@ -1,4 +1,4 @@
-#inputs/outputs:
+# inputs/outputs:
 
 ## note: the tactile switches + gate inputs ***need*** the **internal pull-ups** on the GPIO to work.
 
@@ -26,9 +26,7 @@
 
  `sudo mv *.pd_linux /usr/lib/pd/extra/` 
 
-======================================================================================================
-
-## gpio test: 
+# gpio test: 
 
 - now, run the test-patch called [D_io_test](https://github.com/mxmxmx/terminal_tedium/tree/master/software). there's two different versions, they only differ as regards the GPIO numbers being used:
 
