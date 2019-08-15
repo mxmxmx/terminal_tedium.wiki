@@ -54,7 +54,10 @@
 
 - alternatively, use adc2FUDI.c for the inputs -- see the note (†) at the bottom of the page
 
-#notes:
+
+***
+
+# notes:
 
 ## _not_ using the pd-externals.
 
